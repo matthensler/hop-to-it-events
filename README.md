@@ -122,3 +122,17 @@ deployments > Edit > New version so the URL stays the same.
 ## Contact
 
 hello@hoptoit.events
+
+## Vendor Network (hoptoit.events/vendors/)
+
+Phase 1 private vendor database, per the Vendor Network spec.
+
+1. Create a private Google Sheet named **Hop To It Events – Vendor Network** (business account).
+2. Extensions → Apps Script, name it **HTIE Vendor Registration**, paste `_src/vendor-network-apps-script.gs`, Save.
+3. Project Settings → Script Properties: `NOTIFY_EMAIL` = matt@hoptoit.events, `PRIVACY_URL` = https://hoptoit.events/privacypolicy.html.
+4. Run `setup()` once (creates Master Vendors, Events, Vendor Applications, Communications, Dashboard), then `testRegistration()`.
+5. Deploy → New deployment → Web app (Execute as: Me, Access: Anyone). Put the `/exec` URL in `VENDORS_URL` in `_src/build.py` and rebuild.
+6. If confirmation emails fail or hit the daily quota, run `retryFailedEmails()`.
+
+Spam protection: honeypot field, minimum time on form, per-email cooldown and an hourly cap. Submissions never overwrite an existing vendor; possible duplicates are added and flagged "Review: possible duplicate".
+GA4 event on success: `vendor_signup`.

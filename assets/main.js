@@ -152,3 +152,89 @@
     document.querySelectorAll('.reveal').forEach(function (el) { el.classList.add('in'); });
   }
 })();
+
+// Vendor Network registration (vendors/ page). Posts to the Vendor Network
+// Apps Script web app (data-vendors). Without it, the visitor's email app opens.
+(function () {
+  var form = document.getElementById('vendor-form');
+  if (!form) return;
+  var started = form.querySelector('[name="started"]');
+  started.value = Date.now();
+  var cat = form.querySelector('[name="category"]');
+  var otherWrap = document.getElementById('v-cat-other-wrap');
+  var other = form.querySelector('[name="category_other"]');
+  cat.addEventListener('change', function () {
+    var on = cat.value === 'Other';
+    otherWrap.hidden = !on; other.required = on;
+  });
+  // "All events" is exclusive of the individual events
+  var evBoxes = form.querySelectorAll('[name="events"]');
+  evBoxes.forEach(function (b) {
+    b.addEventListener('change', function () {
+      if (!b.checked) return;
+      evBoxes.forEach(function (o) {
+        if (o === b) return;
+        if (b.value === 'All events' || o.value === 'All events') o.checked = false;
+      });
+    });
+  });
+  var note = form.querySelector('.form-note');
+  var btn = form.querySelector('button[type="submit"]');
+
+  function fail(msg, el) {
+    note.className = 'form-note show err'; note.textContent = msg;
+    if (el) { var f = el.closest('.field, fieldset'); if (f) f.classList.add('invalid'); el.focus && el.focus(); }
+    return false;
+  }
+  function validate() {
+    form.querySelectorAll('.invalid').forEach(function (x) { x.classList.remove('invalid'); });
+    var req = form.querySelectorAll('input[required]:not([type=radio]), select[required], textarea[required]');
+    for (var i = 0; i < req.length; i++) {
+      var el = req[i];
+      if (!el.value.trim()) return fail('Please fill in ' + (el.labels[0] ? el.labels[0].textContent.replace('*', '').trim() : 'all required fields') + '.', el);
+      if (!el.checkValidity()) return fail('Please check ' + (el.labels[0] ? el.labels[0].textContent.replace('*', '').trim() : 'this field') + '.', el);
+    }
+    if (!form.querySelector('[name="travel"]:checked')) return fail('Please choose how far you will travel for events.', form.querySelector('[name="travel"]'));
+    if (!form.querySelector('[name="events"]:checked')) return fail('Please choose at least one event that interests you.', form.querySelector('[name="events"]'));
+    var site = form.querySelector('[name="site"]');
+    if (site.value && !site.checkValidity()) return fail('Please enter your website as a full link, starting with https://', site);
+    return true;
+  }
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    if (!validate()) return;
+    var data = new FormData(form);
+    var events = data.getAll('events').join(', ');
+    data.delete('events'); data.set('events', events);
+    var p = new URLSearchParams(location.search);
+    ['utm_source', 'utm_medium', 'utm_campaign'].forEach(function (k) { if (p.get(k)) data.set(k, p.get(k)); });
+    data.set('source_url', location.href);
+    data.set('referrer', document.referrer || '');
+    var url = form.dataset.vendors;
+    if (!url) {
+      var lines = [];
+      data.forEach(function (v, k) { if (v && !/^(started|consent_text|consent_version|website_url_hp)$/.test(k)) lines.push(k + ': ' + v); });
+      location.href = 'mailto:' + form.dataset.mailto + '?subject=' + encodeURIComponent('Vendor registration: ' + data.get('business')) +
+        '&body=' + encodeURIComponent(lines.join('\n'));
+      return;
+    }
+    btn.disabled = true; btn.textContent = 'Sending…';
+    note.className = 'form-note';
+    fetch(url, { method: 'POST', mode: 'no-cors', body: new URLSearchParams(data) })
+      .then(function () {
+        if (typeof window.gtag === 'function') window.gtag('event', 'vendor_signup', { vendor_category: data.get('category'), state: data.get('state') });
+        window.dataLayer = window.dataLayer || [];
+        window.dataLayer.push({ event: 'vendor_signup', vendor_category: data.get('category'), state: data.get('state') });
+        form.reset(); otherWrap.hidden = true; started.value = Date.now();
+        note.className = 'form-note show';
+        note.textContent = 'Thank you for joining our vendor network! We will be in touch when relevant opportunities become available. Registration does not guarantee a vendor space at any event.';
+        note.scrollIntoView({ block: 'center', behavior: 'smooth' });
+      })
+      .catch(function () {
+        // Inputs are kept so the vendor can try again
+        fail('Something went wrong sending your registration. Please try again, or email us at ' + form.dataset.mailto + '.');
+      })
+      .then(function () { btn.disabled = false; btn.textContent = 'Join Our Vendor Network'; });
+  });
+})();

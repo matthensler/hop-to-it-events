@@ -67,6 +67,7 @@ GCL_CB = GCL + "/chef-battle/"  # Chef Battle on Global Chef League (cross-link)
 # Google Apps Script web app URL (see _src/google-apps-script.gs and README "Leads").
 # Leave empty and forms fall back to opening the visitor's email app.
 INDEXNOW_KEY = "2e45eb2b660f94e5b8ef60ec15b4cceb"  # IndexNow (Bing, Yandex, etc.); key file is written to the site root
+VENDORS_URL = ""  # Vendor Network Apps Script web app (.../exec); empty = email fallback
 GTM_ID = "GTM-KLKNGPX8"  # Google Tag Manager container (don't also add a GA4 tag inside it)
 GA4_ID = "G-N19S7PLWH4"  # Google Analytics 4 measurement ID
 LEADS_URL = "https://script.google.com/macros/s/AKfycbwmjAIhKdDtkGFeoEN6RQR_A7u6uX6mOk1NcdM7VwKH8TmKuh1J5seDjRJ-FtLqRSQ/exec"
@@ -188,7 +189,8 @@ def set_depth(slug):
 NAV = [("food-truck-catering/", "Food Truck Catering", "food-truck-catering"),
        ("corporate-team-building/", "Corporate Experiences", "corporate-team-building"),
        ("events/", "Our Events", "events"),
-       ("about/", "About Us", "about")]
+       ("about/", "About Us", "about"),
+       ("vendors/", "Vendors", "vendors")]
 
 
 def header(active):
@@ -254,7 +256,7 @@ def footer():
         <li><a href="{link('events/')}">Signature Events</a></li>
         <li><a href="{link('events/#coming-up')}">Tickets</a></li>
         <li><a href="{esc(mailto('Sponsorship inquiry'))}">Become a Sponsor</a></li>
-        <li><a href="{esc(mailto('Vendor application'))}">Become a Vendor</a></li></ul>
+        <li><a href="{link('vendors/')}">Become a Vendor</a></li></ul>
         <h5 style="margin-top:28px">Locations</h5><ul>{cities}</ul></div>
       <div><h5>Company</h5><ul>
         <li><a href="{link('about/')}">About Us</a></li>
@@ -921,7 +923,8 @@ def city_page(c, p):
     near = nearby_links(c, p["slug"])
     calc = calc_widget(PLAN_TO_CALC.get(p["form_type"], "corporate"), loc,
                        f'Estimate Your {c["city"]} {p["name"]} Budget')
-    body = (hero + cards_sec + feature + why_band(why) + aud + brands + calc + faq_section(p["faqs"]) + inquiry +
+    vend = vendor_link(c["city"]) if p["slug"] in ("festival-planning", "food-truck-catering") else ""
+    body = (hero + cards_sec + feature + why_band(why) + aud + brands + calc + vend + faq_section(p["faqs"]) + inquiry +
             related_section(rel, f'More in {c["city"]}') +
             (related_section([(f'{p["name"]} in {n}', u) for n, u in near], f'{p["name"]} in Nearby Cities') if near else ""))
     index = p["phase"] <= PUBLISH_PHASE
@@ -1289,7 +1292,7 @@ def events():
   <div class="grid-4b">
     <div class="take p"><h3>Attend an Event</h3><p>Discover unique food, drink and entertainment experiences happening in cities across the country.</p><a href="#coming-up">Find an event &rarr;</a></div>
     <div class="take w"><h3>Become a Sponsor</h3><p>Put your brand in front of engaged audiences through memorable, real-world experiences and activations.</p><a href="{esc(mailto('Sponsorship inquiry'))}">Sponsorship info &rarr;</a></div>
-    <div class="take g"><h3>Become a Vendor</h3><p>Showcase your products, connect with new customers and grow your business at our signature events.</p><a href="{esc(mailto('Vendor application'))}">Apply to vend &rarr;</a></div>
+    <div class="take g"><h3>Become a Vendor</h3><p>Showcase your products, connect with new customers and grow your business at our signature events.</p><a href="{link('vendors/')}">Join our vendor network &rarr;</a></div>
     <div class="take t"><h3>Bring an Event to Your City</h3><p>Explore opportunities to bring one of our established event concepts to your community or venue.</p><a href="{link('festival-event-planning/')}">Let&rsquo;s talk &rarr;</a></div>
   </div>
 </div></section>
@@ -1306,6 +1309,7 @@ def events():
   </div>
   <p class="note">Sponsoring Donut Fest Las Vegas? <a href="{link('donutfestvegas.html')}" style="color:var(--pink);font-weight:700">See sponsorship packages</a>.</p>
 </div></section>
+{vendor_link()}
 {faq_section(faqs)}
 {related_section([target_info(k) for k in ["festival-event-planning", "brand-activations", "corporate-team-building", "event-entertainment"]], "Hire Us for Your Event")}
 """
@@ -1326,6 +1330,132 @@ def events():
 
 
 # ------------------------------------------------------------------ about
+VENDOR_CATEGORIES = ["Restaurant / bakery", "Food truck", "Packaged food / beverage", "Retail", "Artisan / maker",
+                     "Health / wellness", "Entertainment", "Event services", "Corporate exhibitor", "Other"]
+VENDOR_EVENTS = ["Chef Battle", "Donut Fest", "Donut Fun Run", "BrunchFest", "Dessert Fest", "Tendies & WingFest",
+                 "Bartender Battle", "Other community events", "All events"]
+US_STATES = ["AL", "AK", "AZ", "AR", "CA", "CO", "CT", "DE", "DC", "FL", "GA", "HI", "ID", "IL", "IN", "IA", "KS", "KY",
+             "LA", "ME", "MD", "MA", "MI", "MN", "MS", "MO", "MT", "NE", "NV", "NH", "NJ", "NM", "NY", "NC", "ND", "OH",
+             "OK", "OR", "PA", "RI", "SC", "SD", "TN", "TX", "UT", "VT", "VA", "WA", "WV", "WI", "WY"]
+VENDOR_CONSENT = ("I agree to receive vendor opportunities and event updates from Hop To It Events. "
+                  "I can unsubscribe at any time.")
+VENDOR_CONSENT_VERSION = "2026-11-28"
+VENDOR_DONE = ("Thank you for joining our vendor network! We will be in touch when relevant opportunities become available. "
+               "Registration does not guarantee a vendor space at any event.")
+
+
+def vendor_link(context=""):
+    """Small call-out linking to the vendor network (events page, city festival and food truck pages)."""
+    where = f" in {esc(context)}" if context else ""
+    return f"""<section style="padding:36px 0"><div class="wrap"><div class="vendor-callout">
+  <div><span class="eyebrow gold">For vendors</span><h3>Sell at our events{where}?</h3>
+  <p>Food trucks, restaurants, makers and brands: join our free vendor network to hear about upcoming events and new markets.</p></div>
+  <a class="btn btn-gold" href="{link('vendors/')}">Become a Vendor</a>
+</div></div></section>"""
+
+
+def vendor_form():
+    cats = "".join(f'<option>{esc(c)}</option>' for c in VENDOR_CATEGORIES)
+    states = "".join(f'<option>{s}</option>' for s in US_STATES)
+    evs = "".join(f'<label class="check"><input type="checkbox" name="events" value="{esc(e)}"> {esc(e)}</label>' for e in VENDOR_EVENTS)
+    def radios(name, opts, req=False):
+        r = " required" if req else ""
+        return "".join(f'<label class="check"><input type="radio" name="{name}" value="{o}"{r}> {o}</label>' for o in opts)
+    return f"""<form class="form-card vendor-form" id="vendor-form" data-vendors="{VENDORS_URL}" data-mailto="{EMAIL}" novalidate>
+      <input type="text" name="website_url_hp" tabindex="-1" autocomplete="off" aria-hidden="true" class="hp">
+      <input type="hidden" name="started">
+      <input type="hidden" name="consent_text" value="{esc(VENDOR_CONSENT)}">
+      <input type="hidden" name="consent_version" value="{VENDOR_CONSENT_VERSION}">
+      <h3 class="vf-h">Your business</h3>
+      <div class="field"><label for="v-biz">Business name <span class="req">*</span></label><input id="v-biz" name="business" required maxlength="120" autocomplete="organization"></div>
+      <div class="field-row">
+        <div class="field"><label for="v-cat">Vendor category <span class="req">*</span></label><select id="v-cat" name="category" required><option value="">Select</option>{cats}</select></div>
+        <div class="field" id="v-cat-other-wrap" hidden><label for="v-cat-other">Other category <span class="req">*</span></label><input id="v-cat-other" name="category_other" maxlength="60"></div>
+      </div>
+      <div class="field"><label for="v-prod">Products or services <span class="req">*</span></label><textarea id="v-prod" name="products" required maxlength="500" placeholder="What do you sell or offer?"></textarea></div>
+      <div class="field-row three">
+        <div class="field"><label for="v-web">Website</label><input id="v-web" name="site" type="url" maxlength="200" placeholder="https://"></div>
+        <div class="field"><label for="v-ig">Instagram</label><input id="v-ig" name="instagram" maxlength="100" placeholder="@handle"></div>
+        <div class="field"><label for="v-fb">Facebook</label><input id="v-fb" name="facebook" maxlength="200" placeholder="Page name or link"></div>
+      </div>
+      <h3 class="vf-h">Contact</h3>
+      <div class="field-row">
+        <div class="field"><label for="v-first">First name <span class="req">*</span></label><input id="v-first" name="first_name" required maxlength="60" autocomplete="given-name"></div>
+        <div class="field"><label for="v-last">Last name <span class="req">*</span></label><input id="v-last" name="last_name" required maxlength="60" autocomplete="family-name"></div>
+      </div>
+      <div class="field-row">
+        <div class="field"><label for="v-email">Email <span class="req">*</span></label><input id="v-email" type="email" name="email" required maxlength="254" autocomplete="email"></div>
+        <div class="field"><label for="v-phone">Phone</label><input id="v-phone" type="tel" name="phone" maxlength="30" autocomplete="tel"></div>
+      </div>
+      <h3 class="vf-h">Location &amp; reach</h3>
+      <div class="field-row three">
+        <div class="field"><label for="v-city">City <span class="req">*</span></label><input id="v-city" name="city" required maxlength="80" autocomplete="address-level2"></div>
+        <div class="field"><label for="v-state">State <span class="req">*</span></label><select id="v-state" name="state" required autocomplete="address-level1"><option value="">Select</option>{states}</select></div>
+        <div class="field"><label for="v-zip">ZIP <span class="req">*</span></label><input id="v-zip" name="zip" required inputmode="numeric" pattern="[0-9]{{5}}" maxlength="5" autocomplete="postal-code"></div>
+      </div>
+      <fieldset class="field"><legend class="lbl">How far will you travel for events? <span class="req">*</span></legend><div class="cbs inline">{radios("travel", ["Local", "Regional", "National"], True)}</div></fieldset>
+      <div class="field"><label for="v-markets">Preferred markets</label><textarea id="v-markets" name="markets" maxlength="300" placeholder="Cities or regions you'd like to vend in"></textarea></div>
+      <h3 class="vf-h">Events</h3>
+      <fieldset class="field" id="v-events"><legend class="lbl">Which events interest you? <span class="req">*</span></legend><div class="cbs">{evs}</div></fieldset>
+      <div class="field-row">
+        <fieldset class="field"><legend class="lbl">Interested in sponsorship?</legend><div class="cbs inline">{radios("sponsorship", ["Yes", "No", "Maybe"])}</div></fieldset>
+        <fieldset class="field"><legend class="lbl">Interested in a future vendor directory?</legend><div class="cbs inline">{radios("directory", ["Yes", "No", "Maybe"])}</div></fieldset>
+      </div>
+      <label class="check consent"><input type="checkbox" name="consent" value="yes"><span>{esc(VENDOR_CONSENT)} <a href="{link('privacypolicy.html')}">Privacy Policy</a></span></label>
+      <p class="fine">Directory interest is not permission to publish your profile. Permits and insurance are collected later, only when you apply for a specific event.</p>
+      <div class="form-foot"><p>Free to join. No obligation to participate.</p><button class="btn btn-pink" type="submit">Join Our Vendor Network</button></div>
+      <p class="form-note" role="status" aria-live="polite"></p>
+    </form>"""
+
+
+def vendors_page():
+    slug = "vendors/"
+    set_depth(slug)
+    url = SITE + "/" + slug
+    title = "Become a Vendor | Hop To It Events Vendor Network"
+    desc = ("Join the free Hop To It Events vendor network. Food trucks, restaurants, bakeries, makers and brands hear about "
+            "upcoming events like Donut Fest and Chef Battle in new markets.")
+    crumbs = [("Home", ""), ("Vendors", slug)]
+    faqs = [("Does it cost anything to join?", "No. Joining the vendor network is free, and there's no obligation to participate in any event."),
+            ("Does joining guarantee a spot at an event?", "No. Registration lets us contact you about relevant opportunities. Each event has its own application, and vendor space depends on the event, category mix and capacity."),
+            ("Which events can I vend at?", "Our events include Chef Battle, Donut Fest, the Donut Fun Run, BrunchFest, Dessert Fest, Tendies & WingFest, Bartender Battle and other community events. We'll reach out when an event fits your business and location."),
+            ("Do I need permits and insurance to join?", "Not to join. We collect permits, insurance and any event fees later, only when you apply for a specific event."),
+            ("Will my business be listed publicly?", "No. Your information stays in our private vendor database. If we ever launch a public directory, we'll ask for separate permission before publishing anything."),
+            ("How do I stop hearing from you?", "Every email has an unsubscribe option, or email us any time and we'll update your preferences.")]
+    steps = [("Join the network", "Tell us about your business, where you're based and which events interest you. It takes about two minutes."),
+             ("Hear about opportunities", "When we plan an event in your area or category, you'll be among the first to know."),
+             ("Apply for specific events", "Pick the events you want. We'll share details, fees and requirements for each one.")]
+    step_html = "".join(f'<div class="step reveal"><span class="step-n">{i + 1}</span><h3>{esc(h)}</h3><p>{esc(t)}</p></div>' for i, (h, t) in enumerate(steps))
+    who = ["Food trucks", "Restaurants & bakeries", "Packaged food & beverage brands", "Retail & makers", "Health & wellness", "Entertainment & event services"]
+    who_html = "".join(f"<li>{esc(w)}</li>" for w in who)
+    body = f"""<section class="dark hero split"><div class="wrap hero-grid">
+  <div class="hero-copy">
+    {crumbs_html(crumbs)}
+    <h1>Become a Hop To It Events <span class="pink">Vendor</span></h1>
+    <p class="lede">Join our national vendor network to hear about upcoming events, new markets and opportunities to showcase your business. Registration is free, and there is no obligation to participate.</p>
+    <div class="hero-actions"><a class="btn btn-pink" href="#join">Join Our Vendor Network</a><a class="link-arrow" href="{link('events/')}">See our events &rarr;</a></div>
+  </div>
+  <div class="hero-side" style="width:100%">{ph("Donut Fest vendor booth", "", "width:100%;min-height:440px", eager=True)}</div>
+</div></section>
+<section><div class="wrap">
+  <span class="eyebrow pink">How it works</span><h2 class="h2" style="margin:10px 0 28px">Three Steps to Your Next Event</h2>
+  <div class="steps">{step_html}</div>
+</div></section>
+<section style="background:var(--cream)"><div class="wrap vendor-who">
+  <div><span class="eyebrow pink">Who should join</span><h2 class="h2" style="margin:10px 0 16px">Businesses Our Guests Love</h2>
+  <p class="lede">We produce food festivals, culinary competitions and community events across the country, from Donut Fest to Chef Battle. We&rsquo;re always looking for great local businesses.</p></div>
+  <ul class="who-list">{who_html}</ul>
+</div></section>
+<section id="join"><div class="wrap vendor-join">
+  <div><span class="eyebrow pink">Free registration</span><h2 class="h2" style="margin:10px 0 16px">Join Our Vendor Network</h2>
+  <p class="lede">Fields marked <span class="req">*</span> are required. We&rsquo;ll only contact you about opportunities that fit your business and location.</p></div>
+  {vendor_form()}
+</div></section>
+{faq_section(faqs)}"""
+    graph = [org(), website()] + webpage(url, title, desc, crumbs) + [faq_ld(url, faqs)]
+    page(slug, title, desc, "vendors", body, graph)
+
+
 def about():
     slug = "about/"
     set_depth(slug)
@@ -1508,7 +1638,7 @@ if __name__ == "__main__":
         for p in c["pages"]:
             city_page(c, p)
     _city = None
-    events(); about(); plan_page(); calculator_page(); not_found()
+    events(); about(); vendors_page(); plan_page(); calculator_page(); not_found()
     sitemap(); robots(); llms()
     if MISSING_SHOTS:
         print('placeholders with no shot in photos.py:', sorted(MISSING_SHOTS))
