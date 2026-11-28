@@ -748,6 +748,24 @@ def city_area(c):
             {"@type": "AdministrativeArea", "name": c["region"]}]
 
 
+HOME_CITIES = ["los-angeles", "new-york-city", "chicago", "las-vegas", "orange-county", "san-diego", "san-francisco",
+               "seattle", "phoenix", "dallas", "austin", "atlanta", "nashville", "denver", "boston", "washington-dc",
+               "miami", "houston", "philadelphia", "orlando", "pittsburgh", "minneapolis", "new-orleans", "honolulu"]
+
+
+def featured_cities():
+    """Homepage block linking the main markets, so crawlers reach city hubs from the most-crawled page."""
+    chips = "".join(f'<a href="{link("locations/" + k + "/")}">{esc(CITY_BY_SLUG[k]["city"])}</a>'
+                    for k in HOME_CITIES if k in CITY_BY_SLUG)
+    return f"""<section id="cities"><div class="wrap">
+  <span class="eyebrow pink">Event planning by city</span>
+  <h2 class="h2" style="margin:10px 0 14px">Planning Events in 30+ Markets</h2>
+  <p class="lede" style="max-width:720px;margin-bottom:28px">Corporate events, team building, food truck catering, brand activations and festivals in major cities across the U.S.</p>
+  <div class="related city-chips">{chips}</div>
+  <p style="margin-top:24px"><a class="link-arrow" style="color:var(--pink)" href="{link("locations/")}">See all {len(CITIES)} cities &rarr;</a></p>
+</div></section>"""
+
+
 def city_directory(national):
     """Structured 'by city' directory for a national service page, grouped by state."""
     by_state = {}
@@ -900,11 +918,12 @@ def city_page(c, p):
     others = {x["slug"]: x for x in c["pages"]}
     rel = [(f'Event Planning in {c["city"]}', base), (f'{BY_SLUG[p["national"]]["name"]} Nationwide', p["national"] + "/")]
     rel += [(f'{others[k]["name"]} in {c["short"]}', base + k + "/") for k in p["related"][:3] if k in others]
-    rel += [(f'{p["name"]} in {n}', u) for n, u in nearby_links(c, p["slug"])[:2]]
+    near = nearby_links(c, p["slug"])
     calc = calc_widget(PLAN_TO_CALC.get(p["form_type"], "corporate"), loc,
                        f'Estimate Your {c["city"]} {p["name"]} Budget')
     body = (hero + cards_sec + feature + why_band(why) + aud + brands + calc + faq_section(p["faqs"]) + inquiry +
-            related_section(rel, f'More in {c["city"]}'))
+            related_section(rel, f'More in {c["city"]}') +
+            (related_section([(f'{p["name"]} in {n}', u) for n, u in near], f'{p["name"]} in Nearby Cities') if near else ""))
     index = p["phase"] <= PUBLISH_PHASE
     graph = [org(), website()] + webpage(url, p["title"], p["meta"], crumbs) + [
         service_ld(url, f'{p["name"]} in {c["city"]}', BY_SLUG[p["national"]]["schema"], p["meta"],
@@ -1175,6 +1194,7 @@ def home():
 {services_block("From Big Ideas to Flawless Execution", "We manage the moving parts so you can focus on your guests. From creative strategy and vendor coordination to event-day execution, our team brings everything together.")}
 
 {calc_widget("corporate", "", "What Will Your Event Cost?")}
+{featured_cities()}
 
 <section><div class="wrap">
   <div class="sec-head">
