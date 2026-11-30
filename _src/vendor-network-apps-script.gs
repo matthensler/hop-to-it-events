@@ -37,7 +37,8 @@ var CONFIG = {
   categories: ['Restaurant / bakery', 'Food truck', 'Packaged food / beverage', 'Retail', 'Artisan / maker',
                'Health / wellness', 'Entertainment', 'Event services', 'Corporate exhibitor', 'Other'],
   events: ['Chef Battle', 'Donut Fest', 'Donut Fun Run', 'BrunchFest', 'Dessert Fest', 'Tendies & WingFest',
-           'Bartender Battle', 'Other community events', 'All events'],
+           'Bartender Battle', 'Corporate or community events', 'All events',
+           'Other community events'],  // legacy label, still accepted
   travel: ['Local', 'Regional', 'National'],
   ynm: ['Yes', 'No', 'Maybe'],
   states: ['AL','AK','AZ','AR','CA','CO','CT','DE','DC','FL','GA','HI','ID','IL','IN','IA','KS','KY','LA','ME','MD','MA',
@@ -296,7 +297,7 @@ function setup() {
   dash.getRange('K8').setValue('New registrations by month').setFontWeight('bold');
   dash.getRange('K9').setFormula('=QUERY(' + V + 'A:AK,"select year(' + col('Created') + '), month(' + col('Created') + ')+1, count(' + col('Vendor ID') + ') where ' + col('Vendor ID') + ' is not null group by year(' + col('Created') + '), month(' + col('Created') + ')+1 label year(' + col('Created') + ') \'Year\', month(' + col('Created') + ')+1 \'Month\', count(' + col('Vendor ID') + ') \'New vendors\'",1)');
   dash.getRange('O8').setValue('Event interest').setFontWeight('bold');
-  CONFIG.events.forEach(function (ev, i) {
+  CONFIG.events.filter(function (ev) { return ev !== 'Other community events'; }).forEach(function (ev, i) {
     dash.getRange(9 + i, 15).setValue(ev);
     dash.getRange(9 + i, 16).setFormula('=COUNTIF(' + V + col('Event interests') + '2:' + col('Event interests') + ',"*' + ev + '*")');
   });

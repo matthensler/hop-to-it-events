@@ -1333,7 +1333,7 @@ def events():
 VENDOR_CATEGORIES = ["Restaurant / bakery", "Food truck", "Packaged food / beverage", "Retail", "Artisan / maker",
                      "Health / wellness", "Entertainment", "Event services", "Corporate exhibitor", "Other"]
 VENDOR_EVENTS = ["Chef Battle", "Donut Fest", "Donut Fun Run", "BrunchFest", "Dessert Fest", "Tendies & WingFest",
-                 "Bartender Battle", "Other community events", "All events"]
+                 "Bartender Battle", "Corporate or community events", "All events"]
 US_STATES = ["AL", "AK", "AZ", "AR", "CA", "CO", "CT", "DE", "DC", "FL", "GA", "HI", "ID", "IL", "IN", "IA", "KS", "KY",
              "LA", "ME", "MD", "MA", "MI", "MN", "MS", "MO", "MT", "NE", "NV", "NH", "NJ", "NM", "NY", "NC", "ND", "OH",
              "OK", "OR", "PA", "RI", "SC", "SD", "TN", "TX", "UT", "VT", "VA", "WA", "WV", "WI", "WY"]
@@ -1418,7 +1418,7 @@ def vendors_page():
     crumbs = [("Home", ""), ("Vendors", slug)]
     faqs = [("Does it cost anything to join?", "No. Joining the vendor network is free, and there's no obligation to participate in any event."),
             ("Does joining guarantee a spot at an event?", "No. Registration lets us contact you about relevant opportunities. Each event has its own application, and vendor space depends on the event, category mix and capacity."),
-            ("Which events can I vend at?", "Our events include Chef Battle, Donut Fest, the Donut Fun Run, BrunchFest, Dessert Fest, Tendies & WingFest, Bartender Battle and other community events. We'll reach out when an event fits your business and location."),
+            ("Which events can I vend at?", "Our events include Chef Battle, Donut Fest, the Donut Fun Run, BrunchFest, Dessert Fest, Tendies & WingFest, Bartender Battle, and corporate and community events. We'll reach out when an event fits your business and location."),
             ("Do I need permits and insurance to join?", "Not to join. We collect permits, insurance and any event fees later, only when you apply for a specific event."),
             ("Will my business be listed publicly?", "No. Your information stays in our private vendor database. If we ever launch a public directory, we'll ask for separate permission before publishing anything."),
             ("How do I stop hearing from you?", "Every email has an unsubscribe option, or email us any time and we'll update your preferences.")]
