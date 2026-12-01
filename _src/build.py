@@ -1890,6 +1890,31 @@ def blog():
 
 
 
+SHORT_LINKS = {  # easy links to share: hoptoit.events/<key> -> page
+    "vegasvendors": "events/donut-fest-las-vegas/vendors/",
+    "vegastickets": "events/donut-fest-las-vegas/",
+    "vegassponsors": "donutfestvegas.html",
+}
+
+
+def short_links():
+    """Tiny redirect pages for links shared in emails, texts and social posts.
+    Not indexed; Google follows them to the real page."""
+    for key, target in SHORT_LINKS.items():
+        dest = SITE + "/" + target
+        (ROOT / key).mkdir(exist_ok=True)
+        (ROOT / key / "index.html").write_text(f"""<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<script>(function(w,d,s,l,i){{w[l]=w[l]||[];w[l].push({{'gtm.start':new Date().getTime(),event:'gtm.js'}});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);}})(window,document,'script','dataLayer','{GTM_ID}');</script>
+<title>Redirecting…</title>
+<meta name="robots" content="noindex, follow">
+<link rel="canonical" href="{dest}">
+<meta http-equiv="refresh" content="0; url={dest}">
+<script>location.replace("{dest}" + location.search + location.hash);</script>
+</head><body><p><a href="{dest}">Continue to {esc(dest)}</a></p></body></html>
+""")
+
+
 def check_analytics():
     """Every page on the site must load Google Tag Manager (GA4 runs inside it).
     Fails the build, including the scheduled blog publish, if a page is missing it."""
@@ -1970,7 +1995,7 @@ if __name__ == "__main__":
         for p in c["pages"]:
             city_page(c, p)
     _city = None
-    events(); donut_fest_lv(); donut_fest_lv_vendors(); about(); vendors_page(); blog(); plan_page(); calculator_page(); not_found()
+    events(); donut_fest_lv(); donut_fest_lv_vendors(); about(); vendors_page(); blog(); plan_page(); calculator_page(); not_found(); short_links()
     check_analytics()
     sitemap(); robots(); llms()
     if MISSING_SHOTS:
