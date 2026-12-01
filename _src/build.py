@@ -70,7 +70,7 @@ UPDATED = "2026-11-19"
 ORG_ID = SITE + "/#organization"
 TICKETS_DONUT_FEST_LV = "https://donutfestvegas2027.eventbrite.com/"
 EB_DONUT_FEST_LV = "2000324335936"
-DF_LV_VENDORS_URL = ""   # Donut Fest LV vendor Apps Script web app (.../exec); empty = email fallback   # Eventbrite event ID for the embedded checkout
+DF_LV_VENDORS_URL = "https://script.google.com/macros/s/AKfycbwrQeBIBJ7q5iaRXA3WHD2avGvZCgzb_4d7wS5VqZNp1r4ijU28YKr_6sY1DnZm1tL3/exec"   # Donut Fest LV vendor Apps Script web app (.../exec); empty = email fallback   # Eventbrite event ID for the embedded checkout
 GCL = "https://globalchefleague.com"
 GCL_CB = GCL + "/chef-battle/"  # Chef Battle on Global Chef League (cross-link)
 
