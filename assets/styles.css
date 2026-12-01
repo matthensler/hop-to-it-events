@@ -422,3 +422,4 @@ fieldset{min-width:0;border:0}
 .plan-call{margin-top:18px;color:#D8DADF;font-size:17px}.plan-call a.tel{display:inline;color:var(--gold);font-weight:700;text-decoration:underline;margin:0}
 .eb-box{background:#fff;border:1px solid var(--line);border-radius:18px;padding:8px;min-height:440px}.hero-ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
 .df-vendor{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:48px;align-items:start}.df-info h2{margin-top:0}.df-info dl{margin:0 0 20px}.df-info dt{font-family:var(--head);font-weight:700;margin-top:14px}.df-info dd{margin:4px 0 0;color:var(--muted);line-height:1.6}.df-info p{line-height:1.6}@media(max-width:900px){.df-vendor{grid-template-columns:1fr;gap:28px}}
+.faq details p a{color:var(--pink);text-decoration:underline;text-underline-offset:3px}

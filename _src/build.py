@@ -465,8 +465,16 @@ def marquee(label, items, style="cream", anchor=""):
 </div>"""
 
 
-def faq_section(faqs, title="Frequently Asked Questions"):
-    items = "".join(f"<details><summary>{esc(q)}</summary><p>{esc(a)}</p></details>" for q, a in faqs)
+def faq_section(faqs, title="Frequently Asked Questions", links=None):
+    """links: optional {phrase: path or URL} turned into links inside the answers.
+    Email addresses in answers are always linked."""
+    def answer(a):
+        h = esc(a)
+        for phrase, target in (links or {}).items():
+            href = target if target.startswith(("http", "mailto:", "#")) else link(target)
+            h = h.replace(esc(phrase), f'<a href="{href}">{esc(phrase)}</a>', 1)
+        return re.sub(r'(?<![">:])\b([\w.+-]+@hoptoit\.events)\b', r'<a href="mailto:\1">\1</a>', h)
+    items = "".join(f"<details><summary>{esc(q)}</summary><p>{answer(a)}</p></details>" for q, a in faqs)
     return f"""<section id="faq"><div class="wrap">
   <span class="eyebrow">FAQ</span>
   <h2 class="h2" style="margin-bottom:32px">{title}</h2>
@@ -1384,7 +1392,7 @@ def donut_fest_lv():
     <div class="take g"><h3>Donut Shops and Vendors</h3><p>Show off your best donuts, reach new customers and compete for the crown.</p><a href="{link('events/donut-fest-las-vegas/vendors/')}">Apply to vend &rarr;</a></div>
   </div>
 </div></section>
-{faq_section(faqs)}
+{faq_section(faqs, links={"sponsorship packages": "donutfestvegas.html", "vendor application page": "events/donut-fest-las-vegas/vendors/"})}
 {related_section([("All Signature Events", "events/"), ("Festival & Community Events", "festival-event-planning/"), ("Las Vegas Event Planning", "locations/las-vegas/"), ("How to Plan a Food Festival", "blog/how-to-plan-a-food-festival/") if (ROOT / "blog" / "how-to-plan-a-food-festival").exists() else ("Brand Activations", "brand-activations/")], "Explore More")}
 <script src="https://www.eventbrite.com/static/widgets/eb_widgets.js"></script>
 <script>
