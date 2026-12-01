@@ -13,7 +13,9 @@ never served.
 
 Also writes sitemap.xml, robots.txt, llms.txt and 404.html.
 """
+import datetime
 import json
+import re
 import sys
 from pathlib import Path
 from urllib.parse import quote
@@ -216,6 +218,7 @@ def header(active):
         <div class="mega" id="mega"><div class="mega-inner">{cols}
           <div class="mega-cta"><p>Not sure what kind of event you need?</p><a class="btn btn-gold btn-sm" href="{plan()}">Plan Your Event</a></div>
           <a class="mega-all" href="{link('services/')}">See all event planning services &rarr;</a>
+          <a class="mega-all" href="{link('blog/')}">Event planning guides &amp; blog &rarr;</a>
         </div></div>
       </li>
       {links}
@@ -260,6 +263,7 @@ def footer():
         <h5 style="margin-top:28px">Locations</h5><ul>{cities}</ul></div>
       <div><h5>Company</h5><ul>
         <li><a href="{link('about/')}">About Us</a></li>
+        <li><a href="{link('blog/')}">Blog &amp; Planning Guides</a></li>
         <li><a href="{link('about/#press')}">Press</a></li>
         <li><a href="{plan()}">Contact</a></li>
         <li><a href="{link('privacypolicy.html')}">Privacy Policy</a></li></ul></div>
@@ -938,7 +942,7 @@ def city_page(c, p):
 # ------------------------------------------------------------------ budget calculator
 # STARTING ESTIMATES FOR REVIEW. Replace with Hop To It's real pricing, then set
 # CALC_CONFIRMED = True so the page is indexed and listed in the sitemap.
-CALC_CONFIRMED = False
+CALC_CONFIRMED = True
 CALC_RATES = {
     "types": {
         "corporate": {"label": "Corporate event or party", "factor": 1.0, "planType": "Corporate Event"},
@@ -953,7 +957,8 @@ CALC_RATES = {
     # Corporate events, openings, fundraisers, private parties
     "items": [
         {"id": "food", "label": "Food", "unit": "guest", "low": 25, "high": 60, "on": True},
-        {"id": "bar", "label": "Bar & beverages", "unit": "hour", "low": 50, "high": 100, "on": True},
+        {"id": "bar", "label": "Bartender service", "unit": "hour", "low": 50, "high": 100, "on": True},
+        {"id": "drinks", "label": "Drinks (beer, wine, cocktails)", "unit": "guest", "low": 8, "high": 15, "on": True},
         {"id": "ent", "label": "Entertainment (DJ, hosts, performers)", "unit": "flat", "low": 800, "high": 3500, "on": True},
         {"id": "decor", "label": "Rentals & decor", "unit": "guest", "low": 10, "high": 35, "on": True},
         {"id": "photo", "label": "Photography & video", "unit": "flat", "low": 500, "high": 2500, "on": False},
@@ -1571,6 +1576,131 @@ def not_found():
     _absolute = False
 
 
+# ---------------- Blog ----------------
+import markdown as _md  # noqa: E402
+
+BLOG_DIR = ROOT / "_src" / "blog"
+
+
+def load_posts():
+    posts = []
+    for f in sorted(BLOG_DIR.glob("*.md")):
+        raw = f.read_text()
+        _, fm, body = raw.split("---", 2)
+        meta = {}
+        for line in fm.strip().splitlines():
+            k, v = line.split(":", 1)
+            meta[k.strip()] = v.strip()
+        meta["body"] = body.strip()
+        meta["links"] = [x.strip() for x in meta.get("links", "").split(",") if x.strip()]
+        posts.append(meta)
+    return sorted(posts, key=lambda p: p["published"], reverse=True)
+
+
+def _fmt_date(d):
+    y, m, dd = d.split("-")
+    return f'{["January","February","March","April","May","June","July","August","September","October","November","December"][int(m) - 1]} {int(dd)}, {y}'
+
+
+def _post_html(p):
+    html = _md.markdown(p["body"], extensions=["tables"])
+    html = re.sub(r'href="/([^"]*)"', lambda m: f'href="{link(m.group(1))}"', html)
+    if "{{photo}}" in html:
+        fig = (f'<figure class="post-fig">{ph(p["photo"], "", "min-height:360px")}'
+               f'<figcaption>{esc(p.get("photo_caption", ""))}</figcaption></figure>')
+        html = html.replace("<p>{{photo}}</p>", fig).replace("{{photo}}", fig)
+    html = html.replace("<table>", '<div class="table-wrap"><table>').replace("</table>", "</table></div>")
+    return html
+
+
+def _post_faqs(p):
+    part = p["body"].split("## Frequently asked questions", 1)
+    if len(part) < 2:
+        return []
+    faqs = []
+    for block in re.split(r"\n### ", "\n" + part[1])[1:]:
+        q, _, a = block.partition("\n")
+        a = a.strip().split("\n\n")[0]
+        a = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", a)
+        faqs.append((q.strip(), a))
+    return faqs
+
+
+def blog_post(p):
+    slug = f'blog/{p["slug"]}/'
+    set_depth(slug)
+    url = SITE + "/" + slug
+    crumbs = [("Home", ""), ("Blog", "blog/"), (p["title"], slug)]
+    body_html = _post_html(p)
+    rel = [(BY_SLUG[s]["name"], s + "/") for s in p["links"] if s in BY_SLUG]
+    rel = rel[:3] + [("Event Budget Calculator", "tools/event-budget-calculator/")]
+    found = photo_for(p.get("photo", ""))
+    body = f"""<section class="dark hero post-hero"><div class="wrap post-wrap">
+  {crumbs_html(crumbs)}
+  <span class="eyebrow gold">{esc(p["category"])}</span>
+  <h1>{esc(p["title"])}</h1>
+  <p class="post-meta">By {esc(p["author"])} &middot; Updated <time datetime="{p["updated"]}">{_fmt_date(p["updated"])}</time></p>
+</div></section>
+<section class="post-section"><div class="wrap post-wrap"><article class="prose">{body_html}</article></div></section>
+{related_section(rel, "Plan It With Hop To It")}"""
+    image = SITE + "/assets/photos/" + found[0].rsplit("/", 1)[1] if found else SITE + "/assets/og-image.jpg"
+    post_ld = {"@type": "BlogPosting", "@id": url + "#post", "headline": p["title"], "description": p["description"],
+               "datePublished": p["published"], "dateModified": p["updated"], "image": image,
+               "author": {"@id": ORG_ID} if p["author"] == "Hop To It Events" else {"@type": "Person", "name": p["author"]},
+               "publisher": {"@id": ORG_ID}, "mainEntityOfPage": {"@id": url + "#webpage"},
+               "articleSection": p["category"], "inLanguage": "en-US"}
+    graph = [org(), website()] + webpage(url, p["title"], p["description"], crumbs) + [post_ld]
+    faqs = _post_faqs(p)
+    if faqs:
+        graph.append(faq_ld(url, faqs))
+    page(slug, p["title"] + " | Hop To It Events", p["description"], "blog", body, graph)
+
+
+def blog_index(posts):
+    slug = "blog/"
+    set_depth(slug)
+    url = SITE + "/" + slug
+    title = "Event Planning Guides & Blog | Hop To It Events"
+    desc = "Event planning guides from Hop To It Events: corporate event costs, planning checklists, team building ideas, festival tips and city guides."
+    crumbs = [("Home", ""), ("Blog", slug)]
+    cards = "".join(f'<a class="card card-link post-card reveal" href="{link("blog/" + p["slug"] + "/")}">{ph(p["photo"], TONES[i % len(TONES)])}'
+                    f'<div class="card-body"><span class="eyebrow pink">{esc(p["category"])}</span><h3>{esc(p["title"])}</h3>'
+                    f'<p>{esc(p["description"])}</p><p class="post-meta">{_fmt_date(p["updated"])}</p></div></a>'
+                    for i, p in enumerate(posts))
+    body = f"""<section class="dark hero"><div class="wrap">
+  {crumbs_html(crumbs)}
+  <h1>Event Planning <span class="pink">Guides</span></h1>
+  <p class="lede">Straight answers on what events cost, how to plan them and what works, from a team that has produced events in 30+ U.S. markets since 2010.</p>
+</div></section>
+<section><div class="wrap"><div class="grid-3">{cards}</div></div></section>"""
+    items = [{"@type": "ListItem", "position": i + 1, "url": f'{SITE}/blog/{p["slug"]}/', "name": p["title"]} for i, p in enumerate(posts)]
+    graph = [org(), website()] + webpage(url, title, desc, crumbs, "CollectionPage") + [
+        {"@type": "Blog", "@id": url + "#blog", "name": "Hop To It Events Blog", "url": url, "publisher": {"@id": ORG_ID}},
+        {"@type": "ItemList", "itemListElement": items}]
+    page(slug, title, desc, "blog", body, graph)
+
+
+def blog_feed(posts):
+    items = "".join(f"""  <item><title>{esc(p["title"])}</title><link>{SITE}/blog/{p["slug"]}/</link><guid>{SITE}/blog/{p["slug"]}/</guid>
+    <pubDate>{datetime.date.fromisoformat(p["published"]).strftime("%a, %d %b %Y")} 08:00:00 -0800</pubDate><description>{esc(p["description"])}</description></item>
+""" for p in posts)
+    (ROOT / "blog").mkdir(exist_ok=True)
+    (ROOT / "blog" / "feed.xml").write_text(f"""<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel><title>Hop To It Events Blog</title><link>{SITE}/blog/</link>
+<description>Event planning guides from Hop To It Events</description><language>en-us</language>
+{items}</channel></rss>
+""")
+
+
+def blog():
+    posts = load_posts()
+    for p in posts:
+        blog_post(p)
+    blog_index(posts)
+    blog_feed(posts)
+    return posts
+
+
 def sitemap():
     paths = INDEXED + ["donutfestvegas.html"]
     urls = "".join(f"  <url><loc>{SITE}/{p}</loc><lastmod>{UPDATED}</lastmod></url>\n" for p in paths)
@@ -1614,6 +1744,10 @@ def llms():
         for p in c["pages"]:
             if p["phase"] <= PUBLISH_PHASE:
                 lines.append(f"  - [{p['name']} in {c['city']}]({SITE}/locations/{c['slug']}/{p['slug']}/)")
+    posts = load_posts()
+    if posts:
+        lines += ["", "## Blog: event planning guides", ""]
+        lines += [f"- [{p['title']}]({SITE}/blog/{p['slug']}/): {p['description']}" for p in posts]
     lines += ["", "## Pages", "",
               f"- [Home]({SITE}/): what Hop To It Events does and who it works with",
               f"- [All services]({SITE}/services/)",
@@ -1638,7 +1772,7 @@ if __name__ == "__main__":
         for p in c["pages"]:
             city_page(c, p)
     _city = None
-    events(); about(); vendors_page(); plan_page(); calculator_page(); not_found()
+    events(); about(); vendors_page(); blog(); plan_page(); calculator_page(); not_found()
     sitemap(); robots(); llms()
     if MISSING_SHOTS:
         print('placeholders with no shot in photos.py:', sorted(MISSING_SHOTS))
