@@ -111,13 +111,20 @@ function sendEmails_(d) {
   try {
     MailApp.sendEmail({
       to: d.email, replyTo: CONFIG.replyTo, name: 'Donut Fest',
-      subject: 'We received your Donut Fest Las Vegas vendor application',
+      subject: "You're on the list for Donut Fest Las Vegas! 🍩",
       body: 'Hi ' + d.contact + ',\n\n' +
-        'Thanks for applying to be a vendor at ' + CONFIG.eventName + '!\n\n' +
-        'When: ' + CONFIG.eventWhen + '\nWhere: ' + CONFIG.eventWhere + '\n\n' +
-        'We will review your application and follow up with next steps, including load-in details. ' +
-        'Submitting an application does not guarantee a vendor spot.\n\n' +
-        'Questions? Reply to this email.\n\nDonut Fest, produced by Hop To It Events\nhttps://hoptoit.events/events/donut-fest-las-vegas/'
+        "You're on the list! Thanks for applying to be a vendor at " + CONFIG.eventName + ". " +
+        "We'll reach out a week before the event with full load-in details.\n\n" +
+        'When: ' + CONFIG.eventWhen + '\n' +
+        'Where: ' + CONFIG.eventWhere + '\n\n' +
+        "What's next: we'll review your application and reach out with confirmation, load-in time and setup details " +
+        "as the event gets closer. Submitting an application doesn't guarantee a vendor spot.\n\n" +
+        'A few reminders:\n' +
+        '• Plan at least a ¼-donut sample (or 1 oz. beverage sample) per guest.\n' +
+        '• All donuts must be made off-site unless you get permission in advance.\n' +
+        "• Bring decorations, coupons and giveaways to make your table stand out. Guests vote for Las Vegas' Favorite Donut!\n\n" +
+        'Questions? Just reply to this email.\n\n' +
+        'See you there,\nMatt Hensler\nDonut Fest, produced by Hop To It Events\nhttps://hoptoit.events/events/donut-fest-las-vegas/'
     });
   } catch (err) { console.error('vendor email', err); }
   try {
