@@ -89,7 +89,7 @@ city(slug="las-vegas", city="Las Vegas", state="NV", short="Vegas", region="the 
      areas=[("Strip & Downtown", ["The Strip", "Downtown", "Arts District", "Fremont Street"]),
             ("Valley", ["Summerlin", "Henderson", "Green Valley", "Spring Valley", "North Las Vegas"])],
      nearby=["phoenix", "orange-county", "los-angeles"], worked=True,
-     note="Hop To It produces Donut Fest Las Vegas, with the next edition scheduled for January 24, 2027.")
+     note="Hop To It produces Donut Fest Las Vegas, with the next edition scheduled for Sunday, January 24, 2027.")
 
 city(slug="phoenix", city="Phoenix", state="AZ", short="Phoenix", region="the Phoenix metro area",
      hook="Phoenix's event season flips the usual calendar: the best outdoor months are fall through spring, when the rest of the country is cold.",

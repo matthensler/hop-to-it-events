@@ -69,6 +69,8 @@ SITE = "https://hoptoit.events"
 UPDATED = "2026-11-19"
 ORG_ID = SITE + "/#organization"
 TICKETS_DONUT_FEST_LV = "https://donutfestvegas2027.eventbrite.com/"
+EB_DONUT_FEST_LV = "2000324335936"
+DF_LV_VENDORS_URL = ""   # Donut Fest LV vendor Apps Script web app (.../exec); empty = email fallback   # Eventbrite event ID for the embedded checkout
 GCL = "https://globalchefleague.com"
 GCL_CB = GCL + "/chef-battle/"  # Chef Battle on Global Chef League (cross-link)
 
@@ -1315,8 +1317,8 @@ def events():
       <h3>Chef Battle California Tour<small>Live culinary competitions in 25 California markets</small></h3><span class="loc">California</span>
       <a class="btn btn-pink btn-sm" href="{GCL_CB}" target="_blank" rel="noopener">Details</a></div>
     <div class="date-row"><div class="d"><small>Jan 2027</small><b>24</b></div><div class="e" aria-hidden="true">&#127849;</div>
-      <h3>Donut Fest Las Vegas<small>Saturday, January 24, 2027 &middot; 12&ndash;5 PM</small></h3><span class="loc">Las Vegas</span>
-      <a class="btn btn-pink btn-sm" href="{TICKETS_DONUT_FEST_LV}" target="_blank" rel="noopener">Get tickets</a></div>
+      <h3>Donut Fest Las Vegas<small>Sunday, January 24, 2027 &middot; 12&ndash;5 PM</small></h3><span class="loc">Las Vegas</span>
+      <a class="btn btn-pink btn-sm" href="{link('events/donut-fest-las-vegas/')}">Get tickets</a></div>
   </div>
   <p class="note">Sponsoring Donut Fest Las Vegas? <a href="{link('donutfestvegas.html')}" style="color:var(--pink);font-weight:700">See sponsorship packages</a>.</p>
 </div></section>
@@ -1335,8 +1337,155 @@ def events():
                              "address": {"@type": "PostalAddress", "addressLocality": "Las Vegas",
                                          "addressRegion": "NV", "addressCountry": "US"}},
                 "organizer": {"@id": ORG_ID},
-                "offers": {"@type": "Offer", "url": TICKETS_DONUT_FEST_LV}}
+                "offers": {"@type": "Offer", "url": SITE + "/events/donut-fest-las-vegas/"}}
     graph = [org(), website()] + webpage(url, title, desc, crumbs, "CollectionPage") + [event_ld, faq_ld(url, faqs)]
+    page(slug, title, desc, "events", body, graph)
+
+
+def donut_fest_lv():
+    slug = "events/donut-fest-las-vegas/"
+    set_depth(slug)
+    url = SITE + "/" + slug
+    title = "Donut Fest Las Vegas 2027 Tickets | Sunday, January 24"
+    desc = ("Donut Fest Las Vegas is Sunday, January 24, 2027, 12-5 PM. Sample donuts from local Las Vegas shops, "
+            "vote for the city's favorite donut and get tickets here.")
+    crumbs = [("Home", ""), ("Our Events", "events/"), ("Donut Fest Las Vegas", slug)]
+    faqs = [("When is Donut Fest Las Vegas?", "Sunday, January 24, 2027, from 12 to 5 PM."),
+            ("Where is Donut Fest Las Vegas?", "At Container Park in Las Vegas, Nevada. Entry details are included with your tickets."),
+            ("How do I buy tickets?", "Choose your tickets in the checkout on this page. Tickets are sold through Eventbrite, and your confirmation and tickets arrive by email."),
+            ("What happens at Donut Fest?", "Guests sample donuts from local shops and help choose Las Vegas' favorite donut. See the ticket descriptions for what each ticket includes."),
+            ("Can my donut shop or business take part?", "Yes. Participation is free for donut shops and non-alcoholic beverage vendors. Apply on the Donut Fest Las Vegas vendor application page."),
+            ("How can my brand sponsor Donut Fest Las Vegas?", "Sponsorships range from $500 to $20,000 for the presenting sponsor. See the sponsorship packages or email hello@hoptoit.events.")]
+    body = f"""<section class="dark hero"><div class="wrap">
+  {crumbs_html(crumbs)}
+  <span class="eyebrow pink">Sunday, January 24, 2027 &middot; 12&ndash;5 PM &middot; Container Park, Las Vegas</span>
+  <h1>Donut Fest <span class="pink">Las Vegas</span></h1>
+  <p class="lede">The sweetest afternoon in Vegas. Sample donuts from the city&rsquo;s best local shops and help name Las Vegas&rsquo; Favorite Donut, with an estimated 1,000 donut lovers at Container Park.</p>
+  <div class="hero-ctas"><a class="btn btn-pink" href="#tickets">Get tickets</a>
+    <a class="btn btn-ghost" href="{link('donutfestvegas.html')}">Become a sponsor</a></div>
+</div></section>
+
+<section id="tickets"><div class="wrap df-tix">
+  <div class="sec-head"><h2>Get Your Tickets</h2><span class="eyebrow muted" style="margin:0">Secure checkout by Eventbrite</span></div>
+  <div id="eventbrite-widget-container-{EB_DONUT_FEST_LV}" class="eb-box"></div>
+  <p class="note">Checkout not loading? <a href="{TICKETS_DONUT_FEST_LV}" target="_blank" rel="noopener" style="color:var(--pink);font-weight:700">Buy tickets on Eventbrite</a>.</p>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap event-photos">
+  {ph("Donut Fest Las Vegas crowd", "", "min-height:420px")}
+  {ph("Donut Fest donuts", "", "min-height:420px")}
+</div></section>
+
+<section class="dark"><div class="wrap">
+  <div class="sec-head"><h2>Be Part of Donut Fest</h2></div>
+  <div class="grid-4b" style="grid-template-columns:repeat(auto-fit,minmax(240px,1fr))">
+    <div class="take p"><h3>Taste and Vote</h3><p>Sample donuts from local Las Vegas shops and cast your vote for the city&rsquo;s favorite donut.</p><a href="#tickets">Get tickets &rarr;</a></div>
+    <div class="take w"><h3>Sponsor</h3><p>Put your brand in front of a crowd of food lovers, with packages from $500 to $20,000.</p><a href="{link('donutfestvegas.html')}">Sponsorship packages &rarr;</a></div>
+    <div class="take g"><h3>Donut Shops and Vendors</h3><p>Show off your best donuts, reach new customers and compete for the crown.</p><a href="{link('events/donut-fest-las-vegas/vendors/')}">Apply to vend &rarr;</a></div>
+  </div>
+</div></section>
+{faq_section(faqs)}
+{related_section([("All Signature Events", "events/"), ("Festival & Community Events", "festival-event-planning/"), ("Las Vegas Event Planning", "locations/las-vegas/"), ("How to Plan a Food Festival", "blog/how-to-plan-a-food-festival/") if (ROOT / "blog" / "how-to-plan-a-food-festival").exists() else ("Brand Activations", "brand-activations/")], "Explore More")}
+<script src="https://www.eventbrite.com/static/widgets/eb_widgets.js"></script>
+<script>
+(function () {{
+  function go() {{
+    if (!window.EBWidgets) return;
+    window.EBWidgets.createWidget({{
+      widgetType: 'checkout',
+      eventId: '{EB_DONUT_FEST_LV}',
+      iframeContainerId: 'eventbrite-widget-container-{EB_DONUT_FEST_LV}',
+      iframeContainerHeight: 560,
+      onOrderComplete: function () {{
+        window.dataLayer = window.dataLayer || [];
+        window.dataLayer.push({{ event: 'ticket_purchase', event_name: 'Donut Fest Las Vegas 2027' }});
+        if (typeof window.gtag === 'function') window.gtag('event', 'ticket_purchase', {{ event_name: 'Donut Fest Las Vegas 2027' }});
+      }}
+    }});
+  }}
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', go); else go();
+}})();
+</script>
+"""
+    event_ld = {"@type": "Event", "@id": url + "#event", "name": "Donut Fest Las Vegas 2027", "url": url,
+                "startDate": "2027-01-24T12:00:00-08:00", "endDate": "2027-01-24T17:00:00-08:00",
+                "eventStatus": "https://schema.org/EventScheduled",
+                "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+                "description": "A donut festival in Las Vegas where guests sample donuts from local shops and vote for the city's favorite donut.",
+                "image": SITE + "/assets/photos/" + (photo_for("Donut Fest Las Vegas crowd") or ["x/og-image.jpg"])[0].rsplit("/", 1)[1],
+                "location": {"@type": "Place", "name": "Container Park",
+                             "address": {"@type": "PostalAddress", "streetAddress": "707 E Fremont St", "addressLocality": "Las Vegas",
+                                         "addressRegion": "NV", "postalCode": "89101", "addressCountry": "US"}},
+                "organizer": {"@id": ORG_ID},
+                "offers": {"@type": "Offer", "url": url, "availability": "https://schema.org/InStock"}}
+    graph = [org(), website()] + webpage(url, title, desc, crumbs) + [event_ld, faq_ld(url, faqs)]
+    page(slug, title, desc, "events", body, graph)
+
+
+def donut_fest_lv_vendors():
+    slug = "events/donut-fest-las-vegas/vendors/"
+    set_depth(slug)
+    url = SITE + "/" + slug
+    title = "Donut Fest Las Vegas Vendor Application | January 24, 2027"
+    desc = ("Apply to vend at Donut Fest Las Vegas on Sunday, January 24, 2027 at Container Park. Free for donut shops "
+            "and non-alcoholic beverage vendors. Share samples and compete for Favorite Donut.")
+    crumbs = [("Home", ""), ("Our Events", "events/"), ("Donut Fest Las Vegas", "events/donut-fest-las-vegas/"), ("Vendors", slug)]
+    def radios(name, opts):
+        return "".join(f'<label class="check"><input type="radio" name="{name}" value="{o}" required> {o}</label>' for o in opts)
+    yn = ["Yes", "No"]
+    form = f"""<form class="form-card vendor-form" id="df-vendor-form" data-endpoint="{DF_LV_VENDORS_URL}" data-mailto="matt@hoptoit.events" novalidate>
+      <input type="text" name="website_url_hp" tabindex="-1" autocomplete="off" aria-hidden="true" class="hp">
+      <input type="hidden" name="started">
+      <h3 class="vf-h">Your business</h3>
+      <div class="field"><label for="d-biz">Business name <span class="req">*</span></label><input id="d-biz" name="business" required maxlength="120" autocomplete="organization"></div>
+      <div class="field-row">
+        <div class="field"><label for="d-contact">Contact person <span class="req">*</span></label><input id="d-contact" name="contact" required maxlength="100" autocomplete="name"></div>
+        <div class="field"><label for="d-type">Vendor type <span class="req">*</span></label><select id="d-type" name="vendor_type" required><option value="">Select</option><option>Donut shop</option><option>Non-alcoholic beverage</option><option>Other</option></select></div>
+      </div>
+      <div class="field-row">
+        <div class="field"><label for="d-email">Email <span class="req">*</span></label><input id="d-email" type="email" name="email" required maxlength="254" autocomplete="email"></div>
+        <div class="field"><label for="d-phone">Contact cell phone <span class="req">*</span></label><input id="d-phone" type="tel" name="phone" required maxlength="30" autocomplete="tel"></div>
+      </div>
+      <div class="field"><label for="d-social">Instagram or website</label><input id="d-social" name="social" maxlength="200" placeholder="@handle or https://"></div>
+      <div class="field"><label for="d-prod">Briefly describe the product(s) you plan to sample <span class="req">*</span></label><textarea id="d-prod" name="products" required maxlength="1500"></textarea></div>
+      <h3 class="vf-h">Event details</h3>
+      <fieldset class="field"><legend class="lbl">Do you agree that all donuts must be prepared off-site unless specific advance permission is obtained? <span class="req">*</span></legend><div class="cbs inline">{radios("offsite", yn)}</div></fieldset>
+      <fieldset class="field"><legend class="lbl">Do you want to participate in our FREE DONUTS FOR A YEAR giveaway? You&rsquo;d be asked to give away 1 dozen donuts per month for a year. <span class="req">*</span></legend><div class="cbs inline">{radios("giveaway", yn)}</div></fieldset>
+      <fieldset class="field"><legend class="lbl">Are you interested in sponsoring the donut eating contest or other sponsorship opportunities? <span class="req">*</span></legend><div class="cbs inline">{radios("sponsor", yn)}</div></fieldset>
+      <h3 class="vf-h">Agreements</h3>
+      <label class="check consent"><input type="checkbox" name="agree_samples" value="yes" required><span>I agree to provide at least a &frac14; donut per sample, or a 1 oz. beverage sample, per guest, planned for about 1,000 guests. <span class="req">*</span></span></label>
+      <label class="check consent"><input type="checkbox" name="agree_commit" value="yes" required><span>Participation is free; however, my confirmation commits my business to attending and providing samples for the full event. If we can no longer attend, we will let Donut Fest know as soon as possible. <span class="req">*</span></span></label>
+      <label class="check consent"><input type="checkbox" name="agree_comply" value="yes" required><span>By confirming participation, I agree to comply with all applicable local, state and venue rules, including health department requirements. <span class="req">*</span></span></label>
+      <div class="form-foot"><p>Free to participate. Applying does not guarantee a vendor spot.</p><button class="btn btn-pink" type="submit">Submit Vendor Application</button></div>
+      <p class="form-note" role="status" aria-live="polite"></p>
+    </form>"""
+    body = f"""<section class="dark hero"><div class="wrap">
+  {crumbs_html(crumbs)}
+  <span class="eyebrow pink">Sunday, January 24, 2027 &middot; 12&ndash;5 PM &middot; Container Park, Las Vegas</span>
+  <h1>Donut Fest Las Vegas <span class="pink">Vendor Application</span></h1>
+  <p class="lede">Have the best donuts in Las Vegas? Join Donut Fest for a chance to win <b>Favorite Donut</b> and introduce your business to an estimated <b>1,000 donut lovers</b>.</p>
+</div></section>
+<section><div class="wrap df-vendor">
+  <div class="df-info">
+    <h2>What to know</h2>
+    <dl>
+      <dt>What</dt><dd>Share samples, reach new customers and compete for the crowd&rsquo;s vote for Favorite Donut.</dd>
+      <dt>When</dt><dd>Sunday, January 24, 2027, 12&ndash;5 PM</dd>
+      <dt>Where</dt><dd>Container Park, Las Vegas, NV</dd>
+      <dt>Estimated attendance</dt><dd>1,000 guests</dd>
+      <dt>Cost</dt><dd>No fee to participate. Just bring your best bites or sips.</dd>
+      <dt>Samples</dt><dd><b>Donut vendors:</b> at least a &frac14;-donut sample per guest. Want to make a bigger impression? Offer a &frac12; or whole donut.<br><b>Non-alcoholic beverage vendors:</b> at least a 1 oz. sample per guest.</dd>
+      <dt>Requirements</dt><dd>All donuts must be prepared off-site unless you receive permission in advance. Plan your sample quantities for the estimated attendance.</dd>
+      <dt>We provide</dt><dd>Marketing through Donut Fest&rsquo;s promotion, one vendor table for sampling and one vendor sign.</dd>
+    </dl>
+    <p>Make your space your own: bring decorations, coupons and giveaways to create an experience that brings guests back to your business.</p>
+    <p>Questions? Email <a href="mailto:matt@hoptoit.events">matt@hoptoit.events</a>.</p>
+  </div>
+  <div>{form}</div>
+</div></section>
+{related_section([("Donut Fest Las Vegas Tickets", "events/donut-fest-las-vegas/"), ("Sponsor Donut Fest", "donutfestvegas.html"), ("Join Our Vendor Network", "vendors/")], "Explore More")}
+"""
+    graph = [org(), website()] + webpage(url, title, desc, crumbs)
     page(slug, title, desc, "events", body, graph)
 
 
@@ -1787,7 +1936,7 @@ def llms():
               f"- [Plan your event]({SITE}/plan-your-event/): inquiry form",
               f"- [Donut Fest Las Vegas sponsorship]({SITE}/donutfestvegas.html)", "",
               "## Upcoming events", "",
-              f"- Donut Fest Las Vegas: Saturday, January 24, 2027, 12-5 PM. Tickets: {TICKETS_DONUT_FEST_LV}",
+              f"- Donut Fest Las Vegas: Sunday, January 24, 2027, 12-5 PM. Tickets: {SITE}/events/donut-fest-las-vegas/",
               f"- Chef Battle California Tour: January-March 2027 across 25 California markets. Details: {GCL_CB}", ""]
     (ROOT / "llms.txt").write_text("\n".join(lines))
     print("wrote llms.txt")
@@ -1803,7 +1952,7 @@ if __name__ == "__main__":
         for p in c["pages"]:
             city_page(c, p)
     _city = None
-    events(); about(); vendors_page(); blog(); plan_page(); calculator_page(); not_found()
+    events(); donut_fest_lv(); donut_fest_lv_vendors(); about(); vendors_page(); blog(); plan_page(); calculator_page(); not_found()
     sitemap(); robots(); llms()
     if MISSING_SHOTS:
         print('placeholders with no shot in photos.py:', sorted(MISSING_SHOTS))

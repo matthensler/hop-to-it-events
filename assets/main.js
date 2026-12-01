@@ -246,3 +246,63 @@ document.addEventListener('click', function (e) {
   window.dataLayer = window.dataLayer || [];
   window.dataLayer.push({ event: 'phone_click' });
 });
+
+// Donut Fest Las Vegas vendor application. Posts to its Apps Script web app (data-endpoint);
+// without one, the visitor's email app opens with the answers filled in.
+(function () {
+  var form = document.getElementById('df-vendor-form');
+  if (!form) return;
+  var started = form.querySelector('[name="started"]');
+  started.value = Date.now();
+  var note = form.querySelector('.form-note');
+  var btn = form.querySelector('button[type="submit"]');
+  function fail(msg, el) {
+    note.className = 'form-note show err'; note.textContent = msg;
+    if (el) { var f = el.closest('.field, fieldset, .check'); if (f) f.classList.add('invalid'); el.focus && el.focus(); }
+    return false;
+  }
+  function validate() {
+    form.querySelectorAll('.invalid').forEach(function (x) { x.classList.remove('invalid'); });
+    var req = form.querySelectorAll('input[required]:not([type=radio]):not([type=checkbox]), select[required], textarea[required]');
+    for (var i = 0; i < req.length; i++) {
+      var el = req[i], name = el.labels[0] ? el.labels[0].textContent.replace('*', '').trim() : 'all required fields';
+      if (!el.value.trim()) return fail('Please fill in ' + name + '.', el);
+      if (!el.checkValidity()) return fail('Please check ' + name + '.', el);
+    }
+    var groups = ['offsite', 'giveaway', 'sponsor'];
+    for (var g = 0; g < groups.length; g++) {
+      if (!form.querySelector('[name="' + groups[g] + '"]:checked')) return fail('Please answer every Yes/No question.', form.querySelector('[name="' + groups[g] + '"]'));
+    }
+    var boxes = form.querySelectorAll('input[type=checkbox][required]');
+    for (var b = 0; b < boxes.length; b++) if (!boxes[b].checked) return fail('Please check each agreement to apply.', boxes[b]);
+    return true;
+  }
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    if (!validate()) return;
+    var data = new FormData(form);
+    data.set('source_url', location.href);
+    var url = form.dataset.endpoint;
+    if (!url) {
+      var lines = [];
+      data.forEach(function (v, k) { if (v && !/^(started|website_url_hp)$/.test(k)) lines.push(k + ': ' + v); });
+      location.href = 'mailto:' + form.dataset.mailto + '?subject=' + encodeURIComponent('Donut Fest LV vendor application: ' + data.get('business')) +
+        '&body=' + encodeURIComponent(lines.join('\n'));
+      return;
+    }
+    btn.disabled = true; btn.textContent = 'Sending…';
+    note.className = 'form-note';
+    fetch(url, { method: 'POST', mode: 'no-cors', body: new URLSearchParams(data) })
+      .then(function () {
+        if (typeof window.gtag === 'function') window.gtag('event', 'vendor_signup', { event_name: 'Donut Fest Las Vegas 2027', vendor_category: data.get('vendor_type') });
+        window.dataLayer = window.dataLayer || [];
+        window.dataLayer.push({ event: 'vendor_signup', event_name: 'Donut Fest Las Vegas 2027', vendor_category: data.get('vendor_type') });
+        form.reset(); started.value = Date.now();
+        note.className = 'form-note show';
+        note.textContent = 'Thank you! Your Donut Fest Las Vegas vendor application is in. Check your email for a confirmation, and we will follow up with next steps.';
+        note.scrollIntoView({ block: 'center', behavior: 'smooth' });
+      })
+      .catch(function () { fail('Something went wrong sending your application. Please try again, or email ' + form.dataset.mailto + '.'); })
+      .then(function () { btn.disabled = false; btn.textContent = 'Submit Vendor Application'; });
+  });
+})();
