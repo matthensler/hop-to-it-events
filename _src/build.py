@@ -1889,6 +1889,16 @@ def blog():
     return posts
 
 
+
+def check_analytics():
+    """Every page on the site must load Google Tag Manager (GA4 runs inside it).
+    Fails the build, including the scheduled blog publish, if a page is missing it."""
+    missing = [str(f.relative_to(ROOT)) for f in ROOT.rglob("*.html")
+               if not any(part.startswith((".", "_")) for part in f.relative_to(ROOT).parts)
+               and GTM_ID not in f.read_text(errors="ignore")]
+    if missing:
+        raise SystemExit("Pages missing Google Analytics (GTM " + GTM_ID + "): " + ", ".join(missing[:20]))
+
 def sitemap():
     paths = INDEXED + ["donutfestvegas.html"]
     urls = "".join(f"  <url><loc>{SITE}/{p}</loc><lastmod>{UPDATED}</lastmod></url>\n" for p in paths)
@@ -1961,6 +1971,7 @@ if __name__ == "__main__":
             city_page(c, p)
     _city = None
     events(); donut_fest_lv(); donut_fest_lv_vendors(); about(); vendors_page(); blog(); plan_page(); calculator_page(); not_found()
+    check_analytics()
     sitemap(); robots(); llms()
     if MISSING_SHOTS:
         print('placeholders with no shot in photos.py:', sorted(MISSING_SHOTS))
