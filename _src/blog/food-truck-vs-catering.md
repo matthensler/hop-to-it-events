@@ -6,8 +6,8 @@ category: Planning Guides
 published: 2026-12-01
 updated: 2026-12-01
 author: Hop To It Events
-photo: Company picnic
-photo_caption: Staff serving a buffet line at an outdoor company event
+photo: Company Picnics
+photo_caption: A catered buffet at an outdoor company celebration
 links: food-truck-catering, corporate-event-planning, employee-appreciation-events
 ---
 Choose **food trucks** when guests will arrive over time, stand and mingle, and the event is outdoors or near a parking lot. Choose **traditional catering** when everyone needs to eat at the same time, sit for a program or stay indoors where a truck can't reach. Many company events use both: catering for a seated portion and trucks for the rest.
