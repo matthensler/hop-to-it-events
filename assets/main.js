@@ -93,7 +93,7 @@
   // Inquiry forms. With data-leads set (a Google Apps Script web app URL) a
   // submission is saved to the leads sheet and emailed to the team. Without it,
   // the visitor's email app opens with every answer filled in.
-  document.querySelectorAll('form[data-mailto]').forEach(function (form) {
+  document.querySelectorAll('form[data-mailto]:not(.vendor-form)').forEach(function (form) {
     form.addEventListener('submit', function (e) {
       e.preventDefault();
       if (!form.reportValidity()) return;
