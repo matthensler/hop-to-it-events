@@ -418,3 +418,5 @@ fieldset{min-width:0;border:0}
 .prose .table-wrap{overflow-x:auto;margin:8px 0 18px;border:1px solid var(--line);border-radius:14px}.prose table{width:100%;border-collapse:collapse;font-size:15px;line-height:1.45}.prose th,.prose td{padding:12px 14px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}.prose th{background:var(--cream);font-family:var(--head);font-weight:600}.prose tr:last-child td{border-bottom:0}.prose td[style*="right"],.prose th[style*="right"]{text-align:right}
 .post-fig{margin:28px 0 32px}.post-fig .ph{border-radius:18px;overflow:hidden}.post-fig figcaption{font-size:14px;color:var(--muted);margin-top:10px}
 .mega-all + .mega-all{margin-top:-8px}
+.foot-right .tel{margin-right:18px}.plan-left a.tel{display:block;margin-bottom:6px}.cta-band .tel{color:inherit;text-decoration:underline;white-space:nowrap}
+.plan-call{margin-top:18px;color:#D8DADF;font-size:17px}.plan-call a.tel{display:inline;color:var(--gold);font-weight:700;text-decoration:underline;margin:0}

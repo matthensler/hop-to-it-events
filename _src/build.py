@@ -63,6 +63,8 @@ MISSING_SHOTS = set()
 ROOT = Path(__file__).resolve().parent.parent
 PREVIEW = "--preview" in sys.argv
 EMAIL = "hello@hoptoit.events"
+PHONE = "(424) 799-1112"
+PHONE_TEL = "+14247991112"
 SITE = "https://hoptoit.events"
 UPDATED = "2026-11-19"
 ORG_ID = SITE + "/#organization"
@@ -236,7 +238,7 @@ def cta_band():
     return f"""<section class="cta-band">
   <div class="wrap">
     <div><h2>Let&rsquo;s Create Something<br><span class="gold">Unforgettable.</span></h2>
-    <p>Have an event in mind? Let&rsquo;s make it happen.</p></div>
+    <p>Have an event in mind? Let&rsquo;s make it happen. Or call us at <a class="tel" href="tel:{PHONE_TEL}">{PHONE}</a>.</p></div>
     <a class="btn btn-gold" href="{plan()}">Plan Your Event</a>
   </div>
 </section>"""
@@ -245,7 +247,7 @@ def cta_band():
 def footer():
     social = "".join(f'<a class="social" href="{u}" rel="noopener me" target="_blank" aria-label="Hop To It Events on {n}">{SOCIAL_ICONS.get(n, n)}</a>'
                      for n, u in SOCIAL.items() if u)
-    right = f'<a href="mailto:{EMAIL}">{EMAIL}</a>'
+    right = f'<a class="tel" href="tel:{PHONE_TEL}">{PHONE}</a><a href="mailto:{EMAIL}">{EMAIL}</a>'
     plan_links = [("corporate-event-planning", "Corporate Events"), ("brand-activations", "Brand Activations"),
                   ("corporate-team-building", "Team Building"), ("festival-event-planning", "Festivals & Community"),
                   ("fundraiser-event-planning", "Fundraisers"), ("food-truck-catering", "Food Truck Catering")]
@@ -280,13 +282,13 @@ def footer():
 # ------------------------------------------------------------------ structured data
 def org():
     o = {"@type": "Organization", "@id": ORG_ID, "name": "Hop To It Events",
-         "alternateName": "Hop To It", "url": SITE + "/", "email": EMAIL,
+         "alternateName": "Hop To It", "url": SITE + "/", "email": EMAIL, "telephone": PHONE_TEL,
          "foundingDate": "2010",
          "description": ORG_DESC,
          "logo": {"@type": "ImageObject", "url": SITE + "/assets/logo.png", "width": 512, "height": 512},
          "image": SITE + "/assets/og-image.png",
          "areaServed": {"@type": "Country", "name": "United States"},
-         "contactPoint": {"@type": "ContactPoint", "contactType": "sales", "email": EMAIL,
+         "contactPoint": {"@type": "ContactPoint", "contactType": "sales", "email": EMAIL, "telephone": PHONE_TEL,
                           "areaServed": "US", "availableLanguage": "English"},
          "knowsAbout": ["Event planning", "Event production", "Corporate events", "Brand activations",
                         "Experiential marketing", "Team building", "Food festivals",
@@ -1515,7 +1517,7 @@ def about():
     <li><b>Signature events</b><span>15 original event brands, including Chef Battle, Donut Fest, Bartender Battle and Wing Fest</span></li>
     <li><b>Who we work with</b><span>Corporate teams, brands and agencies, cities and tourism organizations, property managers and nonprofits</span></li>
     <li><b>City pages</b><span>{city_links}</span></li>
-    <li><b>Contact</b><span><a href="mailto:{EMAIL}" style="text-decoration:underline">{EMAIL}</a></span></li>
+    <li><b>Contact</b><span><a class="tel" href="tel:{PHONE_TEL}" style="text-decoration:underline">{PHONE}</a> &middot; <a href="mailto:{EMAIL}" style="text-decoration:underline">{EMAIL}</a></span></li>
   </ul>
   <h3 style="font-size:24px;margin:48px 0 14px">Markets where we&rsquo;ve produced events</h3>
   <p class="lede" style="max-width:none">{", ".join(MARKETS)}.</p>
@@ -1547,12 +1549,14 @@ def plan_page():
     <span class="eyebrow gold">Get started</span>
     <h1>Let&rsquo;s Plan <span class="pink">Something</span></h1>
     <p class="lede">Have an event in mind? Tell us what you&rsquo;re planning, and we&rsquo;ll help bring it to life. Whether you have a fully developed concept or are just getting started, our team is ready to explore the possibilities.</p>
+    <p class="plan-call">Prefer to talk? Call <a class="tel" href="tel:{PHONE_TEL}">{PHONE}</a></p>
     <ol class="plan-steps">
       <li><h2>We&rsquo;ll Be in Touch</h2><p>Our team reviews your inquiry and follows up to learn more about your event.</p></li>
       <li><h2>Let&rsquo;s Talk Through the Details</h2><p>We&rsquo;ll discuss your goals, audience, budget, timing and what you want your event to accomplish.</p></li>
       <li><h2>We&rsquo;ll Build a Plan</h2><p>Based on your needs, we&rsquo;ll develop a customized event concept, scope and proposal.</p></li>
     </ol>
-    <span class="eyebrow muted" style="margin-top:40px;color:#9AA0A7">Prefer email?</span>
+    <span class="eyebrow muted" style="margin-top:40px;color:#9AA0A7">Prefer to call or email?</span>
+    <a class="tel" href="tel:{PHONE_TEL}" style="font-family:var(--head);font-size:24px;color:var(--pink)">{PHONE}</a>
     <a href="mailto:{EMAIL}" style="font-family:var(--head);font-size:24px;color:var(--pink)">{EMAIL}</a>
   </div>
   <div class="plan-right">
@@ -1730,7 +1734,7 @@ def llms():
              f"> {ORG_DESC}", "",
              "Hop To It Events plans and produces events for clients and also creates, markets, tickets and runs its own "
              "signature event brands, which is its main difference from other event planners. "
-             f"Contact: {EMAIL}. Inquiries: {SITE}/plan-your-event/", "",
+             f"Contact: {EMAIL}, {PHONE}. Inquiries: {SITE}/plan-your-event/", "",
              "## Key facts", "",
              "- Type: full-service event planning and production company",
              "- Experience: planning and executing events since 2010",

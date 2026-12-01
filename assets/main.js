@@ -238,3 +238,11 @@
       .then(function () { btn.disabled = false; btn.textContent = 'Join Our Vendor Network'; });
   });
 })();
+
+document.addEventListener('click', function (e) {
+  var a = e.target.closest && e.target.closest('a[href^="tel:"]');
+  if (!a) return;
+  if (typeof window.gtag === 'function') window.gtag('event', 'phone_click', { link_url: a.getAttribute('href'), page_path: location.pathname });
+  window.dataLayer = window.dataLayer || [];
+  window.dataLayer.push({ event: 'phone_click' });
+});
