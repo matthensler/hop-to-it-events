@@ -16,6 +16,7 @@ Also writes sitemap.xml, robots.txt, llms.txt and 404.html.
 import datetime
 import json
 import re
+import hashlib
 import sys
 from pathlib import Path
 from urllib.parse import quote
@@ -43,6 +44,9 @@ STATE_NAMES = {"AL": "Alabama", "AZ": "Arizona", "CA": "California", "CO": "Colo
                "RI": "Rhode Island", "DE": "Delaware", "NH": "New Hampshire", "VT": "Vermont", "ME": "Maine",
                "MT": "Montana", "WY": "Wyoming", "ND": "North Dakota"}
 
+
+ASSET_V = {n: hashlib.md5((Path(__file__).resolve().parent.parent / "assets" / n).read_bytes()).hexdigest()[:8]
+           for n in ("styles.css", "main.js", "calculator.js")}
 
 def nearby_links(c, suffix=""):
     out = []
@@ -370,7 +374,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <link rel="apple-touch-icon" href="{link('assets/apple-touch-icon.png')}">
 <link rel="preload" href="{link('assets/fonts/fredoka-latin-600-normal.woff2')}" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="{link('assets/fonts/nunito-sans-latin-400-normal.woff2')}" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="{link('assets/styles.css')}">
+<link rel="stylesheet" href="{link('assets/styles.css')}?v={ASSET_V['styles.css']}">
 <script type="application/ld+json">
 {ld}
 </script>
@@ -385,7 +389,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 </main>
 {cta_band() if cta else ""}
 {footer()}
-<script src="{link('assets/main.js')}" defer></script>
+<script src="{link('assets/main.js')}?v={ASSET_V['main.js']}" defer></script>
 </body>
 </html>
 """
@@ -1070,7 +1074,7 @@ def calc_widget(default="corporate", location="", heading=None):
   </div>
 </div></section>
 <script type="application/json" id="calc-rates">{json.dumps(CALC_RATES)}</script>
-<script src="{link('assets/calculator.js')}" defer></script>"""
+<script src="{link('assets/calculator.js')}?v={ASSET_V['calculator.js']}" defer></script>"""
 
 
 def calculator_page():
