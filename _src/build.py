@@ -1588,6 +1588,12 @@ def not_found():
 import markdown as _md  # noqa: E402
 
 BLOG_DIR = ROOT / "_src" / "blog"
+SCHEDULED = []
+try:
+    from zoneinfo import ZoneInfo
+    BLOG_TODAY = __import__("os").environ.get("BLOG_TODAY") or datetime.datetime.now(ZoneInfo("America/Los_Angeles")).date().isoformat()
+except Exception:
+    BLOG_TODAY = datetime.date.today().isoformat()
 
 
 def load_posts():
@@ -1601,7 +1607,17 @@ def load_posts():
             meta[k.strip()] = v.strip()
         meta["body"] = body.strip()
         meta["links"] = [x.strip() for x in meta.get("links", "").split(",") if x.strip()]
+        # Scheduled publishing: drafts and future-dated posts are not built until their date
+        # (Los Angeles time). The daily "Publish scheduled posts" GitHub Action rebuilds the site.
+        if meta.get("status", "").lower() == "draft" or meta["published"] > BLOG_TODAY:
+            SCHEDULED.append(meta)
+            continue
         posts.append(meta)
+    live = {p["slug"] for p in posts}
+    for p in posts:
+        for ref in re.findall(r"\(/blog/([a-z0-9-]+)/\)", p["body"]):
+            if ref not in live:
+                raise SystemExit(f"Blog post {p['slug']} links to unpublished post {ref}")
     return sorted(posts, key=lambda p: p["published"], reverse=True)
 
 
@@ -1664,6 +1680,11 @@ def blog_post(p):
     page(slug, p["title"] + " | Hop To It Events", p["description"], "blog", body, graph)
 
 
+def _card_ph(label, tone):
+    _used.clear()   # each post card shows its own photo, even if another post uses the same one
+    return ph(label, tone)
+
+
 def blog_index(posts):
     slug = "blog/"
     set_depth(slug)
@@ -1671,7 +1692,7 @@ def blog_index(posts):
     title = "Event Planning Guides & Blog | Hop To It Events"
     desc = "Event planning guides from Hop To It Events: corporate event costs, planning checklists, team building ideas, festival tips and city guides."
     crumbs = [("Home", ""), ("Blog", slug)]
-    cards = "".join(f'<a class="card card-link post-card reveal" href="{link("blog/" + p["slug"] + "/")}">{ph(p["photo"], TONES[i % len(TONES)])}'
+    cards = "".join(f'<a class="card card-link post-card reveal" href="{link("blog/" + p["slug"] + "/")}">{_card_ph(p["photo"], TONES[i % len(TONES)])}'
                     f'<div class="card-body"><span class="eyebrow pink">{esc(p["category"])}</span><h3>{esc(p["title"])}</h3>'
                     f'<p>{esc(p["description"])}</p><p class="post-meta">{_fmt_date(p["updated"])}</p></div></a>'
                     for i, p in enumerate(posts))
@@ -1706,6 +1727,8 @@ def blog():
         blog_post(p)
     blog_index(posts)
     blog_feed(posts)
+    for p in sorted(SCHEDULED, key=lambda p: p["published"]):
+        print("scheduled", p["published"], p.get("status", ""), p["slug"])
     return posts
 
 
