@@ -35,7 +35,8 @@ var CONFIG = {
     dashboard: 'Dashboard'
   },
   categories: ['Restaurant / bakery', 'Food truck', 'Packaged food / beverage', 'Retail', 'Artisan / maker',
-               'Health / wellness', 'Entertainment', 'Event services', 'Corporate exhibitor', 'Other'],
+               'Health / wellness', 'Entertainment', 'Photographer', 'Videographer', 'Event services',
+               'Corporate exhibitor', 'Other'],
   events: ['Chef Battle', 'Donut Fest', 'Donut Fun Run', 'BrunchFest', 'Dessert Fest', 'Tendies & WingFest',
            'Bartender Battle', 'Corporate or community events', 'All events',
            'Other community events'],  // legacy label, still accepted
