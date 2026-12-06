@@ -35,7 +35,7 @@ var CONFIG = {
     dashboard: 'Dashboard'
   },
   categories: ['Restaurant / bakery', 'Food truck', 'Packaged food / beverage', 'Retail', 'Artisan / maker',
-               'Health / wellness', 'Entertainment', 'Photographer', 'Videographer', 'Event services',
+               'Health / wellness', 'Entertainment', 'Photographer', 'Videographer', 'Printing / signage', 'Event services',
                'Corporate exhibitor', 'Other'],
   events: ['Chef Battle', 'Donut Fest', 'Donut Fun Run', 'BrunchFest', 'Dessert Fest', 'Tendies & WingFest',
            'Bartender Battle', 'Corporate or community events', 'All events',
