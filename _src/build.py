@@ -646,7 +646,7 @@ def plan_form(default_type="Corporate Event", location="", submit="Get Started",
       </div>
       <div class="field-row">
         <div class="field"><label for="p-email">Email <span class="req">*</span></label><input id="p-email" type="email" name="email" data-label="Email" required autocomplete="email" placeholder="you@company.com"></div>
-        <div class="field"><label for="p-phone">Phone</label><input id="p-phone" type="tel" name="phone" data-label="Phone" autocomplete="tel" placeholder="Optional"></div>
+        <div class="field"><label for="p-phone">Phone</label><input id="p-phone" type="tel" name="phone" data-label="Phone" autocomplete="tel"></div>
       </div>
       <div class="field-row">
         <div class="field"><label for="p-date">Event date</label><input id="p-date" type="date" name="date" data-label="Event date">
@@ -1075,7 +1075,7 @@ def calc_widget(default="corporate", location="", heading=None):
         <div class="field"><label for="l-email">Email <span class="req">*</span></label><input id="l-email" type="email" name="email" data-label="Email" required autocomplete="email"></div>
       </div>
       <div class="field-row">
-        <div class="field"><label for="l-phone">Phone</label><input id="l-phone" type="tel" name="phone" data-label="Phone" autocomplete="tel" placeholder="Optional"></div>
+        <div class="field"><label for="l-phone">Phone</label><input id="l-phone" type="tel" name="phone" data-label="Phone" autocomplete="tel"></div>
         <div class="field"><label for="l-date">Event date</label><input id="l-date" type="date" name="date" data-label="Event date"></div>
       </div>
       <div class="field"><label for="l-loc">City</label><input id="l-loc" name="location" data-label="Location" placeholder="City, state"{loc_val}></div>
@@ -1498,8 +1498,31 @@ def donut_fest_lv_vendors():
 
 
 # ------------------------------------------------------------------ about
-VENDOR_CATEGORIES = ["Restaurant / bakery", "Food truck", "Packaged food / beverage", "Retail", "Artisan / maker",
-                     "Health / wellness", "Entertainment", "Event services", "Corporate exhibitor", "Other"]
+VENDOR_CATEGORIES = [
+    "Restaurant / bakery",
+    "Food truck",
+    "Packaged food / beverage",
+    "Bar / beverage service",
+    "Retail",
+    "Artisan / maker",
+    "Health / wellness",
+    "Entertainment",
+    "DJ / music",
+    "Photographer",
+    "Videographer",
+    "Photo booth",
+    "Venue",
+    "Rentals",
+    "Decor / florals / balloons",
+    "AV / lighting / staging",
+    "Printing / signage",
+    "Event staffing",
+    "Transportation",
+    "Security",
+    "Event services",
+    "Corporate exhibitor",
+    "Other",
+]
 VENDOR_EVENTS = ["Chef Battle", "Donut Fest", "Donut Fun Run", "BrunchFest", "Dessert Fest", "Tendies & WingFest",
                  "Bartender Battle", "Corporate or community events", "All events"]
 US_STATES = ["AL", "AK", "AZ", "AR", "CA", "CO", "CT", "DE", "DC", "FL", "GA", "HI", "ID", "IL", "IN", "IA", "KS", "KY",
