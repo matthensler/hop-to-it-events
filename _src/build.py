@@ -883,7 +883,7 @@ def retail_partnerships():
   {retail_form()}
 </div></section>
 {city_directory("retail-partnerships")}
-{related_section([target_info("festival-event-planning"), target_info("brand-activations"), target_info("grand-openings-product-launches"), ("Our Signature Events", "events/")])}
+{related_section([target_info("festival-event-planning"), target_info("brand-activations"), target_info("grand-openings-product-launches"), ("Mall Event Ideas", "blog/mall-event-ideas/")])}
 """
     svc = {"@type": "Service", "@id": url + "#service", "name": "Mall & Shopping Center Event Production",
            "serviceType": "Mall and shopping center event production", "description": desc, "url": url,
