@@ -211,6 +211,13 @@
     ['utm_source', 'utm_medium', 'utm_campaign'].forEach(function (k) { if (p.get(k)) data.set(k, p.get(k)); });
     data.set('source_url', location.href);
     data.set('referrer', document.referrer || '');
+    // Bridge until the Vendor Network script is redeployed with the new categories:
+    // send new categories as "Other" with the real category in category_other,
+    // which both the old and new scripts accept. Safe to remove after redeploying.
+    var LEGACY = ['Restaurant / bakery', 'Food truck', 'Packaged food / beverage', 'Retail', 'Artisan / maker',
+                  'Health / wellness', 'Entertainment', 'Event services', 'Corporate exhibitor', 'Other'];
+    var chosen = data.get('category');
+    if (chosen && LEGACY.indexOf(chosen) < 0) { data.set('category', 'Other'); data.set('category_other', chosen); }
     var url = form.dataset.vendors;
     if (!url) {
       var lines = [];

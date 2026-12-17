@@ -1628,10 +1628,7 @@ def donut_fest_lv_vendors():
 
 
 # ------------------------------------------------------------------ about
-VENDOR_CATEGORIES = ["Restaurant / bakery", "Food truck", "Packaged food / beverage", "Retail", "Artisan / maker",
-                     "Health / wellness", "Entertainment", "Event services", "Corporate exhibitor", "Other"]
-# Ready once the Vendor Network Apps Script is redeployed with the matching list:
-VENDOR_CATEGORIES_NEXT = [
+VENDOR_CATEGORIES = [
     "Restaurant / bakery",
     "Food truck",
     "Packaged food / beverage",
