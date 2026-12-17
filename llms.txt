@@ -51,6 +51,7 @@ Hop To It Events plans and produces events for clients and also creates, markets
   - [Employee Appreciation Events in New York City](https://hoptoit.events/locations/new-york-city/employee-appreciation/)
   - [Company Picnics in New York City](https://hoptoit.events/locations/new-york-city/company-picnics/)
   - [Grand Openings & Launches in New York City](https://hoptoit.events/locations/new-york-city/grand-openings/)
+  - [Mall & Shopping Center Events in New York City](https://hoptoit.events/locations/new-york-city/retail-partnerships/)
 - [Chicago](https://hoptoit.events/locations/chicago/): Event planning and production in Chicago: corporate events, team building, food truck catering, brand activations, festivals and grand openings across Chicagoland.
   - [Corporate Event Planning in Chicago](https://hoptoit.events/locations/chicago/corporate-events/)
   - [Corporate Team Building in Chicago](https://hoptoit.events/locations/chicago/team-building/)
@@ -60,6 +61,7 @@ Hop To It Events plans and produces events for clients and also creates, markets
   - [Employee Appreciation Events in Chicago](https://hoptoit.events/locations/chicago/employee-appreciation/)
   - [Company Picnics in Chicago](https://hoptoit.events/locations/chicago/company-picnics/)
   - [Grand Openings & Launches in Chicago](https://hoptoit.events/locations/chicago/grand-openings/)
+  - [Mall & Shopping Center Events in Chicago](https://hoptoit.events/locations/chicago/retail-partnerships/)
 - [Las Vegas](https://hoptoit.events/locations/las-vegas/): Event planning and production in Las Vegas: corporate events, team building, food truck catering, brand activations, festivals and grand openings across the Las Vegas Valley.
   - [Corporate Event Planning in Las Vegas](https://hoptoit.events/locations/las-vegas/corporate-events/)
   - [Corporate Team Building in Las Vegas](https://hoptoit.events/locations/las-vegas/team-building/)
@@ -69,6 +71,7 @@ Hop To It Events plans and produces events for clients and also creates, markets
   - [Employee Appreciation Events in Las Vegas](https://hoptoit.events/locations/las-vegas/employee-appreciation/)
   - [Company Picnics in Las Vegas](https://hoptoit.events/locations/las-vegas/company-picnics/)
   - [Grand Openings & Launches in Las Vegas](https://hoptoit.events/locations/las-vegas/grand-openings/)
+  - [Mall & Shopping Center Events in Las Vegas](https://hoptoit.events/locations/las-vegas/retail-partnerships/)
 - [Phoenix](https://hoptoit.events/locations/phoenix/): Event planning and production in Phoenix: corporate events, team building, food truck catering, brand activations, festivals and grand openings across the Phoenix metro area.
   - [Corporate Event Planning in Phoenix](https://hoptoit.events/locations/phoenix/corporate-events/)
   - [Corporate Team Building in Phoenix](https://hoptoit.events/locations/phoenix/team-building/)
@@ -78,6 +81,7 @@ Hop To It Events plans and produces events for clients and also creates, markets
   - [Employee Appreciation Events in Phoenix](https://hoptoit.events/locations/phoenix/employee-appreciation/)
   - [Company Picnics in Phoenix](https://hoptoit.events/locations/phoenix/company-picnics/)
   - [Grand Openings & Launches in Phoenix](https://hoptoit.events/locations/phoenix/grand-openings/)
+  - [Mall & Shopping Center Events in Phoenix](https://hoptoit.events/locations/phoenix/retail-partnerships/)
 - [Orange County](https://hoptoit.events/locations/orange-county/): Event planning and production in Orange County: corporate events, team building, food truck catering, brand activations, festivals and grand openings across Orange County.
   - [Corporate Event Planning in Orange County](https://hoptoit.events/locations/orange-county/corporate-events/)
   - [Corporate Team Building in Orange County](https://hoptoit.events/locations/orange-county/team-building/)
@@ -87,6 +91,7 @@ Hop To It Events plans and produces events for clients and also creates, markets
   - [Employee Appreciation Events in Orange County](https://hoptoit.events/locations/orange-county/employee-appreciation/)
   - [Company Picnics in Orange County](https://hoptoit.events/locations/orange-county/company-picnics/)
   - [Grand Openings & Launches in Orange County](https://hoptoit.events/locations/orange-county/grand-openings/)
+  - [Mall & Shopping Center Events in Orange County](https://hoptoit.events/locations/orange-county/retail-partnerships/)
 - [San Diego](https://hoptoit.events/locations/san-diego/): Event planning and production in San Diego: corporate events, team building, food truck catering, brand activations, festivals and grand openings across San Diego County.
   - [Corporate Event Planning in San Diego](https://hoptoit.events/locations/san-diego/corporate-events/)
   - [Corporate Team Building in San Diego](https://hoptoit.events/locations/san-diego/team-building/)
@@ -96,6 +101,7 @@ Hop To It Events plans and produces events for clients and also creates, markets
   - [Employee Appreciation Events in San Diego](https://hoptoit.events/locations/san-diego/employee-appreciation/)
   - [Company Picnics in San Diego](https://hoptoit.events/locations/san-diego/company-picnics/)
   - [Grand Openings & Launches in San Diego](https://hoptoit.events/locations/san-diego/grand-openings/)
+  - [Mall & Shopping Center Events in San Diego](https://hoptoit.events/locations/san-diego/retail-partnerships/)
 - [San Francisco Bay Area](https://hoptoit.events/locations/san-francisco/): Event planning and production in San Francisco Bay Area: corporate events, team building, food truck catering, brand activations, festivals and grand openings across the San Francisco Bay Area.
   - [Corporate Event Planning in San Francisco Bay Area](https://hoptoit.events/locations/san-francisco/corporate-events/)
   - [Corporate Team Building in San Francisco Bay Area](https://hoptoit.events/locations/san-francisco/team-building/)
@@ -105,6 +111,7 @@ Hop To It Events plans and produces events for clients and also creates, markets
   - [Employee Appreciation Events in San Francisco Bay Area](https://hoptoit.events/locations/san-francisco/employee-appreciation/)
   - [Company Picnics in San Francisco Bay Area](https://hoptoit.events/locations/san-francisco/company-picnics/)
   - [Grand Openings & Launches in San Francisco Bay Area](https://hoptoit.events/locations/san-francisco/grand-openings/)
+  - [Mall & Shopping Center Events in San Francisco Bay Area](https://hoptoit.events/locations/san-francisco/retail-partnerships/)
 - [Seattle](https://hoptoit.events/locations/seattle/): Event planning and production in Seattle: corporate events, team building, food truck catering, brand activations, festivals and grand openings across the Seattle and Puget Sound area.
   - [Corporate Event Planning in Seattle](https://hoptoit.events/locations/seattle/corporate-events/)
   - [Corporate Team Building in Seattle](https://hoptoit.events/locations/seattle/team-building/)
@@ -114,6 +121,7 @@ Hop To It Events plans and produces events for clients and also creates, markets
   - [Employee Appreciation Events in Seattle](https://hoptoit.events/locations/seattle/employee-appreciation/)
   - [Company Picnics in Seattle](https://hoptoit.events/locations/seattle/company-picnics/)
   - [Grand Openings & Launches in Seattle](https://hoptoit.events/locations/seattle/grand-openings/)
+  - [Mall & Shopping Center Events in Seattle](https://hoptoit.events/locations/seattle/retail-partnerships/)
 - [Portland](https://hoptoit.events/locations/portland/): Event planning and production in Portland: corporate events, team building, food truck catering, brand activations, festivals and grand openings across the Portland metro area.
   - [Corporate Event Planning in Portland](https://hoptoit.events/locations/portland/corporate-events/)
   - [Corporate Team Building in Portland](https://hoptoit.events/locations/portland/team-building/)
@@ -123,6 +131,7 @@ Hop To It Events plans and produces events for clients and also creates, markets
   - [Employee Appreciation Events in Portland](https://hoptoit.events/locations/portland/employee-appreciation/)
   - [Company Picnics in Portland](https://hoptoit.events/locations/portland/company-picnics/)
   - [Grand Openings & Launches in Portland](https://hoptoit.events/locations/portland/grand-openings/)
+  - [Mall & Shopping Center Events in Portland](https://hoptoit.events/locations/portland/retail-partnerships/)
 - [Spokane](https://hoptoit.events/locations/spokane/): Event planning and production in Spokane: corporate events, team building, food truck catering, brand activations, festivals and grand openings across the Spokane and Inland Northwest area.
   - [Corporate Event Planning in Spokane](https://hoptoit.events/locations/spokane/corporate-events/)
   - [Corporate Team Building in Spokane](https://hoptoit.events/locations/spokane/team-building/)
@@ -132,6 +141,7 @@ Hop To It Events plans and produces events for clients and also creates, markets
   - [Employee Appreciation Events in Spokane](https://hoptoit.events/locations/spokane/employee-appreciation/)
   - [Company Picnics in Spokane](https://hoptoit.events/locations/spokane/company-picnics/)
   - [Grand Openings & Launches in Spokane](https://hoptoit.events/locations/spokane/grand-openings/)
+  - [Mall & Shopping Center Events in Spokane](https://hoptoit.events/locations/spokane/retail-partnerships/)
 - [Honolulu](https://hoptoit.events/locations/honolulu/): Event planning and production in Honolulu: corporate events, team building, food truck catering, brand activations, festivals and grand openings across Oʻahu.
   - [Corporate Event Planning in Honolulu](https://hoptoit.events/locations/honolulu/corporate-events/)
   - [Corporate Team Building in Honolulu](https://hoptoit.events/locations/honolulu/team-building/)
@@ -141,6 +151,7 @@ Hop To It Events plans and produces events for clients and also creates, markets
   - [Employee Appreciation Events in Honolulu](https://hoptoit.events/locations/honolulu/employee-appreciation/)
   - [Company Picnics in Honolulu](https://hoptoit.events/locations/honolulu/company-picnics/)
   - [Grand Openings & Launches in Honolulu](https://hoptoit.events/locations/honolulu/grand-openings/)
+  - [Mall & Shopping Center Events in Honolulu](https://hoptoit.events/locations/honolulu/retail-partnerships/)
 - [Dallas](https://hoptoit.events/locations/dallas/): Event planning and production in Dallas: corporate events, team building, food truck catering, brand activations, festivals and grand openings across Dallas–Fort Worth.
   - [Corporate Event Planning in Dallas](https://hoptoit.events/locations/dallas/corporate-events/)
   - [Corporate Team Building in Dallas](https://hoptoit.events/locations/dallas/team-building/)
@@ -150,6 +161,7 @@ Hop To It Events plans and produces events for clients and also creates, markets
   - [Employee Appreciation Events in Dallas](https://hoptoit.events/locations/dallas/employee-appreciation/)
   - [Company Picnics in Dallas](https://hoptoit.events/locations/dallas/company-picnics/)
   - [Grand Openings & Launches in Dallas](https://hoptoit.events/locations/dallas/grand-openings/)
+  - [Mall & Shopping Center Events in Dallas](https://hoptoit.events/locations/dallas/retail-partnerships/)
 - [Austin](https://hoptoit.events/locations/austin/): Event planning and production in Austin: corporate events, team building, food truck catering, brand activations, festivals and grand openings across the Austin metro area.
   - [Corporate Event Planning in Austin](https://hoptoit.events/locations/austin/corporate-events/)
   - [Corporate Team Building in Austin](https://hoptoit.events/locations/austin/team-building/)
@@ -159,6 +171,7 @@ Hop To It Events plans and produces events for clients and also creates, markets
   - [Employee Appreciation Events in Austin](https://hoptoit.events/locations/austin/employee-appreciation/)
   - [Company Picnics in Austin](https://hoptoit.events/locations/austin/company-picnics/)
   - [Grand Openings & Launches in Austin](https://hoptoit.events/locations/austin/grand-openings/)
+  - [Mall & Shopping Center Events in Austin](https://hoptoit.events/locations/austin/retail-partnerships/)
 - [Atlanta](https://hoptoit.events/locations/atlanta/): Event planning and production in Atlanta: corporate events, team building, food truck catering, brand activations, festivals and grand openings across Metro Atlanta.
   - [Corporate Event Planning in Atlanta](https://hoptoit.events/locations/atlanta/corporate-events/)
   - [Corporate Team Building in Atlanta](https://hoptoit.events/locations/atlanta/team-building/)
@@ -168,6 +181,7 @@ Hop To It Events plans and produces events for clients and also creates, markets
   - [Employee Appreciation Events in Atlanta](https://hoptoit.events/locations/atlanta/employee-appreciation/)
   - [Company Picnics in Atlanta](https://hoptoit.events/locations/atlanta/company-picnics/)
   - [Grand Openings & Launches in Atlanta](https://hoptoit.events/locations/atlanta/grand-openings/)
+  - [Mall & Shopping Center Events in Atlanta](https://hoptoit.events/locations/atlanta/retail-partnerships/)
 - [Birmingham](https://hoptoit.events/locations/birmingham/): Event planning and production in Birmingham: corporate events, team building, food truck catering, brand activations, festivals and grand openings across the Birmingham metro area.
   - [Corporate Event Planning in Birmingham](https://hoptoit.events/locations/birmingham/corporate-events/)
   - [Corporate Team Building in Birmingham](https://hoptoit.events/locations/birmingham/team-building/)
@@ -177,6 +191,7 @@ Hop To It Events plans and produces events for clients and also creates, markets
   - [Employee Appreciation Events in Birmingham](https://hoptoit.events/locations/birmingham/employee-appreciation/)
   - [Company Picnics in Birmingham](https://hoptoit.events/locations/birmingham/company-picnics/)
   - [Grand Openings & Launches in Birmingham](https://hoptoit.events/locations/birmingham/grand-openings/)
+  - [Mall & Shopping Center Events in Birmingham](https://hoptoit.events/locations/birmingham/retail-partnerships/)
 - [Charleston](https://hoptoit.events/locations/charleston/): Event planning and production in Charleston: corporate events, team building, food truck catering, brand activations, festivals and grand openings across the Charleston area.
   - [Corporate Event Planning in Charleston](https://hoptoit.events/locations/charleston/corporate-events/)
   - [Corporate Team Building in Charleston](https://hoptoit.events/locations/charleston/team-building/)
@@ -186,6 +201,7 @@ Hop To It Events plans and produces events for clients and also creates, markets
   - [Employee Appreciation Events in Charleston](https://hoptoit.events/locations/charleston/employee-appreciation/)
   - [Company Picnics in Charleston](https://hoptoit.events/locations/charleston/company-picnics/)
   - [Grand Openings & Launches in Charleston](https://hoptoit.events/locations/charleston/grand-openings/)
+  - [Mall & Shopping Center Events in Charleston](https://hoptoit.events/locations/charleston/retail-partnerships/)
 - [Orlando](https://hoptoit.events/locations/orlando/): Event planning and production in Orlando: corporate events, team building, food truck catering, brand activations, festivals and grand openings across Central Florida.
   - [Corporate Event Planning in Orlando](https://hoptoit.events/locations/orlando/corporate-events/)
   - [Corporate Team Building in Orlando](https://hoptoit.events/locations/orlando/team-building/)
@@ -195,6 +211,7 @@ Hop To It Events plans and produces events for clients and also creates, markets
   - [Employee Appreciation Events in Orlando](https://hoptoit.events/locations/orlando/employee-appreciation/)
   - [Company Picnics in Orlando](https://hoptoit.events/locations/orlando/company-picnics/)
   - [Grand Openings & Launches in Orlando](https://hoptoit.events/locations/orlando/grand-openings/)
+  - [Mall & Shopping Center Events in Orlando](https://hoptoit.events/locations/orlando/retail-partnerships/)
 - [Nashville](https://hoptoit.events/locations/nashville/): Event planning and production in Nashville: corporate events, team building, food truck catering, brand activations, festivals and grand openings across Middle Tennessee.
   - [Corporate Event Planning in Nashville](https://hoptoit.events/locations/nashville/corporate-events/)
   - [Corporate Team Building in Nashville](https://hoptoit.events/locations/nashville/team-building/)
@@ -204,6 +221,7 @@ Hop To It Events plans and produces events for clients and also creates, markets
   - [Employee Appreciation Events in Nashville](https://hoptoit.events/locations/nashville/employee-appreciation/)
   - [Company Picnics in Nashville](https://hoptoit.events/locations/nashville/company-picnics/)
   - [Grand Openings & Launches in Nashville](https://hoptoit.events/locations/nashville/grand-openings/)
+  - [Mall & Shopping Center Events in Nashville](https://hoptoit.events/locations/nashville/retail-partnerships/)
 - [New Orleans](https://hoptoit.events/locations/new-orleans/): Event planning and production in New Orleans: corporate events, team building, food truck catering, brand activations, festivals and grand openings across Greater New Orleans.
   - [Corporate Event Planning in New Orleans](https://hoptoit.events/locations/new-orleans/corporate-events/)
   - [Corporate Team Building in New Orleans](https://hoptoit.events/locations/new-orleans/team-building/)
@@ -213,6 +231,7 @@ Hop To It Events plans and produces events for clients and also creates, markets
   - [Employee Appreciation Events in New Orleans](https://hoptoit.events/locations/new-orleans/employee-appreciation/)
   - [Company Picnics in New Orleans](https://hoptoit.events/locations/new-orleans/company-picnics/)
   - [Grand Openings & Launches in New Orleans](https://hoptoit.events/locations/new-orleans/grand-openings/)
+  - [Mall & Shopping Center Events in New Orleans](https://hoptoit.events/locations/new-orleans/retail-partnerships/)
 - [Washington, D.C.](https://hoptoit.events/locations/washington-dc/): Event planning and production in Washington, D.C.: corporate events, team building, food truck catering, brand activations, festivals and grand openings across the D.C. metro area.
   - [Corporate Event Planning in Washington, D.C.](https://hoptoit.events/locations/washington-dc/corporate-events/)
   - [Corporate Team Building in Washington, D.C.](https://hoptoit.events/locations/washington-dc/team-building/)
@@ -222,6 +241,7 @@ Hop To It Events plans and produces events for clients and also creates, markets
   - [Employee Appreciation Events in Washington, D.C.](https://hoptoit.events/locations/washington-dc/employee-appreciation/)
   - [Company Picnics in Washington, D.C.](https://hoptoit.events/locations/washington-dc/company-picnics/)
   - [Grand Openings & Launches in Washington, D.C.](https://hoptoit.events/locations/washington-dc/grand-openings/)
+  - [Mall & Shopping Center Events in Washington, D.C.](https://hoptoit.events/locations/washington-dc/retail-partnerships/)
 - [Boston](https://hoptoit.events/locations/boston/): Event planning and production in Boston: corporate events, team building, food truck catering, brand activations, festivals and grand openings across Greater Boston.
   - [Corporate Event Planning in Boston](https://hoptoit.events/locations/boston/corporate-events/)
   - [Corporate Team Building in Boston](https://hoptoit.events/locations/boston/team-building/)
@@ -231,6 +251,7 @@ Hop To It Events plans and produces events for clients and also creates, markets
   - [Employee Appreciation Events in Boston](https://hoptoit.events/locations/boston/employee-appreciation/)
   - [Company Picnics in Boston](https://hoptoit.events/locations/boston/company-picnics/)
   - [Grand Openings & Launches in Boston](https://hoptoit.events/locations/boston/grand-openings/)
+  - [Mall & Shopping Center Events in Boston](https://hoptoit.events/locations/boston/retail-partnerships/)
 - [Pittsburgh](https://hoptoit.events/locations/pittsburgh/): Event planning and production in Pittsburgh: corporate events, team building, food truck catering, brand activations, festivals and grand openings across Greater Pittsburgh.
   - [Corporate Event Planning in Pittsburgh](https://hoptoit.events/locations/pittsburgh/corporate-events/)
   - [Corporate Team Building in Pittsburgh](https://hoptoit.events/locations/pittsburgh/team-building/)
@@ -240,6 +261,7 @@ Hop To It Events plans and produces events for clients and also creates, markets
   - [Employee Appreciation Events in Pittsburgh](https://hoptoit.events/locations/pittsburgh/employee-appreciation/)
   - [Company Picnics in Pittsburgh](https://hoptoit.events/locations/pittsburgh/company-picnics/)
   - [Grand Openings & Launches in Pittsburgh](https://hoptoit.events/locations/pittsburgh/grand-openings/)
+  - [Mall & Shopping Center Events in Pittsburgh](https://hoptoit.events/locations/pittsburgh/retail-partnerships/)
 - [Cleveland](https://hoptoit.events/locations/cleveland/): Event planning and production in Cleveland: corporate events, team building, food truck catering, brand activations, festivals and grand openings across Northeast Ohio.
   - [Corporate Event Planning in Cleveland](https://hoptoit.events/locations/cleveland/corporate-events/)
   - [Corporate Team Building in Cleveland](https://hoptoit.events/locations/cleveland/team-building/)
@@ -249,6 +271,7 @@ Hop To It Events plans and produces events for clients and also creates, markets
   - [Employee Appreciation Events in Cleveland](https://hoptoit.events/locations/cleveland/employee-appreciation/)
   - [Company Picnics in Cleveland](https://hoptoit.events/locations/cleveland/company-picnics/)
   - [Grand Openings & Launches in Cleveland](https://hoptoit.events/locations/cleveland/grand-openings/)
+  - [Mall & Shopping Center Events in Cleveland](https://hoptoit.events/locations/cleveland/retail-partnerships/)
 - [Columbus](https://hoptoit.events/locations/columbus/): Event planning and production in Columbus: corporate events, team building, food truck catering, brand activations, festivals and grand openings across Central Ohio.
   - [Corporate Event Planning in Columbus](https://hoptoit.events/locations/columbus/corporate-events/)
   - [Corporate Team Building in Columbus](https://hoptoit.events/locations/columbus/team-building/)
@@ -258,6 +281,7 @@ Hop To It Events plans and produces events for clients and also creates, markets
   - [Employee Appreciation Events in Columbus](https://hoptoit.events/locations/columbus/employee-appreciation/)
   - [Company Picnics in Columbus](https://hoptoit.events/locations/columbus/company-picnics/)
   - [Grand Openings & Launches in Columbus](https://hoptoit.events/locations/columbus/grand-openings/)
+  - [Mall & Shopping Center Events in Columbus](https://hoptoit.events/locations/columbus/retail-partnerships/)
 - [Detroit](https://hoptoit.events/locations/detroit/): Event planning and production in Detroit: corporate events, team building, food truck catering, brand activations, festivals and grand openings across Metro Detroit.
   - [Corporate Event Planning in Detroit](https://hoptoit.events/locations/detroit/corporate-events/)
   - [Corporate Team Building in Detroit](https://hoptoit.events/locations/detroit/team-building/)
@@ -267,6 +291,7 @@ Hop To It Events plans and produces events for clients and also creates, markets
   - [Employee Appreciation Events in Detroit](https://hoptoit.events/locations/detroit/employee-appreciation/)
   - [Company Picnics in Detroit](https://hoptoit.events/locations/detroit/company-picnics/)
   - [Grand Openings & Launches in Detroit](https://hoptoit.events/locations/detroit/grand-openings/)
+  - [Mall & Shopping Center Events in Detroit](https://hoptoit.events/locations/detroit/retail-partnerships/)
 - [Grand Rapids](https://hoptoit.events/locations/grand-rapids/): Event planning and production in Grand Rapids: corporate events, team building, food truck catering, brand activations, festivals and grand openings across West Michigan.
   - [Corporate Event Planning in Grand Rapids](https://hoptoit.events/locations/grand-rapids/corporate-events/)
   - [Corporate Team Building in Grand Rapids](https://hoptoit.events/locations/grand-rapids/team-building/)
@@ -276,6 +301,7 @@ Hop To It Events plans and produces events for clients and also creates, markets
   - [Employee Appreciation Events in Grand Rapids](https://hoptoit.events/locations/grand-rapids/employee-appreciation/)
   - [Company Picnics in Grand Rapids](https://hoptoit.events/locations/grand-rapids/company-picnics/)
   - [Grand Openings & Launches in Grand Rapids](https://hoptoit.events/locations/grand-rapids/grand-openings/)
+  - [Mall & Shopping Center Events in Grand Rapids](https://hoptoit.events/locations/grand-rapids/retail-partnerships/)
 - [Indianapolis](https://hoptoit.events/locations/indianapolis/): Event planning and production in Indianapolis: corporate events, team building, food truck catering, brand activations, festivals and grand openings across Central Indiana.
   - [Corporate Event Planning in Indianapolis](https://hoptoit.events/locations/indianapolis/corporate-events/)
   - [Corporate Team Building in Indianapolis](https://hoptoit.events/locations/indianapolis/team-building/)
@@ -285,6 +311,7 @@ Hop To It Events plans and produces events for clients and also creates, markets
   - [Employee Appreciation Events in Indianapolis](https://hoptoit.events/locations/indianapolis/employee-appreciation/)
   - [Company Picnics in Indianapolis](https://hoptoit.events/locations/indianapolis/company-picnics/)
   - [Grand Openings & Launches in Indianapolis](https://hoptoit.events/locations/indianapolis/grand-openings/)
+  - [Mall & Shopping Center Events in Indianapolis](https://hoptoit.events/locations/indianapolis/retail-partnerships/)
 - [Kansas City](https://hoptoit.events/locations/kansas-city/): Event planning and production in Kansas City: corporate events, team building, food truck catering, brand activations, festivals and grand openings across the Kansas City metro area.
   - [Corporate Event Planning in Kansas City](https://hoptoit.events/locations/kansas-city/corporate-events/)
   - [Corporate Team Building in Kansas City](https://hoptoit.events/locations/kansas-city/team-building/)
@@ -294,6 +321,7 @@ Hop To It Events plans and produces events for clients and also creates, markets
   - [Employee Appreciation Events in Kansas City](https://hoptoit.events/locations/kansas-city/employee-appreciation/)
   - [Company Picnics in Kansas City](https://hoptoit.events/locations/kansas-city/company-picnics/)
   - [Grand Openings & Launches in Kansas City](https://hoptoit.events/locations/kansas-city/grand-openings/)
+  - [Mall & Shopping Center Events in Kansas City](https://hoptoit.events/locations/kansas-city/retail-partnerships/)
 - [St. Louis](https://hoptoit.events/locations/st-louis/): Event planning and production in St. Louis: corporate events, team building, food truck catering, brand activations, festivals and grand openings across Greater St. Louis.
   - [Corporate Event Planning in St. Louis](https://hoptoit.events/locations/st-louis/corporate-events/)
   - [Corporate Team Building in St. Louis](https://hoptoit.events/locations/st-louis/team-building/)
@@ -303,6 +331,7 @@ Hop To It Events plans and produces events for clients and also creates, markets
   - [Employee Appreciation Events in St. Louis](https://hoptoit.events/locations/st-louis/employee-appreciation/)
   - [Company Picnics in St. Louis](https://hoptoit.events/locations/st-louis/company-picnics/)
   - [Grand Openings & Launches in St. Louis](https://hoptoit.events/locations/st-louis/grand-openings/)
+  - [Mall & Shopping Center Events in St. Louis](https://hoptoit.events/locations/st-louis/retail-partnerships/)
 - [Minneapolis](https://hoptoit.events/locations/minneapolis/): Event planning and production in Minneapolis: corporate events, team building, food truck catering, brand activations, festivals and grand openings across the Twin Cities.
   - [Corporate Event Planning in Minneapolis](https://hoptoit.events/locations/minneapolis/corporate-events/)
   - [Corporate Team Building in Minneapolis](https://hoptoit.events/locations/minneapolis/team-building/)
@@ -312,6 +341,7 @@ Hop To It Events plans and produces events for clients and also creates, markets
   - [Employee Appreciation Events in Minneapolis](https://hoptoit.events/locations/minneapolis/employee-appreciation/)
   - [Company Picnics in Minneapolis](https://hoptoit.events/locations/minneapolis/company-picnics/)
   - [Grand Openings & Launches in Minneapolis](https://hoptoit.events/locations/minneapolis/grand-openings/)
+  - [Mall & Shopping Center Events in Minneapolis](https://hoptoit.events/locations/minneapolis/retail-partnerships/)
 - [Madison](https://hoptoit.events/locations/madison/): Event planning and production in Madison: corporate events, team building, food truck catering, brand activations, festivals and grand openings across the Madison area.
   - [Corporate Event Planning in Madison](https://hoptoit.events/locations/madison/corporate-events/)
   - [Corporate Team Building in Madison](https://hoptoit.events/locations/madison/team-building/)
@@ -321,6 +351,7 @@ Hop To It Events plans and produces events for clients and also creates, markets
   - [Employee Appreciation Events in Madison](https://hoptoit.events/locations/madison/employee-appreciation/)
   - [Company Picnics in Madison](https://hoptoit.events/locations/madison/company-picnics/)
   - [Grand Openings & Launches in Madison](https://hoptoit.events/locations/madison/grand-openings/)
+  - [Mall & Shopping Center Events in Madison](https://hoptoit.events/locations/madison/retail-partnerships/)
 - [Des Moines](https://hoptoit.events/locations/des-moines/): Event planning and production in Des Moines: corporate events, team building, food truck catering, brand activations, festivals and grand openings across Central Iowa.
   - [Corporate Event Planning in Des Moines](https://hoptoit.events/locations/des-moines/corporate-events/)
   - [Corporate Team Building in Des Moines](https://hoptoit.events/locations/des-moines/team-building/)
@@ -330,6 +361,7 @@ Hop To It Events plans and produces events for clients and also creates, markets
   - [Employee Appreciation Events in Des Moines](https://hoptoit.events/locations/des-moines/employee-appreciation/)
   - [Company Picnics in Des Moines](https://hoptoit.events/locations/des-moines/company-picnics/)
   - [Grand Openings & Launches in Des Moines](https://hoptoit.events/locations/des-moines/grand-openings/)
+  - [Mall & Shopping Center Events in Des Moines](https://hoptoit.events/locations/des-moines/retail-partnerships/)
 - [Cedar Rapids](https://hoptoit.events/locations/cedar-rapids/): Event planning and production in Cedar Rapids: corporate events, team building, food truck catering, brand activations, festivals and grand openings across the Cedar Rapids and Iowa City corridor.
   - [Corporate Event Planning in Cedar Rapids](https://hoptoit.events/locations/cedar-rapids/corporate-events/)
   - [Corporate Team Building in Cedar Rapids](https://hoptoit.events/locations/cedar-rapids/team-building/)
@@ -339,6 +371,7 @@ Hop To It Events plans and produces events for clients and also creates, markets
   - [Employee Appreciation Events in Cedar Rapids](https://hoptoit.events/locations/cedar-rapids/employee-appreciation/)
   - [Company Picnics in Cedar Rapids](https://hoptoit.events/locations/cedar-rapids/company-picnics/)
   - [Grand Openings & Launches in Cedar Rapids](https://hoptoit.events/locations/cedar-rapids/grand-openings/)
+  - [Mall & Shopping Center Events in Cedar Rapids](https://hoptoit.events/locations/cedar-rapids/retail-partnerships/)
 - [Quad Cities](https://hoptoit.events/locations/quad-cities/): Event planning and production in Quad Cities: corporate events, team building, food truck catering, brand activations, festivals and grand openings across the Quad Cities.
   - [Corporate Event Planning in Quad Cities](https://hoptoit.events/locations/quad-cities/corporate-events/)
   - [Corporate Team Building in Quad Cities](https://hoptoit.events/locations/quad-cities/team-building/)
@@ -348,6 +381,7 @@ Hop To It Events plans and produces events for clients and also creates, markets
   - [Employee Appreciation Events in Quad Cities](https://hoptoit.events/locations/quad-cities/employee-appreciation/)
   - [Company Picnics in Quad Cities](https://hoptoit.events/locations/quad-cities/company-picnics/)
   - [Grand Openings & Launches in Quad Cities](https://hoptoit.events/locations/quad-cities/grand-openings/)
+  - [Mall & Shopping Center Events in Quad Cities](https://hoptoit.events/locations/quad-cities/retail-partnerships/)
 - [Sioux Falls](https://hoptoit.events/locations/sioux-falls/): Event planning and production in Sioux Falls: corporate events, team building, food truck catering, brand activations, festivals and grand openings across the Sioux Falls area.
   - [Corporate Event Planning in Sioux Falls](https://hoptoit.events/locations/sioux-falls/corporate-events/)
   - [Corporate Team Building in Sioux Falls](https://hoptoit.events/locations/sioux-falls/team-building/)
@@ -357,6 +391,7 @@ Hop To It Events plans and produces events for clients and also creates, markets
   - [Employee Appreciation Events in Sioux Falls](https://hoptoit.events/locations/sioux-falls/employee-appreciation/)
   - [Company Picnics in Sioux Falls](https://hoptoit.events/locations/sioux-falls/company-picnics/)
   - [Grand Openings & Launches in Sioux Falls](https://hoptoit.events/locations/sioux-falls/grand-openings/)
+  - [Mall & Shopping Center Events in Sioux Falls](https://hoptoit.events/locations/sioux-falls/retail-partnerships/)
 - [Bakersfield](https://hoptoit.events/locations/bakersfield/): Event planning and production in Bakersfield: corporate events, team building, food truck catering, brand activations, festivals and grand openings across Kern County.
   - [Corporate Event Planning in Bakersfield](https://hoptoit.events/locations/bakersfield/corporate-events/)
   - [Corporate Team Building in Bakersfield](https://hoptoit.events/locations/bakersfield/team-building/)
@@ -366,6 +401,7 @@ Hop To It Events plans and produces events for clients and also creates, markets
   - [Employee Appreciation Events in Bakersfield](https://hoptoit.events/locations/bakersfield/employee-appreciation/)
   - [Company Picnics in Bakersfield](https://hoptoit.events/locations/bakersfield/company-picnics/)
   - [Grand Openings & Launches in Bakersfield](https://hoptoit.events/locations/bakersfield/grand-openings/)
+  - [Mall & Shopping Center Events in Bakersfield](https://hoptoit.events/locations/bakersfield/retail-partnerships/)
 - [Denver](https://hoptoit.events/locations/denver/): Event planning and production in Denver: corporate events, team building, food truck catering, brand activations, festivals and grand openings across the Denver metro area.
   - [Corporate Event Planning in Denver](https://hoptoit.events/locations/denver/corporate-events/)
   - [Corporate Team Building in Denver](https://hoptoit.events/locations/denver/team-building/)
@@ -375,6 +411,7 @@ Hop To It Events plans and produces events for clients and also creates, markets
   - [Employee Appreciation Events in Denver](https://hoptoit.events/locations/denver/employee-appreciation/)
   - [Company Picnics in Denver](https://hoptoit.events/locations/denver/company-picnics/)
   - [Grand Openings & Launches in Denver](https://hoptoit.events/locations/denver/grand-openings/)
+  - [Mall & Shopping Center Events in Denver](https://hoptoit.events/locations/denver/retail-partnerships/)
 - [Beverly Hills](https://hoptoit.events/locations/beverly-hills/): Event planning and production in Beverly Hills: corporate events, team building, food truck catering, brand activations, festivals and grand openings across Beverly Hills and the Westside.
   - [Corporate Event Planning in Beverly Hills](https://hoptoit.events/locations/beverly-hills/corporate-events/)
   - [Corporate Team Building in Beverly Hills](https://hoptoit.events/locations/beverly-hills/team-building/)
@@ -384,6 +421,7 @@ Hop To It Events plans and produces events for clients and also creates, markets
   - [Employee Appreciation Events in Beverly Hills](https://hoptoit.events/locations/beverly-hills/employee-appreciation/)
   - [Company Picnics in Beverly Hills](https://hoptoit.events/locations/beverly-hills/company-picnics/)
   - [Grand Openings & Launches in Beverly Hills](https://hoptoit.events/locations/beverly-hills/grand-openings/)
+  - [Mall & Shopping Center Events in Beverly Hills](https://hoptoit.events/locations/beverly-hills/retail-partnerships/)
 - [Santa Barbara](https://hoptoit.events/locations/santa-barbara/): Event planning and production in Santa Barbara: corporate events, team building, food truck catering, brand activations, festivals and grand openings across Santa Barbara County.
   - [Corporate Event Planning in Santa Barbara](https://hoptoit.events/locations/santa-barbara/corporate-events/)
   - [Corporate Team Building in Santa Barbara](https://hoptoit.events/locations/santa-barbara/team-building/)
@@ -393,6 +431,7 @@ Hop To It Events plans and produces events for clients and also creates, markets
   - [Employee Appreciation Events in Santa Barbara](https://hoptoit.events/locations/santa-barbara/employee-appreciation/)
   - [Company Picnics in Santa Barbara](https://hoptoit.events/locations/santa-barbara/company-picnics/)
   - [Grand Openings & Launches in Santa Barbara](https://hoptoit.events/locations/santa-barbara/grand-openings/)
+  - [Mall & Shopping Center Events in Santa Barbara](https://hoptoit.events/locations/santa-barbara/retail-partnerships/)
 - [Palm Springs](https://hoptoit.events/locations/palm-springs/): Event planning and production in Palm Springs: corporate events, team building, food truck catering, brand activations, festivals and grand openings across the Coachella Valley.
   - [Corporate Event Planning in Palm Springs](https://hoptoit.events/locations/palm-springs/corporate-events/)
   - [Corporate Team Building in Palm Springs](https://hoptoit.events/locations/palm-springs/team-building/)
@@ -402,6 +441,7 @@ Hop To It Events plans and produces events for clients and also creates, markets
   - [Employee Appreciation Events in Palm Springs](https://hoptoit.events/locations/palm-springs/employee-appreciation/)
   - [Company Picnics in Palm Springs](https://hoptoit.events/locations/palm-springs/company-picnics/)
   - [Grand Openings & Launches in Palm Springs](https://hoptoit.events/locations/palm-springs/grand-openings/)
+  - [Mall & Shopping Center Events in Palm Springs](https://hoptoit.events/locations/palm-springs/retail-partnerships/)
 - [Houston](https://hoptoit.events/locations/houston/): Event planning and production in Houston: corporate events, team building, food truck catering, brand activations, festivals and grand openings across Greater Houston.
   - [Corporate Event Planning in Houston](https://hoptoit.events/locations/houston/corporate-events/)
   - [Corporate Team Building in Houston](https://hoptoit.events/locations/houston/team-building/)
@@ -411,6 +451,7 @@ Hop To It Events plans and produces events for clients and also creates, markets
   - [Employee Appreciation Events in Houston](https://hoptoit.events/locations/houston/employee-appreciation/)
   - [Company Picnics in Houston](https://hoptoit.events/locations/houston/company-picnics/)
   - [Grand Openings & Launches in Houston](https://hoptoit.events/locations/houston/grand-openings/)
+  - [Mall & Shopping Center Events in Houston](https://hoptoit.events/locations/houston/retail-partnerships/)
 - [San Antonio](https://hoptoit.events/locations/san-antonio/): Event planning and production in San Antonio: corporate events, team building, food truck catering, brand activations, festivals and grand openings across the San Antonio area.
   - [Corporate Event Planning in San Antonio](https://hoptoit.events/locations/san-antonio/corporate-events/)
   - [Corporate Team Building in San Antonio](https://hoptoit.events/locations/san-antonio/team-building/)
@@ -420,6 +461,7 @@ Hop To It Events plans and produces events for clients and also creates, markets
   - [Employee Appreciation Events in San Antonio](https://hoptoit.events/locations/san-antonio/employee-appreciation/)
   - [Company Picnics in San Antonio](https://hoptoit.events/locations/san-antonio/company-picnics/)
   - [Grand Openings & Launches in San Antonio](https://hoptoit.events/locations/san-antonio/grand-openings/)
+  - [Mall & Shopping Center Events in San Antonio](https://hoptoit.events/locations/san-antonio/retail-partnerships/)
 - [Fort Worth](https://hoptoit.events/locations/fort-worth/): Event planning and production in Fort Worth: corporate events, team building, food truck catering, brand activations, festivals and grand openings across Fort Worth and Tarrant County.
   - [Corporate Event Planning in Fort Worth](https://hoptoit.events/locations/fort-worth/corporate-events/)
   - [Corporate Team Building in Fort Worth](https://hoptoit.events/locations/fort-worth/team-building/)
@@ -429,6 +471,7 @@ Hop To It Events plans and produces events for clients and also creates, markets
   - [Employee Appreciation Events in Fort Worth](https://hoptoit.events/locations/fort-worth/employee-appreciation/)
   - [Company Picnics in Fort Worth](https://hoptoit.events/locations/fort-worth/company-picnics/)
   - [Grand Openings & Launches in Fort Worth](https://hoptoit.events/locations/fort-worth/grand-openings/)
+  - [Mall & Shopping Center Events in Fort Worth](https://hoptoit.events/locations/fort-worth/retail-partnerships/)
 - [El Paso](https://hoptoit.events/locations/el-paso/): Event planning and production in El Paso: corporate events, team building, food truck catering, brand activations, festivals and grand openings across the El Paso area.
   - [Corporate Event Planning in El Paso](https://hoptoit.events/locations/el-paso/corporate-events/)
   - [Corporate Team Building in El Paso](https://hoptoit.events/locations/el-paso/team-building/)
@@ -438,6 +481,7 @@ Hop To It Events plans and produces events for clients and also creates, markets
   - [Employee Appreciation Events in El Paso](https://hoptoit.events/locations/el-paso/employee-appreciation/)
   - [Company Picnics in El Paso](https://hoptoit.events/locations/el-paso/company-picnics/)
   - [Grand Openings & Launches in El Paso](https://hoptoit.events/locations/el-paso/grand-openings/)
+  - [Mall & Shopping Center Events in El Paso](https://hoptoit.events/locations/el-paso/retail-partnerships/)
 - [Arlington](https://hoptoit.events/locations/arlington-tx/): Event planning and production in Arlington: corporate events, team building, food truck catering, brand activations, festivals and grand openings across Arlington and the Mid-Cities.
   - [Corporate Event Planning in Arlington](https://hoptoit.events/locations/arlington-tx/corporate-events/)
   - [Corporate Team Building in Arlington](https://hoptoit.events/locations/arlington-tx/team-building/)
@@ -447,6 +491,7 @@ Hop To It Events plans and produces events for clients and also creates, markets
   - [Employee Appreciation Events in Arlington](https://hoptoit.events/locations/arlington-tx/employee-appreciation/)
   - [Company Picnics in Arlington](https://hoptoit.events/locations/arlington-tx/company-picnics/)
   - [Grand Openings & Launches in Arlington](https://hoptoit.events/locations/arlington-tx/grand-openings/)
+  - [Mall & Shopping Center Events in Arlington](https://hoptoit.events/locations/arlington-tx/retail-partnerships/)
 - [Corpus Christi](https://hoptoit.events/locations/corpus-christi/): Event planning and production in Corpus Christi: corporate events, team building, food truck catering, brand activations, festivals and grand openings across the Coastal Bend.
   - [Corporate Event Planning in Corpus Christi](https://hoptoit.events/locations/corpus-christi/corporate-events/)
   - [Corporate Team Building in Corpus Christi](https://hoptoit.events/locations/corpus-christi/team-building/)
@@ -456,6 +501,7 @@ Hop To It Events plans and produces events for clients and also creates, markets
   - [Employee Appreciation Events in Corpus Christi](https://hoptoit.events/locations/corpus-christi/employee-appreciation/)
   - [Company Picnics in Corpus Christi](https://hoptoit.events/locations/corpus-christi/company-picnics/)
   - [Grand Openings & Launches in Corpus Christi](https://hoptoit.events/locations/corpus-christi/grand-openings/)
+  - [Mall & Shopping Center Events in Corpus Christi](https://hoptoit.events/locations/corpus-christi/retail-partnerships/)
 - [Plano](https://hoptoit.events/locations/plano/): Event planning and production in Plano: corporate events, team building, food truck catering, brand activations, festivals and grand openings across Plano and Collin County.
   - [Corporate Event Planning in Plano](https://hoptoit.events/locations/plano/corporate-events/)
   - [Corporate Team Building in Plano](https://hoptoit.events/locations/plano/team-building/)
@@ -465,6 +511,7 @@ Hop To It Events plans and produces events for clients and also creates, markets
   - [Employee Appreciation Events in Plano](https://hoptoit.events/locations/plano/employee-appreciation/)
   - [Company Picnics in Plano](https://hoptoit.events/locations/plano/company-picnics/)
   - [Grand Openings & Launches in Plano](https://hoptoit.events/locations/plano/grand-openings/)
+  - [Mall & Shopping Center Events in Plano](https://hoptoit.events/locations/plano/retail-partnerships/)
 - [Lubbock](https://hoptoit.events/locations/lubbock/): Event planning and production in Lubbock: corporate events, team building, food truck catering, brand activations, festivals and grand openings across the South Plains.
   - [Corporate Event Planning in Lubbock](https://hoptoit.events/locations/lubbock/corporate-events/)
   - [Corporate Team Building in Lubbock](https://hoptoit.events/locations/lubbock/team-building/)
@@ -474,6 +521,7 @@ Hop To It Events plans and produces events for clients and also creates, markets
   - [Employee Appreciation Events in Lubbock](https://hoptoit.events/locations/lubbock/employee-appreciation/)
   - [Company Picnics in Lubbock](https://hoptoit.events/locations/lubbock/company-picnics/)
   - [Grand Openings & Launches in Lubbock](https://hoptoit.events/locations/lubbock/grand-openings/)
+  - [Mall & Shopping Center Events in Lubbock](https://hoptoit.events/locations/lubbock/retail-partnerships/)
 - [Laredo](https://hoptoit.events/locations/laredo/): Event planning and production in Laredo: corporate events, team building, food truck catering, brand activations, festivals and grand openings across the Laredo area.
   - [Corporate Event Planning in Laredo](https://hoptoit.events/locations/laredo/corporate-events/)
   - [Corporate Team Building in Laredo](https://hoptoit.events/locations/laredo/team-building/)
@@ -483,6 +531,7 @@ Hop To It Events plans and produces events for clients and also creates, markets
   - [Employee Appreciation Events in Laredo](https://hoptoit.events/locations/laredo/employee-appreciation/)
   - [Company Picnics in Laredo](https://hoptoit.events/locations/laredo/company-picnics/)
   - [Grand Openings & Launches in Laredo](https://hoptoit.events/locations/laredo/grand-openings/)
+  - [Mall & Shopping Center Events in Laredo](https://hoptoit.events/locations/laredo/retail-partnerships/)
 - [Irving](https://hoptoit.events/locations/irving/): Event planning and production in Irving: corporate events, team building, food truck catering, brand activations, festivals and grand openings across Irving and Las Colinas.
   - [Corporate Event Planning in Irving](https://hoptoit.events/locations/irving/corporate-events/)
   - [Corporate Team Building in Irving](https://hoptoit.events/locations/irving/team-building/)
@@ -492,6 +541,7 @@ Hop To It Events plans and produces events for clients and also creates, markets
   - [Employee Appreciation Events in Irving](https://hoptoit.events/locations/irving/employee-appreciation/)
   - [Company Picnics in Irving](https://hoptoit.events/locations/irving/company-picnics/)
   - [Grand Openings & Launches in Irving](https://hoptoit.events/locations/irving/grand-openings/)
+  - [Mall & Shopping Center Events in Irving](https://hoptoit.events/locations/irving/retail-partnerships/)
 - [Garland](https://hoptoit.events/locations/garland/): Event planning and production in Garland: corporate events, team building, food truck catering, brand activations, festivals and grand openings across Garland and Northeast Dallas County.
   - [Corporate Event Planning in Garland](https://hoptoit.events/locations/garland/corporate-events/)
   - [Corporate Team Building in Garland](https://hoptoit.events/locations/garland/team-building/)
@@ -501,6 +551,7 @@ Hop To It Events plans and produces events for clients and also creates, markets
   - [Employee Appreciation Events in Garland](https://hoptoit.events/locations/garland/employee-appreciation/)
   - [Company Picnics in Garland](https://hoptoit.events/locations/garland/company-picnics/)
   - [Grand Openings & Launches in Garland](https://hoptoit.events/locations/garland/grand-openings/)
+  - [Mall & Shopping Center Events in Garland](https://hoptoit.events/locations/garland/retail-partnerships/)
 - [Frisco](https://hoptoit.events/locations/frisco/): Event planning and production in Frisco: corporate events, team building, food truck catering, brand activations, festivals and grand openings across Frisco and North Texas.
   - [Corporate Event Planning in Frisco](https://hoptoit.events/locations/frisco/corporate-events/)
   - [Corporate Team Building in Frisco](https://hoptoit.events/locations/frisco/team-building/)
@@ -510,6 +561,7 @@ Hop To It Events plans and produces events for clients and also creates, markets
   - [Employee Appreciation Events in Frisco](https://hoptoit.events/locations/frisco/employee-appreciation/)
   - [Company Picnics in Frisco](https://hoptoit.events/locations/frisco/company-picnics/)
   - [Grand Openings & Launches in Frisco](https://hoptoit.events/locations/frisco/grand-openings/)
+  - [Mall & Shopping Center Events in Frisco](https://hoptoit.events/locations/frisco/retail-partnerships/)
 - [San Jose](https://hoptoit.events/locations/san-jose/): Event planning and production in San Jose: corporate events, team building, food truck catering, brand activations, festivals and grand openings across the South Bay and Silicon Valley.
   - [Corporate Event Planning in San Jose](https://hoptoit.events/locations/san-jose/corporate-events/)
   - [Corporate Team Building in San Jose](https://hoptoit.events/locations/san-jose/team-building/)
@@ -519,6 +571,7 @@ Hop To It Events plans and produces events for clients and also creates, markets
   - [Employee Appreciation Events in San Jose](https://hoptoit.events/locations/san-jose/employee-appreciation/)
   - [Company Picnics in San Jose](https://hoptoit.events/locations/san-jose/company-picnics/)
   - [Grand Openings & Launches in San Jose](https://hoptoit.events/locations/san-jose/grand-openings/)
+  - [Mall & Shopping Center Events in San Jose](https://hoptoit.events/locations/san-jose/retail-partnerships/)
 - [Oakland](https://hoptoit.events/locations/oakland/): Event planning and production in Oakland: corporate events, team building, food truck catering, brand activations, festivals and grand openings across the East Bay.
   - [Corporate Event Planning in Oakland](https://hoptoit.events/locations/oakland/corporate-events/)
   - [Corporate Team Building in Oakland](https://hoptoit.events/locations/oakland/team-building/)
@@ -528,6 +581,7 @@ Hop To It Events plans and produces events for clients and also creates, markets
   - [Employee Appreciation Events in Oakland](https://hoptoit.events/locations/oakland/employee-appreciation/)
   - [Company Picnics in Oakland](https://hoptoit.events/locations/oakland/company-picnics/)
   - [Grand Openings & Launches in Oakland](https://hoptoit.events/locations/oakland/grand-openings/)
+  - [Mall & Shopping Center Events in Oakland](https://hoptoit.events/locations/oakland/retail-partnerships/)
 - [Fresno](https://hoptoit.events/locations/fresno/): Event planning and production in Fresno: corporate events, team building, food truck catering, brand activations, festivals and grand openings across the Central Valley.
   - [Corporate Event Planning in Fresno](https://hoptoit.events/locations/fresno/corporate-events/)
   - [Corporate Team Building in Fresno](https://hoptoit.events/locations/fresno/team-building/)
@@ -537,6 +591,7 @@ Hop To It Events plans and produces events for clients and also creates, markets
   - [Employee Appreciation Events in Fresno](https://hoptoit.events/locations/fresno/employee-appreciation/)
   - [Company Picnics in Fresno](https://hoptoit.events/locations/fresno/company-picnics/)
   - [Grand Openings & Launches in Fresno](https://hoptoit.events/locations/fresno/grand-openings/)
+  - [Mall & Shopping Center Events in Fresno](https://hoptoit.events/locations/fresno/retail-partnerships/)
 - [Sacramento](https://hoptoit.events/locations/sacramento/): Event planning and production in Sacramento: corporate events, team building, food truck catering, brand activations, festivals and grand openings across the Sacramento region.
   - [Corporate Event Planning in Sacramento](https://hoptoit.events/locations/sacramento/corporate-events/)
   - [Corporate Team Building in Sacramento](https://hoptoit.events/locations/sacramento/team-building/)
@@ -546,6 +601,7 @@ Hop To It Events plans and produces events for clients and also creates, markets
   - [Employee Appreciation Events in Sacramento](https://hoptoit.events/locations/sacramento/employee-appreciation/)
   - [Company Picnics in Sacramento](https://hoptoit.events/locations/sacramento/company-picnics/)
   - [Grand Openings & Launches in Sacramento](https://hoptoit.events/locations/sacramento/grand-openings/)
+  - [Mall & Shopping Center Events in Sacramento](https://hoptoit.events/locations/sacramento/retail-partnerships/)
 - [Long Beach](https://hoptoit.events/locations/long-beach/): Event planning and production in Long Beach: corporate events, team building, food truck catering, brand activations, festivals and grand openings across Long Beach and the South Bay.
   - [Corporate Event Planning in Long Beach](https://hoptoit.events/locations/long-beach/corporate-events/)
   - [Corporate Team Building in Long Beach](https://hoptoit.events/locations/long-beach/team-building/)
@@ -555,6 +611,7 @@ Hop To It Events plans and produces events for clients and also creates, markets
   - [Employee Appreciation Events in Long Beach](https://hoptoit.events/locations/long-beach/employee-appreciation/)
   - [Company Picnics in Long Beach](https://hoptoit.events/locations/long-beach/company-picnics/)
   - [Grand Openings & Launches in Long Beach](https://hoptoit.events/locations/long-beach/grand-openings/)
+  - [Mall & Shopping Center Events in Long Beach](https://hoptoit.events/locations/long-beach/retail-partnerships/)
 - [Anaheim](https://hoptoit.events/locations/anaheim/): Event planning and production in Anaheim: corporate events, team building, food truck catering, brand activations, festivals and grand openings across Anaheim and North Orange County.
   - [Corporate Event Planning in Anaheim](https://hoptoit.events/locations/anaheim/corporate-events/)
   - [Corporate Team Building in Anaheim](https://hoptoit.events/locations/anaheim/team-building/)
@@ -564,6 +621,7 @@ Hop To It Events plans and produces events for clients and also creates, markets
   - [Employee Appreciation Events in Anaheim](https://hoptoit.events/locations/anaheim/employee-appreciation/)
   - [Company Picnics in Anaheim](https://hoptoit.events/locations/anaheim/company-picnics/)
   - [Grand Openings & Launches in Anaheim](https://hoptoit.events/locations/anaheim/grand-openings/)
+  - [Mall & Shopping Center Events in Anaheim](https://hoptoit.events/locations/anaheim/retail-partnerships/)
 - [Santa Ana](https://hoptoit.events/locations/santa-ana/): Event planning and production in Santa Ana: corporate events, team building, food truck catering, brand activations, festivals and grand openings across Santa Ana and Central Orange County.
   - [Corporate Event Planning in Santa Ana](https://hoptoit.events/locations/santa-ana/corporate-events/)
   - [Corporate Team Building in Santa Ana](https://hoptoit.events/locations/santa-ana/team-building/)
@@ -573,6 +631,7 @@ Hop To It Events plans and produces events for clients and also creates, markets
   - [Employee Appreciation Events in Santa Ana](https://hoptoit.events/locations/santa-ana/employee-appreciation/)
   - [Company Picnics in Santa Ana](https://hoptoit.events/locations/santa-ana/company-picnics/)
   - [Grand Openings & Launches in Santa Ana](https://hoptoit.events/locations/santa-ana/grand-openings/)
+  - [Mall & Shopping Center Events in Santa Ana](https://hoptoit.events/locations/santa-ana/retail-partnerships/)
 - [Irvine](https://hoptoit.events/locations/irvine/): Event planning and production in Irvine: corporate events, team building, food truck catering, brand activations, festivals and grand openings across Irvine and South Orange County.
   - [Corporate Event Planning in Irvine](https://hoptoit.events/locations/irvine/corporate-events/)
   - [Corporate Team Building in Irvine](https://hoptoit.events/locations/irvine/team-building/)
@@ -582,6 +641,7 @@ Hop To It Events plans and produces events for clients and also creates, markets
   - [Employee Appreciation Events in Irvine](https://hoptoit.events/locations/irvine/employee-appreciation/)
   - [Company Picnics in Irvine](https://hoptoit.events/locations/irvine/company-picnics/)
   - [Grand Openings & Launches in Irvine](https://hoptoit.events/locations/irvine/grand-openings/)
+  - [Mall & Shopping Center Events in Irvine](https://hoptoit.events/locations/irvine/retail-partnerships/)
 - [Riverside](https://hoptoit.events/locations/riverside/): Event planning and production in Riverside: corporate events, team building, food truck catering, brand activations, festivals and grand openings across the Inland Empire.
   - [Corporate Event Planning in Riverside](https://hoptoit.events/locations/riverside/corporate-events/)
   - [Corporate Team Building in Riverside](https://hoptoit.events/locations/riverside/team-building/)
@@ -591,6 +651,7 @@ Hop To It Events plans and produces events for clients and also creates, markets
   - [Employee Appreciation Events in Riverside](https://hoptoit.events/locations/riverside/employee-appreciation/)
   - [Company Picnics in Riverside](https://hoptoit.events/locations/riverside/company-picnics/)
   - [Grand Openings & Launches in Riverside](https://hoptoit.events/locations/riverside/grand-openings/)
+  - [Mall & Shopping Center Events in Riverside](https://hoptoit.events/locations/riverside/retail-partnerships/)
 - [Stockton](https://hoptoit.events/locations/stockton/): Event planning and production in Stockton: corporate events, team building, food truck catering, brand activations, festivals and grand openings across San Joaquin County.
   - [Corporate Event Planning in Stockton](https://hoptoit.events/locations/stockton/corporate-events/)
   - [Corporate Team Building in Stockton](https://hoptoit.events/locations/stockton/team-building/)
@@ -600,6 +661,7 @@ Hop To It Events plans and produces events for clients and also creates, markets
   - [Employee Appreciation Events in Stockton](https://hoptoit.events/locations/stockton/employee-appreciation/)
   - [Company Picnics in Stockton](https://hoptoit.events/locations/stockton/company-picnics/)
   - [Grand Openings & Launches in Stockton](https://hoptoit.events/locations/stockton/grand-openings/)
+  - [Mall & Shopping Center Events in Stockton](https://hoptoit.events/locations/stockton/retail-partnerships/)
 - [Chula Vista](https://hoptoit.events/locations/chula-vista/): Event planning and production in Chula Vista: corporate events, team building, food truck catering, brand activations, festivals and grand openings across Chula Vista and South Bay San Diego.
   - [Corporate Event Planning in Chula Vista](https://hoptoit.events/locations/chula-vista/corporate-events/)
   - [Corporate Team Building in Chula Vista](https://hoptoit.events/locations/chula-vista/team-building/)
@@ -609,6 +671,7 @@ Hop To It Events plans and produces events for clients and also creates, markets
   - [Employee Appreciation Events in Chula Vista](https://hoptoit.events/locations/chula-vista/employee-appreciation/)
   - [Company Picnics in Chula Vista](https://hoptoit.events/locations/chula-vista/company-picnics/)
   - [Grand Openings & Launches in Chula Vista](https://hoptoit.events/locations/chula-vista/grand-openings/)
+  - [Mall & Shopping Center Events in Chula Vista](https://hoptoit.events/locations/chula-vista/retail-partnerships/)
 - [Santa Monica](https://hoptoit.events/locations/santa-monica/): Event planning and production in Santa Monica: corporate events, team building, food truck catering, brand activations, festivals and grand openings across Santa Monica and the Westside.
   - [Corporate Event Planning in Santa Monica](https://hoptoit.events/locations/santa-monica/corporate-events/)
   - [Corporate Team Building in Santa Monica](https://hoptoit.events/locations/santa-monica/team-building/)
@@ -618,6 +681,7 @@ Hop To It Events plans and produces events for clients and also creates, markets
   - [Employee Appreciation Events in Santa Monica](https://hoptoit.events/locations/santa-monica/employee-appreciation/)
   - [Company Picnics in Santa Monica](https://hoptoit.events/locations/santa-monica/company-picnics/)
   - [Grand Openings & Launches in Santa Monica](https://hoptoit.events/locations/santa-monica/grand-openings/)
+  - [Mall & Shopping Center Events in Santa Monica](https://hoptoit.events/locations/santa-monica/retail-partnerships/)
 - [Pasadena](https://hoptoit.events/locations/pasadena/): Event planning and production in Pasadena: corporate events, team building, food truck catering, brand activations, festivals and grand openings across Pasadena and the San Gabriel Valley.
   - [Corporate Event Planning in Pasadena](https://hoptoit.events/locations/pasadena/corporate-events/)
   - [Corporate Team Building in Pasadena](https://hoptoit.events/locations/pasadena/team-building/)
@@ -627,6 +691,7 @@ Hop To It Events plans and produces events for clients and also creates, markets
   - [Employee Appreciation Events in Pasadena](https://hoptoit.events/locations/pasadena/employee-appreciation/)
   - [Company Picnics in Pasadena](https://hoptoit.events/locations/pasadena/company-picnics/)
   - [Grand Openings & Launches in Pasadena](https://hoptoit.events/locations/pasadena/grand-openings/)
+  - [Mall & Shopping Center Events in Pasadena](https://hoptoit.events/locations/pasadena/retail-partnerships/)
 - [Malibu](https://hoptoit.events/locations/malibu/): Event planning and production in Malibu: corporate events, team building, food truck catering, brand activations, festivals and grand openings across Malibu and the Santa Monica Mountains.
   - [Corporate Event Planning in Malibu](https://hoptoit.events/locations/malibu/corporate-events/)
   - [Corporate Team Building in Malibu](https://hoptoit.events/locations/malibu/team-building/)
@@ -636,6 +701,7 @@ Hop To It Events plans and produces events for clients and also creates, markets
   - [Employee Appreciation Events in Malibu](https://hoptoit.events/locations/malibu/employee-appreciation/)
   - [Company Picnics in Malibu](https://hoptoit.events/locations/malibu/company-picnics/)
   - [Grand Openings & Launches in Malibu](https://hoptoit.events/locations/malibu/grand-openings/)
+  - [Mall & Shopping Center Events in Malibu](https://hoptoit.events/locations/malibu/retail-partnerships/)
 - [Newport Beach](https://hoptoit.events/locations/newport-beach/): Event planning and production in Newport Beach: corporate events, team building, food truck catering, brand activations, festivals and grand openings across Newport Beach and coastal Orange County.
   - [Corporate Event Planning in Newport Beach](https://hoptoit.events/locations/newport-beach/corporate-events/)
   - [Corporate Team Building in Newport Beach](https://hoptoit.events/locations/newport-beach/team-building/)
@@ -645,6 +711,7 @@ Hop To It Events plans and produces events for clients and also creates, markets
   - [Employee Appreciation Events in Newport Beach](https://hoptoit.events/locations/newport-beach/employee-appreciation/)
   - [Company Picnics in Newport Beach](https://hoptoit.events/locations/newport-beach/company-picnics/)
   - [Grand Openings & Launches in Newport Beach](https://hoptoit.events/locations/newport-beach/grand-openings/)
+  - [Mall & Shopping Center Events in Newport Beach](https://hoptoit.events/locations/newport-beach/retail-partnerships/)
 - [Tucson](https://hoptoit.events/locations/tucson/): Event planning and production in Tucson: corporate events, team building, food truck catering, brand activations, festivals and grand openings across Southern Arizona.
   - [Corporate Event Planning in Tucson](https://hoptoit.events/locations/tucson/corporate-events/)
   - [Corporate Team Building in Tucson](https://hoptoit.events/locations/tucson/team-building/)
@@ -654,6 +721,7 @@ Hop To It Events plans and produces events for clients and also creates, markets
   - [Employee Appreciation Events in Tucson](https://hoptoit.events/locations/tucson/employee-appreciation/)
   - [Company Picnics in Tucson](https://hoptoit.events/locations/tucson/company-picnics/)
   - [Grand Openings & Launches in Tucson](https://hoptoit.events/locations/tucson/grand-openings/)
+  - [Mall & Shopping Center Events in Tucson](https://hoptoit.events/locations/tucson/retail-partnerships/)
 - [Mesa](https://hoptoit.events/locations/mesa/): Event planning and production in Mesa: corporate events, team building, food truck catering, brand activations, festivals and grand openings across Mesa and the Phoenix area.
   - [Corporate Event Planning in Mesa](https://hoptoit.events/locations/mesa/corporate-events/)
   - [Corporate Team Building in Mesa](https://hoptoit.events/locations/mesa/team-building/)
@@ -663,6 +731,7 @@ Hop To It Events plans and produces events for clients and also creates, markets
   - [Employee Appreciation Events in Mesa](https://hoptoit.events/locations/mesa/employee-appreciation/)
   - [Company Picnics in Mesa](https://hoptoit.events/locations/mesa/company-picnics/)
   - [Grand Openings & Launches in Mesa](https://hoptoit.events/locations/mesa/grand-openings/)
+  - [Mall & Shopping Center Events in Mesa](https://hoptoit.events/locations/mesa/retail-partnerships/)
 - [Chandler](https://hoptoit.events/locations/chandler/): Event planning and production in Chandler: corporate events, team building, food truck catering, brand activations, festivals and grand openings across Chandler and the Phoenix area.
   - [Corporate Event Planning in Chandler](https://hoptoit.events/locations/chandler/corporate-events/)
   - [Corporate Team Building in Chandler](https://hoptoit.events/locations/chandler/team-building/)
@@ -672,6 +741,7 @@ Hop To It Events plans and produces events for clients and also creates, markets
   - [Employee Appreciation Events in Chandler](https://hoptoit.events/locations/chandler/employee-appreciation/)
   - [Company Picnics in Chandler](https://hoptoit.events/locations/chandler/company-picnics/)
   - [Grand Openings & Launches in Chandler](https://hoptoit.events/locations/chandler/grand-openings/)
+  - [Mall & Shopping Center Events in Chandler](https://hoptoit.events/locations/chandler/retail-partnerships/)
 - [Gilbert](https://hoptoit.events/locations/gilbert/): Event planning and production in Gilbert: corporate events, team building, food truck catering, brand activations, festivals and grand openings across Gilbert and the Phoenix area.
   - [Corporate Event Planning in Gilbert](https://hoptoit.events/locations/gilbert/corporate-events/)
   - [Corporate Team Building in Gilbert](https://hoptoit.events/locations/gilbert/team-building/)
@@ -681,6 +751,7 @@ Hop To It Events plans and produces events for clients and also creates, markets
   - [Employee Appreciation Events in Gilbert](https://hoptoit.events/locations/gilbert/employee-appreciation/)
   - [Company Picnics in Gilbert](https://hoptoit.events/locations/gilbert/company-picnics/)
   - [Grand Openings & Launches in Gilbert](https://hoptoit.events/locations/gilbert/grand-openings/)
+  - [Mall & Shopping Center Events in Gilbert](https://hoptoit.events/locations/gilbert/retail-partnerships/)
 - [Glendale](https://hoptoit.events/locations/glendale-az/): Event planning and production in Glendale: corporate events, team building, food truck catering, brand activations, festivals and grand openings across Glendale and the Phoenix area.
   - [Corporate Event Planning in Glendale](https://hoptoit.events/locations/glendale-az/corporate-events/)
   - [Corporate Team Building in Glendale](https://hoptoit.events/locations/glendale-az/team-building/)
@@ -690,6 +761,7 @@ Hop To It Events plans and produces events for clients and also creates, markets
   - [Employee Appreciation Events in Glendale](https://hoptoit.events/locations/glendale-az/employee-appreciation/)
   - [Company Picnics in Glendale](https://hoptoit.events/locations/glendale-az/company-picnics/)
   - [Grand Openings & Launches in Glendale](https://hoptoit.events/locations/glendale-az/grand-openings/)
+  - [Mall & Shopping Center Events in Glendale](https://hoptoit.events/locations/glendale-az/retail-partnerships/)
 - [Scottsdale](https://hoptoit.events/locations/scottsdale/): Event planning and production in Scottsdale: corporate events, team building, food truck catering, brand activations, festivals and grand openings across Scottsdale and the Phoenix area.
   - [Corporate Event Planning in Scottsdale](https://hoptoit.events/locations/scottsdale/corporate-events/)
   - [Corporate Team Building in Scottsdale](https://hoptoit.events/locations/scottsdale/team-building/)
@@ -699,6 +771,7 @@ Hop To It Events plans and produces events for clients and also creates, markets
   - [Employee Appreciation Events in Scottsdale](https://hoptoit.events/locations/scottsdale/employee-appreciation/)
   - [Company Picnics in Scottsdale](https://hoptoit.events/locations/scottsdale/company-picnics/)
   - [Grand Openings & Launches in Scottsdale](https://hoptoit.events/locations/scottsdale/grand-openings/)
+  - [Mall & Shopping Center Events in Scottsdale](https://hoptoit.events/locations/scottsdale/retail-partnerships/)
 - [Henderson](https://hoptoit.events/locations/henderson/): Event planning and production in Henderson: corporate events, team building, food truck catering, brand activations, festivals and grand openings across Henderson and the southeast Las Vegas Valley.
   - [Corporate Event Planning in Henderson](https://hoptoit.events/locations/henderson/corporate-events/)
   - [Corporate Team Building in Henderson](https://hoptoit.events/locations/henderson/team-building/)
@@ -708,6 +781,7 @@ Hop To It Events plans and produces events for clients and also creates, markets
   - [Employee Appreciation Events in Henderson](https://hoptoit.events/locations/henderson/employee-appreciation/)
   - [Company Picnics in Henderson](https://hoptoit.events/locations/henderson/company-picnics/)
   - [Grand Openings & Launches in Henderson](https://hoptoit.events/locations/henderson/grand-openings/)
+  - [Mall & Shopping Center Events in Henderson](https://hoptoit.events/locations/henderson/retail-partnerships/)
 - [North Las Vegas](https://hoptoit.events/locations/north-las-vegas/): Event planning and production in North Las Vegas: corporate events, team building, food truck catering, brand activations, festivals and grand openings across North Las Vegas and the northern valley.
   - [Corporate Event Planning in North Las Vegas](https://hoptoit.events/locations/north-las-vegas/corporate-events/)
   - [Corporate Team Building in North Las Vegas](https://hoptoit.events/locations/north-las-vegas/team-building/)
@@ -717,6 +791,7 @@ Hop To It Events plans and produces events for clients and also creates, markets
   - [Employee Appreciation Events in North Las Vegas](https://hoptoit.events/locations/north-las-vegas/employee-appreciation/)
   - [Company Picnics in North Las Vegas](https://hoptoit.events/locations/north-las-vegas/company-picnics/)
   - [Grand Openings & Launches in North Las Vegas](https://hoptoit.events/locations/north-las-vegas/grand-openings/)
+  - [Mall & Shopping Center Events in North Las Vegas](https://hoptoit.events/locations/north-las-vegas/retail-partnerships/)
 - [Reno](https://hoptoit.events/locations/reno/): Event planning and production in Reno: corporate events, team building, food truck catering, brand activations, festivals and grand openings across Reno, Sparks and the Lake Tahoe region.
   - [Corporate Event Planning in Reno](https://hoptoit.events/locations/reno/corporate-events/)
   - [Corporate Team Building in Reno](https://hoptoit.events/locations/reno/team-building/)
@@ -726,6 +801,7 @@ Hop To It Events plans and produces events for clients and also creates, markets
   - [Employee Appreciation Events in Reno](https://hoptoit.events/locations/reno/employee-appreciation/)
   - [Company Picnics in Reno](https://hoptoit.events/locations/reno/company-picnics/)
   - [Grand Openings & Launches in Reno](https://hoptoit.events/locations/reno/grand-openings/)
+  - [Mall & Shopping Center Events in Reno](https://hoptoit.events/locations/reno/retail-partnerships/)
 - [Boise](https://hoptoit.events/locations/boise/): Event planning and production in Boise: corporate events, team building, food truck catering, brand activations, festivals and grand openings across the Treasure Valley.
   - [Corporate Event Planning in Boise](https://hoptoit.events/locations/boise/corporate-events/)
   - [Corporate Team Building in Boise](https://hoptoit.events/locations/boise/team-building/)
@@ -735,6 +811,7 @@ Hop To It Events plans and produces events for clients and also creates, markets
   - [Employee Appreciation Events in Boise](https://hoptoit.events/locations/boise/employee-appreciation/)
   - [Company Picnics in Boise](https://hoptoit.events/locations/boise/company-picnics/)
   - [Grand Openings & Launches in Boise](https://hoptoit.events/locations/boise/grand-openings/)
+  - [Mall & Shopping Center Events in Boise](https://hoptoit.events/locations/boise/retail-partnerships/)
 - [Anchorage](https://hoptoit.events/locations/anchorage/): Event planning and production in Anchorage: corporate events, team building, food truck catering, brand activations, festivals and grand openings across Southcentral Alaska.
   - [Corporate Event Planning in Anchorage](https://hoptoit.events/locations/anchorage/corporate-events/)
   - [Corporate Team Building in Anchorage](https://hoptoit.events/locations/anchorage/team-building/)
@@ -744,6 +821,7 @@ Hop To It Events plans and produces events for clients and also creates, markets
   - [Employee Appreciation Events in Anchorage](https://hoptoit.events/locations/anchorage/employee-appreciation/)
   - [Company Picnics in Anchorage](https://hoptoit.events/locations/anchorage/company-picnics/)
   - [Grand Openings & Launches in Anchorage](https://hoptoit.events/locations/anchorage/grand-openings/)
+  - [Mall & Shopping Center Events in Anchorage](https://hoptoit.events/locations/anchorage/retail-partnerships/)
 - [Colorado Springs](https://hoptoit.events/locations/colorado-springs/): Event planning and production in Colorado Springs: corporate events, team building, food truck catering, brand activations, festivals and grand openings across the Pikes Peak region.
   - [Corporate Event Planning in Colorado Springs](https://hoptoit.events/locations/colorado-springs/corporate-events/)
   - [Corporate Team Building in Colorado Springs](https://hoptoit.events/locations/colorado-springs/team-building/)
@@ -753,6 +831,7 @@ Hop To It Events plans and produces events for clients and also creates, markets
   - [Employee Appreciation Events in Colorado Springs](https://hoptoit.events/locations/colorado-springs/employee-appreciation/)
   - [Company Picnics in Colorado Springs](https://hoptoit.events/locations/colorado-springs/company-picnics/)
   - [Grand Openings & Launches in Colorado Springs](https://hoptoit.events/locations/colorado-springs/grand-openings/)
+  - [Mall & Shopping Center Events in Colorado Springs](https://hoptoit.events/locations/colorado-springs/retail-partnerships/)
 - [Aurora](https://hoptoit.events/locations/aurora-co/): Event planning and production in Aurora: corporate events, team building, food truck catering, brand activations, festivals and grand openings across Aurora and the east Denver metro.
   - [Corporate Event Planning in Aurora](https://hoptoit.events/locations/aurora-co/corporate-events/)
   - [Corporate Team Building in Aurora](https://hoptoit.events/locations/aurora-co/team-building/)
@@ -762,6 +841,7 @@ Hop To It Events plans and produces events for clients and also creates, markets
   - [Employee Appreciation Events in Aurora](https://hoptoit.events/locations/aurora-co/employee-appreciation/)
   - [Company Picnics in Aurora](https://hoptoit.events/locations/aurora-co/company-picnics/)
   - [Grand Openings & Launches in Aurora](https://hoptoit.events/locations/aurora-co/grand-openings/)
+  - [Mall & Shopping Center Events in Aurora](https://hoptoit.events/locations/aurora-co/retail-partnerships/)
 - [Albuquerque](https://hoptoit.events/locations/albuquerque/): Event planning and production in Albuquerque: corporate events, team building, food truck catering, brand activations, festivals and grand openings across the Albuquerque metro area.
   - [Corporate Event Planning in Albuquerque](https://hoptoit.events/locations/albuquerque/corporate-events/)
   - [Corporate Team Building in Albuquerque](https://hoptoit.events/locations/albuquerque/team-building/)
@@ -771,6 +851,7 @@ Hop To It Events plans and produces events for clients and also creates, markets
   - [Employee Appreciation Events in Albuquerque](https://hoptoit.events/locations/albuquerque/employee-appreciation/)
   - [Company Picnics in Albuquerque](https://hoptoit.events/locations/albuquerque/company-picnics/)
   - [Grand Openings & Launches in Albuquerque](https://hoptoit.events/locations/albuquerque/grand-openings/)
+  - [Mall & Shopping Center Events in Albuquerque](https://hoptoit.events/locations/albuquerque/retail-partnerships/)
 - [Milwaukee](https://hoptoit.events/locations/milwaukee/): Event planning and production in Milwaukee: corporate events, team building, food truck catering, brand activations, festivals and grand openings across the Milwaukee area.
   - [Corporate Event Planning in Milwaukee](https://hoptoit.events/locations/milwaukee/corporate-events/)
   - [Corporate Team Building in Milwaukee](https://hoptoit.events/locations/milwaukee/team-building/)
@@ -780,6 +861,7 @@ Hop To It Events plans and produces events for clients and also creates, markets
   - [Employee Appreciation Events in Milwaukee](https://hoptoit.events/locations/milwaukee/employee-appreciation/)
   - [Company Picnics in Milwaukee](https://hoptoit.events/locations/milwaukee/company-picnics/)
   - [Grand Openings & Launches in Milwaukee](https://hoptoit.events/locations/milwaukee/grand-openings/)
+  - [Mall & Shopping Center Events in Milwaukee](https://hoptoit.events/locations/milwaukee/retail-partnerships/)
 - [Omaha](https://hoptoit.events/locations/omaha/): Event planning and production in Omaha: corporate events, team building, food truck catering, brand activations, festivals and grand openings across the Omaha metro area.
   - [Corporate Event Planning in Omaha](https://hoptoit.events/locations/omaha/corporate-events/)
   - [Corporate Team Building in Omaha](https://hoptoit.events/locations/omaha/team-building/)
@@ -789,6 +871,7 @@ Hop To It Events plans and produces events for clients and also creates, markets
   - [Employee Appreciation Events in Omaha](https://hoptoit.events/locations/omaha/employee-appreciation/)
   - [Company Picnics in Omaha](https://hoptoit.events/locations/omaha/company-picnics/)
   - [Grand Openings & Launches in Omaha](https://hoptoit.events/locations/omaha/grand-openings/)
+  - [Mall & Shopping Center Events in Omaha](https://hoptoit.events/locations/omaha/retail-partnerships/)
 - [Lincoln](https://hoptoit.events/locations/lincoln/): Event planning and production in Lincoln: corporate events, team building, food truck catering, brand activations, festivals and grand openings across the Lincoln area.
   - [Corporate Event Planning in Lincoln](https://hoptoit.events/locations/lincoln/corporate-events/)
   - [Corporate Team Building in Lincoln](https://hoptoit.events/locations/lincoln/team-building/)
@@ -798,6 +881,7 @@ Hop To It Events plans and produces events for clients and also creates, markets
   - [Employee Appreciation Events in Lincoln](https://hoptoit.events/locations/lincoln/employee-appreciation/)
   - [Company Picnics in Lincoln](https://hoptoit.events/locations/lincoln/company-picnics/)
   - [Grand Openings & Launches in Lincoln](https://hoptoit.events/locations/lincoln/grand-openings/)
+  - [Mall & Shopping Center Events in Lincoln](https://hoptoit.events/locations/lincoln/retail-partnerships/)
 - [Wichita](https://hoptoit.events/locations/wichita/): Event planning and production in Wichita: corporate events, team building, food truck catering, brand activations, festivals and grand openings across the Wichita area.
   - [Corporate Event Planning in Wichita](https://hoptoit.events/locations/wichita/corporate-events/)
   - [Corporate Team Building in Wichita](https://hoptoit.events/locations/wichita/team-building/)
@@ -807,6 +891,7 @@ Hop To It Events plans and produces events for clients and also creates, markets
   - [Employee Appreciation Events in Wichita](https://hoptoit.events/locations/wichita/employee-appreciation/)
   - [Company Picnics in Wichita](https://hoptoit.events/locations/wichita/company-picnics/)
   - [Grand Openings & Launches in Wichita](https://hoptoit.events/locations/wichita/grand-openings/)
+  - [Mall & Shopping Center Events in Wichita](https://hoptoit.events/locations/wichita/retail-partnerships/)
 - [Oklahoma City](https://hoptoit.events/locations/oklahoma-city/): Event planning and production in Oklahoma City: corporate events, team building, food truck catering, brand activations, festivals and grand openings across the Oklahoma City metro area.
   - [Corporate Event Planning in Oklahoma City](https://hoptoit.events/locations/oklahoma-city/corporate-events/)
   - [Corporate Team Building in Oklahoma City](https://hoptoit.events/locations/oklahoma-city/team-building/)
@@ -816,6 +901,7 @@ Hop To It Events plans and produces events for clients and also creates, markets
   - [Employee Appreciation Events in Oklahoma City](https://hoptoit.events/locations/oklahoma-city/employee-appreciation/)
   - [Company Picnics in Oklahoma City](https://hoptoit.events/locations/oklahoma-city/company-picnics/)
   - [Grand Openings & Launches in Oklahoma City](https://hoptoit.events/locations/oklahoma-city/grand-openings/)
+  - [Mall & Shopping Center Events in Oklahoma City](https://hoptoit.events/locations/oklahoma-city/retail-partnerships/)
 - [Tulsa](https://hoptoit.events/locations/tulsa/): Event planning and production in Tulsa: corporate events, team building, food truck catering, brand activations, festivals and grand openings across the Tulsa metro area.
   - [Corporate Event Planning in Tulsa](https://hoptoit.events/locations/tulsa/corporate-events/)
   - [Corporate Team Building in Tulsa](https://hoptoit.events/locations/tulsa/team-building/)
@@ -825,6 +911,7 @@ Hop To It Events plans and produces events for clients and also creates, markets
   - [Employee Appreciation Events in Tulsa](https://hoptoit.events/locations/tulsa/employee-appreciation/)
   - [Company Picnics in Tulsa](https://hoptoit.events/locations/tulsa/company-picnics/)
   - [Grand Openings & Launches in Tulsa](https://hoptoit.events/locations/tulsa/grand-openings/)
+  - [Mall & Shopping Center Events in Tulsa](https://hoptoit.events/locations/tulsa/retail-partnerships/)
 - [Cincinnati](https://hoptoit.events/locations/cincinnati/): Event planning and production in Cincinnati: corporate events, team building, food truck catering, brand activations, festivals and grand openings across Greater Cincinnati.
   - [Corporate Event Planning in Cincinnati](https://hoptoit.events/locations/cincinnati/corporate-events/)
   - [Corporate Team Building in Cincinnati](https://hoptoit.events/locations/cincinnati/team-building/)
@@ -834,6 +921,7 @@ Hop To It Events plans and produces events for clients and also creates, markets
   - [Employee Appreciation Events in Cincinnati](https://hoptoit.events/locations/cincinnati/employee-appreciation/)
   - [Company Picnics in Cincinnati](https://hoptoit.events/locations/cincinnati/company-picnics/)
   - [Grand Openings & Launches in Cincinnati](https://hoptoit.events/locations/cincinnati/grand-openings/)
+  - [Mall & Shopping Center Events in Cincinnati](https://hoptoit.events/locations/cincinnati/retail-partnerships/)
 - [Toledo](https://hoptoit.events/locations/toledo/): Event planning and production in Toledo: corporate events, team building, food truck catering, brand activations, festivals and grand openings across Northwest Ohio.
   - [Corporate Event Planning in Toledo](https://hoptoit.events/locations/toledo/corporate-events/)
   - [Corporate Team Building in Toledo](https://hoptoit.events/locations/toledo/team-building/)
@@ -843,6 +931,7 @@ Hop To It Events plans and produces events for clients and also creates, markets
   - [Employee Appreciation Events in Toledo](https://hoptoit.events/locations/toledo/employee-appreciation/)
   - [Company Picnics in Toledo](https://hoptoit.events/locations/toledo/company-picnics/)
   - [Grand Openings & Launches in Toledo](https://hoptoit.events/locations/toledo/grand-openings/)
+  - [Mall & Shopping Center Events in Toledo](https://hoptoit.events/locations/toledo/retail-partnerships/)
 - [Saint Paul](https://hoptoit.events/locations/saint-paul/): Event planning and production in Saint Paul: corporate events, team building, food truck catering, brand activations, festivals and grand openings across Saint Paul and the East Metro.
   - [Corporate Event Planning in Saint Paul](https://hoptoit.events/locations/saint-paul/corporate-events/)
   - [Corporate Team Building in Saint Paul](https://hoptoit.events/locations/saint-paul/team-building/)
@@ -852,6 +941,7 @@ Hop To It Events plans and produces events for clients and also creates, markets
   - [Employee Appreciation Events in Saint Paul](https://hoptoit.events/locations/saint-paul/employee-appreciation/)
   - [Company Picnics in Saint Paul](https://hoptoit.events/locations/saint-paul/company-picnics/)
   - [Grand Openings & Launches in Saint Paul](https://hoptoit.events/locations/saint-paul/grand-openings/)
+  - [Mall & Shopping Center Events in Saint Paul](https://hoptoit.events/locations/saint-paul/retail-partnerships/)
 - [Fort Wayne](https://hoptoit.events/locations/fort-wayne/): Event planning and production in Fort Wayne: corporate events, team building, food truck catering, brand activations, festivals and grand openings across Northeast Indiana.
   - [Corporate Event Planning in Fort Wayne](https://hoptoit.events/locations/fort-wayne/corporate-events/)
   - [Corporate Team Building in Fort Wayne](https://hoptoit.events/locations/fort-wayne/team-building/)
@@ -861,6 +951,7 @@ Hop To It Events plans and produces events for clients and also creates, markets
   - [Employee Appreciation Events in Fort Wayne](https://hoptoit.events/locations/fort-wayne/employee-appreciation/)
   - [Company Picnics in Fort Wayne](https://hoptoit.events/locations/fort-wayne/company-picnics/)
   - [Grand Openings & Launches in Fort Wayne](https://hoptoit.events/locations/fort-wayne/grand-openings/)
+  - [Mall & Shopping Center Events in Fort Wayne](https://hoptoit.events/locations/fort-wayne/retail-partnerships/)
 - [Buffalo](https://hoptoit.events/locations/buffalo/): Event planning and production in Buffalo: corporate events, team building, food truck catering, brand activations, festivals and grand openings across Western New York.
   - [Corporate Event Planning in Buffalo](https://hoptoit.events/locations/buffalo/corporate-events/)
   - [Corporate Team Building in Buffalo](https://hoptoit.events/locations/buffalo/team-building/)
@@ -870,6 +961,7 @@ Hop To It Events plans and produces events for clients and also creates, markets
   - [Employee Appreciation Events in Buffalo](https://hoptoit.events/locations/buffalo/employee-appreciation/)
   - [Company Picnics in Buffalo](https://hoptoit.events/locations/buffalo/company-picnics/)
   - [Grand Openings & Launches in Buffalo](https://hoptoit.events/locations/buffalo/grand-openings/)
+  - [Mall & Shopping Center Events in Buffalo](https://hoptoit.events/locations/buffalo/retail-partnerships/)
 - [Jacksonville](https://hoptoit.events/locations/jacksonville/): Event planning and production in Jacksonville: corporate events, team building, food truck catering, brand activations, festivals and grand openings across Northeast Florida.
   - [Corporate Event Planning in Jacksonville](https://hoptoit.events/locations/jacksonville/corporate-events/)
   - [Corporate Team Building in Jacksonville](https://hoptoit.events/locations/jacksonville/team-building/)
@@ -879,6 +971,7 @@ Hop To It Events plans and produces events for clients and also creates, markets
   - [Employee Appreciation Events in Jacksonville](https://hoptoit.events/locations/jacksonville/employee-appreciation/)
   - [Company Picnics in Jacksonville](https://hoptoit.events/locations/jacksonville/company-picnics/)
   - [Grand Openings & Launches in Jacksonville](https://hoptoit.events/locations/jacksonville/grand-openings/)
+  - [Mall & Shopping Center Events in Jacksonville](https://hoptoit.events/locations/jacksonville/retail-partnerships/)
 - [Charlotte](https://hoptoit.events/locations/charlotte/): Event planning and production in Charlotte: corporate events, team building, food truck catering, brand activations, festivals and grand openings across the Charlotte region.
   - [Corporate Event Planning in Charlotte](https://hoptoit.events/locations/charlotte/corporate-events/)
   - [Corporate Team Building in Charlotte](https://hoptoit.events/locations/charlotte/team-building/)
@@ -888,6 +981,7 @@ Hop To It Events plans and produces events for clients and also creates, markets
   - [Employee Appreciation Events in Charlotte](https://hoptoit.events/locations/charlotte/employee-appreciation/)
   - [Company Picnics in Charlotte](https://hoptoit.events/locations/charlotte/company-picnics/)
   - [Grand Openings & Launches in Charlotte](https://hoptoit.events/locations/charlotte/grand-openings/)
+  - [Mall & Shopping Center Events in Charlotte](https://hoptoit.events/locations/charlotte/retail-partnerships/)
 - [Raleigh](https://hoptoit.events/locations/raleigh/): Event planning and production in Raleigh: corporate events, team building, food truck catering, brand activations, festivals and grand openings across the Triangle.
   - [Corporate Event Planning in Raleigh](https://hoptoit.events/locations/raleigh/corporate-events/)
   - [Corporate Team Building in Raleigh](https://hoptoit.events/locations/raleigh/team-building/)
@@ -897,6 +991,7 @@ Hop To It Events plans and produces events for clients and also creates, markets
   - [Employee Appreciation Events in Raleigh](https://hoptoit.events/locations/raleigh/employee-appreciation/)
   - [Company Picnics in Raleigh](https://hoptoit.events/locations/raleigh/company-picnics/)
   - [Grand Openings & Launches in Raleigh](https://hoptoit.events/locations/raleigh/grand-openings/)
+  - [Mall & Shopping Center Events in Raleigh](https://hoptoit.events/locations/raleigh/retail-partnerships/)
 - [Durham](https://hoptoit.events/locations/durham/): Event planning and production in Durham: corporate events, team building, food truck catering, brand activations, festivals and grand openings across Durham and the Triangle.
   - [Corporate Event Planning in Durham](https://hoptoit.events/locations/durham/corporate-events/)
   - [Corporate Team Building in Durham](https://hoptoit.events/locations/durham/team-building/)
@@ -906,6 +1001,7 @@ Hop To It Events plans and produces events for clients and also creates, markets
   - [Employee Appreciation Events in Durham](https://hoptoit.events/locations/durham/employee-appreciation/)
   - [Company Picnics in Durham](https://hoptoit.events/locations/durham/company-picnics/)
   - [Grand Openings & Launches in Durham](https://hoptoit.events/locations/durham/grand-openings/)
+  - [Mall & Shopping Center Events in Durham](https://hoptoit.events/locations/durham/retail-partnerships/)
 - [Greensboro](https://hoptoit.events/locations/greensboro/): Event planning and production in Greensboro: corporate events, team building, food truck catering, brand activations, festivals and grand openings across the Piedmont Triad.
   - [Corporate Event Planning in Greensboro](https://hoptoit.events/locations/greensboro/corporate-events/)
   - [Corporate Team Building in Greensboro](https://hoptoit.events/locations/greensboro/team-building/)
@@ -915,6 +1011,7 @@ Hop To It Events plans and produces events for clients and also creates, markets
   - [Employee Appreciation Events in Greensboro](https://hoptoit.events/locations/greensboro/employee-appreciation/)
   - [Company Picnics in Greensboro](https://hoptoit.events/locations/greensboro/company-picnics/)
   - [Grand Openings & Launches in Greensboro](https://hoptoit.events/locations/greensboro/grand-openings/)
+  - [Mall & Shopping Center Events in Greensboro](https://hoptoit.events/locations/greensboro/retail-partnerships/)
 - [Winston-Salem](https://hoptoit.events/locations/winston-salem/): Event planning and production in Winston-Salem: corporate events, team building, food truck catering, brand activations, festivals and grand openings across Winston-Salem and the Triad.
   - [Corporate Event Planning in Winston-Salem](https://hoptoit.events/locations/winston-salem/corporate-events/)
   - [Corporate Team Building in Winston-Salem](https://hoptoit.events/locations/winston-salem/team-building/)
@@ -924,6 +1021,7 @@ Hop To It Events plans and produces events for clients and also creates, markets
   - [Employee Appreciation Events in Winston-Salem](https://hoptoit.events/locations/winston-salem/employee-appreciation/)
   - [Company Picnics in Winston-Salem](https://hoptoit.events/locations/winston-salem/company-picnics/)
   - [Grand Openings & Launches in Winston-Salem](https://hoptoit.events/locations/winston-salem/grand-openings/)
+  - [Mall & Shopping Center Events in Winston-Salem](https://hoptoit.events/locations/winston-salem/retail-partnerships/)
 - [Louisville](https://hoptoit.events/locations/louisville/): Event planning and production in Louisville: corporate events, team building, food truck catering, brand activations, festivals and grand openings across the Louisville metro area.
   - [Corporate Event Planning in Louisville](https://hoptoit.events/locations/louisville/corporate-events/)
   - [Corporate Team Building in Louisville](https://hoptoit.events/locations/louisville/team-building/)
@@ -933,6 +1031,7 @@ Hop To It Events plans and produces events for clients and also creates, markets
   - [Employee Appreciation Events in Louisville](https://hoptoit.events/locations/louisville/employee-appreciation/)
   - [Company Picnics in Louisville](https://hoptoit.events/locations/louisville/company-picnics/)
   - [Grand Openings & Launches in Louisville](https://hoptoit.events/locations/louisville/grand-openings/)
+  - [Mall & Shopping Center Events in Louisville](https://hoptoit.events/locations/louisville/retail-partnerships/)
 - [Lexington](https://hoptoit.events/locations/lexington/): Event planning and production in Lexington: corporate events, team building, food truck catering, brand activations, festivals and grand openings across the Bluegrass region.
   - [Corporate Event Planning in Lexington](https://hoptoit.events/locations/lexington/corporate-events/)
   - [Corporate Team Building in Lexington](https://hoptoit.events/locations/lexington/team-building/)
@@ -942,6 +1041,7 @@ Hop To It Events plans and produces events for clients and also creates, markets
   - [Employee Appreciation Events in Lexington](https://hoptoit.events/locations/lexington/employee-appreciation/)
   - [Company Picnics in Lexington](https://hoptoit.events/locations/lexington/company-picnics/)
   - [Grand Openings & Launches in Lexington](https://hoptoit.events/locations/lexington/grand-openings/)
+  - [Mall & Shopping Center Events in Lexington](https://hoptoit.events/locations/lexington/retail-partnerships/)
 - [Memphis](https://hoptoit.events/locations/memphis/): Event planning and production in Memphis: corporate events, team building, food truck catering, brand activations, festivals and grand openings across the Memphis metro area.
   - [Corporate Event Planning in Memphis](https://hoptoit.events/locations/memphis/corporate-events/)
   - [Corporate Team Building in Memphis](https://hoptoit.events/locations/memphis/team-building/)
@@ -951,6 +1051,7 @@ Hop To It Events plans and produces events for clients and also creates, markets
   - [Employee Appreciation Events in Memphis](https://hoptoit.events/locations/memphis/employee-appreciation/)
   - [Company Picnics in Memphis](https://hoptoit.events/locations/memphis/company-picnics/)
   - [Grand Openings & Launches in Memphis](https://hoptoit.events/locations/memphis/grand-openings/)
+  - [Mall & Shopping Center Events in Memphis](https://hoptoit.events/locations/memphis/retail-partnerships/)
 - [Baltimore](https://hoptoit.events/locations/baltimore/): Event planning and production in Baltimore: corporate events, team building, food truck catering, brand activations, festivals and grand openings across the Baltimore metro area.
   - [Corporate Event Planning in Baltimore](https://hoptoit.events/locations/baltimore/corporate-events/)
   - [Corporate Team Building in Baltimore](https://hoptoit.events/locations/baltimore/team-building/)
@@ -960,6 +1061,7 @@ Hop To It Events plans and produces events for clients and also creates, markets
   - [Employee Appreciation Events in Baltimore](https://hoptoit.events/locations/baltimore/employee-appreciation/)
   - [Company Picnics in Baltimore](https://hoptoit.events/locations/baltimore/company-picnics/)
   - [Grand Openings & Launches in Baltimore](https://hoptoit.events/locations/baltimore/grand-openings/)
+  - [Mall & Shopping Center Events in Baltimore](https://hoptoit.events/locations/baltimore/retail-partnerships/)
 - [Miami](https://hoptoit.events/locations/miami/): Event planning and production in Miami: corporate events, team building, food truck catering, brand activations, festivals and grand openings across South Florida.
   - [Corporate Event Planning in Miami](https://hoptoit.events/locations/miami/corporate-events/)
   - [Corporate Team Building in Miami](https://hoptoit.events/locations/miami/team-building/)
@@ -969,6 +1071,7 @@ Hop To It Events plans and produces events for clients and also creates, markets
   - [Employee Appreciation Events in Miami](https://hoptoit.events/locations/miami/employee-appreciation/)
   - [Company Picnics in Miami](https://hoptoit.events/locations/miami/company-picnics/)
   - [Grand Openings & Launches in Miami](https://hoptoit.events/locations/miami/grand-openings/)
+  - [Mall & Shopping Center Events in Miami](https://hoptoit.events/locations/miami/retail-partnerships/)
 - [Hialeah](https://hoptoit.events/locations/hialeah/): Event planning and production in Hialeah: corporate events, team building, food truck catering, brand activations, festivals and grand openings across Hialeah and northwest Miami-Dade.
   - [Corporate Event Planning in Hialeah](https://hoptoit.events/locations/hialeah/corporate-events/)
   - [Corporate Team Building in Hialeah](https://hoptoit.events/locations/hialeah/team-building/)
@@ -978,6 +1081,7 @@ Hop To It Events plans and produces events for clients and also creates, markets
   - [Employee Appreciation Events in Hialeah](https://hoptoit.events/locations/hialeah/employee-appreciation/)
   - [Company Picnics in Hialeah](https://hoptoit.events/locations/hialeah/company-picnics/)
   - [Grand Openings & Launches in Hialeah](https://hoptoit.events/locations/hialeah/grand-openings/)
+  - [Mall & Shopping Center Events in Hialeah](https://hoptoit.events/locations/hialeah/retail-partnerships/)
 - [Tampa](https://hoptoit.events/locations/tampa/): Event planning and production in Tampa: corporate events, team building, food truck catering, brand activations, festivals and grand openings across Tampa Bay.
   - [Corporate Event Planning in Tampa](https://hoptoit.events/locations/tampa/corporate-events/)
   - [Corporate Team Building in Tampa](https://hoptoit.events/locations/tampa/team-building/)
@@ -987,6 +1091,7 @@ Hop To It Events plans and produces events for clients and also creates, markets
   - [Employee Appreciation Events in Tampa](https://hoptoit.events/locations/tampa/employee-appreciation/)
   - [Company Picnics in Tampa](https://hoptoit.events/locations/tampa/company-picnics/)
   - [Grand Openings & Launches in Tampa](https://hoptoit.events/locations/tampa/grand-openings/)
+  - [Mall & Shopping Center Events in Tampa](https://hoptoit.events/locations/tampa/retail-partnerships/)
 - [St. Petersburg](https://hoptoit.events/locations/st-petersburg/): Event planning and production in St. Petersburg: corporate events, team building, food truck catering, brand activations, festivals and grand openings across Pinellas County.
   - [Corporate Event Planning in St. Petersburg](https://hoptoit.events/locations/st-petersburg/corporate-events/)
   - [Corporate Team Building in St. Petersburg](https://hoptoit.events/locations/st-petersburg/team-building/)
@@ -996,6 +1101,7 @@ Hop To It Events plans and produces events for clients and also creates, markets
   - [Employee Appreciation Events in St. Petersburg](https://hoptoit.events/locations/st-petersburg/employee-appreciation/)
   - [Company Picnics in St. Petersburg](https://hoptoit.events/locations/st-petersburg/company-picnics/)
   - [Grand Openings & Launches in St. Petersburg](https://hoptoit.events/locations/st-petersburg/grand-openings/)
+  - [Mall & Shopping Center Events in St. Petersburg](https://hoptoit.events/locations/st-petersburg/retail-partnerships/)
 - [Port St. Lucie](https://hoptoit.events/locations/port-st-lucie/): Event planning and production in Port St. Lucie: corporate events, team building, food truck catering, brand activations, festivals and grand openings across the Treasure Coast.
   - [Corporate Event Planning in Port St. Lucie](https://hoptoit.events/locations/port-st-lucie/corporate-events/)
   - [Corporate Team Building in Port St. Lucie](https://hoptoit.events/locations/port-st-lucie/team-building/)
@@ -1005,6 +1111,7 @@ Hop To It Events plans and produces events for clients and also creates, markets
   - [Employee Appreciation Events in Port St. Lucie](https://hoptoit.events/locations/port-st-lucie/employee-appreciation/)
   - [Company Picnics in Port St. Lucie](https://hoptoit.events/locations/port-st-lucie/company-picnics/)
   - [Grand Openings & Launches in Port St. Lucie](https://hoptoit.events/locations/port-st-lucie/grand-openings/)
+  - [Mall & Shopping Center Events in Port St. Lucie](https://hoptoit.events/locations/port-st-lucie/retail-partnerships/)
 - [Cape Coral](https://hoptoit.events/locations/cape-coral/): Event planning and production in Cape Coral: corporate events, team building, food truck catering, brand activations, festivals and grand openings across Southwest Florida.
   - [Corporate Event Planning in Cape Coral](https://hoptoit.events/locations/cape-coral/corporate-events/)
   - [Corporate Team Building in Cape Coral](https://hoptoit.events/locations/cape-coral/team-building/)
@@ -1014,6 +1121,7 @@ Hop To It Events plans and produces events for clients and also creates, markets
   - [Employee Appreciation Events in Cape Coral](https://hoptoit.events/locations/cape-coral/employee-appreciation/)
   - [Company Picnics in Cape Coral](https://hoptoit.events/locations/cape-coral/company-picnics/)
   - [Grand Openings & Launches in Cape Coral](https://hoptoit.events/locations/cape-coral/grand-openings/)
+  - [Mall & Shopping Center Events in Cape Coral](https://hoptoit.events/locations/cape-coral/retail-partnerships/)
 - [Richmond](https://hoptoit.events/locations/richmond/): Event planning and production in Richmond: corporate events, team building, food truck catering, brand activations, festivals and grand openings across Central Virginia.
   - [Corporate Event Planning in Richmond](https://hoptoit.events/locations/richmond/corporate-events/)
   - [Corporate Team Building in Richmond](https://hoptoit.events/locations/richmond/team-building/)
@@ -1023,6 +1131,7 @@ Hop To It Events plans and produces events for clients and also creates, markets
   - [Employee Appreciation Events in Richmond](https://hoptoit.events/locations/richmond/employee-appreciation/)
   - [Company Picnics in Richmond](https://hoptoit.events/locations/richmond/company-picnics/)
   - [Grand Openings & Launches in Richmond](https://hoptoit.events/locations/richmond/grand-openings/)
+  - [Mall & Shopping Center Events in Richmond](https://hoptoit.events/locations/richmond/retail-partnerships/)
 - [Virginia Beach](https://hoptoit.events/locations/virginia-beach/): Event planning and production in Virginia Beach: corporate events, team building, food truck catering, brand activations, festivals and grand openings across Hampton Roads.
   - [Corporate Event Planning in Virginia Beach](https://hoptoit.events/locations/virginia-beach/corporate-events/)
   - [Corporate Team Building in Virginia Beach](https://hoptoit.events/locations/virginia-beach/team-building/)
@@ -1032,6 +1141,7 @@ Hop To It Events plans and produces events for clients and also creates, markets
   - [Employee Appreciation Events in Virginia Beach](https://hoptoit.events/locations/virginia-beach/employee-appreciation/)
   - [Company Picnics in Virginia Beach](https://hoptoit.events/locations/virginia-beach/company-picnics/)
   - [Grand Openings & Launches in Virginia Beach](https://hoptoit.events/locations/virginia-beach/grand-openings/)
+  - [Mall & Shopping Center Events in Virginia Beach](https://hoptoit.events/locations/virginia-beach/retail-partnerships/)
 - [Norfolk](https://hoptoit.events/locations/norfolk/): Event planning and production in Norfolk: corporate events, team building, food truck catering, brand activations, festivals and grand openings across Hampton Roads.
   - [Corporate Event Planning in Norfolk](https://hoptoit.events/locations/norfolk/corporate-events/)
   - [Corporate Team Building in Norfolk](https://hoptoit.events/locations/norfolk/team-building/)
@@ -1041,6 +1151,7 @@ Hop To It Events plans and produces events for clients and also creates, markets
   - [Employee Appreciation Events in Norfolk](https://hoptoit.events/locations/norfolk/employee-appreciation/)
   - [Company Picnics in Norfolk](https://hoptoit.events/locations/norfolk/company-picnics/)
   - [Grand Openings & Launches in Norfolk](https://hoptoit.events/locations/norfolk/grand-openings/)
+  - [Mall & Shopping Center Events in Norfolk](https://hoptoit.events/locations/norfolk/retail-partnerships/)
 - [Chesapeake](https://hoptoit.events/locations/chesapeake/): Event planning and production in Chesapeake: corporate events, team building, food truck catering, brand activations, festivals and grand openings across Hampton Roads.
   - [Corporate Event Planning in Chesapeake](https://hoptoit.events/locations/chesapeake/corporate-events/)
   - [Corporate Team Building in Chesapeake](https://hoptoit.events/locations/chesapeake/team-building/)
@@ -1050,6 +1161,7 @@ Hop To It Events plans and produces events for clients and also creates, markets
   - [Employee Appreciation Events in Chesapeake](https://hoptoit.events/locations/chesapeake/employee-appreciation/)
   - [Company Picnics in Chesapeake](https://hoptoit.events/locations/chesapeake/company-picnics/)
   - [Grand Openings & Launches in Chesapeake](https://hoptoit.events/locations/chesapeake/grand-openings/)
+  - [Mall & Shopping Center Events in Chesapeake](https://hoptoit.events/locations/chesapeake/retail-partnerships/)
 - [Philadelphia](https://hoptoit.events/locations/philadelphia/): Event planning and production in Philadelphia: corporate events, team building, food truck catering, brand activations, festivals and grand openings across Greater Philadelphia.
   - [Corporate Event Planning in Philadelphia](https://hoptoit.events/locations/philadelphia/corporate-events/)
   - [Corporate Team Building in Philadelphia](https://hoptoit.events/locations/philadelphia/team-building/)
@@ -1059,6 +1171,7 @@ Hop To It Events plans and produces events for clients and also creates, markets
   - [Employee Appreciation Events in Philadelphia](https://hoptoit.events/locations/philadelphia/employee-appreciation/)
   - [Company Picnics in Philadelphia](https://hoptoit.events/locations/philadelphia/company-picnics/)
   - [Grand Openings & Launches in Philadelphia](https://hoptoit.events/locations/philadelphia/grand-openings/)
+  - [Mall & Shopping Center Events in Philadelphia](https://hoptoit.events/locations/philadelphia/retail-partnerships/)
 - [Newark](https://hoptoit.events/locations/newark/): Event planning and production in Newark: corporate events, team building, food truck catering, brand activations, festivals and grand openings across North Jersey.
   - [Corporate Event Planning in Newark](https://hoptoit.events/locations/newark/corporate-events/)
   - [Corporate Team Building in Newark](https://hoptoit.events/locations/newark/team-building/)
@@ -1068,6 +1181,7 @@ Hop To It Events plans and produces events for clients and also creates, markets
   - [Employee Appreciation Events in Newark](https://hoptoit.events/locations/newark/employee-appreciation/)
   - [Company Picnics in Newark](https://hoptoit.events/locations/newark/company-picnics/)
   - [Grand Openings & Launches in Newark](https://hoptoit.events/locations/newark/grand-openings/)
+  - [Mall & Shopping Center Events in Newark](https://hoptoit.events/locations/newark/retail-partnerships/)
 - [Jersey City](https://hoptoit.events/locations/jersey-city/): Event planning and production in Jersey City: corporate events, team building, food truck catering, brand activations, festivals and grand openings across Hudson County.
   - [Corporate Event Planning in Jersey City](https://hoptoit.events/locations/jersey-city/corporate-events/)
   - [Corporate Team Building in Jersey City](https://hoptoit.events/locations/jersey-city/team-building/)
@@ -1077,6 +1191,7 @@ Hop To It Events plans and produces events for clients and also creates, markets
   - [Employee Appreciation Events in Jersey City](https://hoptoit.events/locations/jersey-city/employee-appreciation/)
   - [Company Picnics in Jersey City](https://hoptoit.events/locations/jersey-city/company-picnics/)
   - [Grand Openings & Launches in Jersey City](https://hoptoit.events/locations/jersey-city/grand-openings/)
+  - [Mall & Shopping Center Events in Jersey City](https://hoptoit.events/locations/jersey-city/retail-partnerships/)
 
 ## Blog: event planning guides
 
@@ -1094,6 +1209,7 @@ Hop To It Events plans and produces events for clients and also creates, markets
 - [About](https://hoptoit.events/about/): company overview, press coverage, brands worked with, markets
 - [Plan your event](https://hoptoit.events/plan-your-event/): inquiry form
 - [Donut Fest Las Vegas sponsorship](https://hoptoit.events/donutfestvegas.html)
+- [Retail Partnerships: mall and shopping center event production](https://hoptoit.events/retail-partnerships/)
 
 ## Upcoming events
 

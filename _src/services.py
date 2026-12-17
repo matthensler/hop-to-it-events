@@ -10,7 +10,7 @@ GROUPS = [
     ("Corporate", ["corporate-event-planning", "corporate-team-building",
                    "employee-appreciation-events", "company-picnics"]),
     ("Marketing", ["brand-activations", "trade-show-activations",
-                   "grand-openings-product-launches"]),
+                   "grand-openings-product-launches", "retail-partnerships"]),
     ("Community & Social", ["festival-event-planning", "fundraiser-event-planning",
                             "private-party-planning"]),
     ("Food, Drink & Fun", ["food-truck-catering", "bar-beverage-services", "event-entertainment"]),
@@ -392,3 +392,10 @@ SERVICES = [
 ]
 
 BY_SLUG = {s["slug"]: s for s in SERVICES}
+
+# Retail Partnerships has its own page layout (build.py: retail_partnerships), but is listed
+# with the services so city pages, the services hub and links can refer to it.
+BY_SLUG["retail-partnerships"] = dict(
+    slug="retail-partnerships", name="Retail Partnerships",
+    hub="Events that drive foot traffic for malls, shopping centers and lifestyle destinations.",
+    schema="Mall and shopping center event production")

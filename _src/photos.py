@@ -10,7 +10,7 @@ Alt text below is used for every slot the photo fills; make it describe the real
 SHOTS = {
   # Priority 1: heroes and the most-used shots
   "hero-event": (1, "Guests mingling and sampling drinks at a packed Hop To It tasting event with a city skyline backdrop",
-                 ["Produced client event", "Los Angeles event, golden hour"]),
+                 ["Multi-Property Programming", "Produced client event", "Los Angeles event, golden hour"]),
   "team-at-festival": (1, "The Hop To It Events team at one of its festivals", ["The team at a festival"]),
   "festival-crowd": (1, "Crowds lining up at vendor tents at a sunny outdoor Hop To It food festival",
                      ["Festival crowd", "LA food festival crowd", "Charity Food Festivals"]),
@@ -31,14 +31,14 @@ SHOTS = {
   "truck-rally": (1, "Coffee truck crew smiling from the service window at Donut Fest in Phoenix",
                   ["Food truck rally at dusk", "Food Truck Festivals", "LA food truck lineup"]),
   "sampling": (1, "Vendor serving cheese fondue samples to guests at a Hop To It food festival",
-               ["Sampling pop-up", "LA sampling pop-up", "Product Sampling", "Product Sampling Events", "Product Sampling & Tastings"]),
+               ["Signature Food Festivals", "Sampling pop-up", "LA sampling pop-up", "Product Sampling", "Product Sampling Events", "Product Sampling & Tastings"]),
   "street-festival": (1, "Crowd at picnic tables under string lights and palm trees at OC Donut Fest in Orange County",
                       ["Downtown street festival", "Food & Beverage Festivals", "Downtown & Community Festivals", "Community Celebrations",
                        "Downtown & Shopping Center Events", "City & Tourism Events", "Custom Public Events", "Community Fundraisers"]),
 
   # Priority 2: service page heroes and repeated cards
   "employee-appreciation": (2, "Donut wall and dessert display set up for an employee appreciation event",
-                            ["Donut wall in an office lobby", "Employee Appreciation", "Employee Appreciation Events",
+                            ["Food-Inspired Fun Runs", "Donut wall in an office lobby", "Employee Appreciation", "Employee Appreciation Events",
                              "Employee Recognition Celebrations"]),
   "office-festival": (2, "Guests sampling donuts on a turf courtyard with a bright mural at OC Donut Fest in Orange County", ["Office festival in a courtyard", "Office Festivals"]),
   "company-picnic": (2, "Employees serving themselves from a catered buffet at an outdoor company celebration on a turf lawn",
@@ -57,7 +57,7 @@ SHOTS = {
   "popup": (2, "Brand ambassador at a Morning Recovery sampling table at STK Chicago",
             ["Pop-Up Experiences", "Pop-Up Events", "Experiential Marketing Events", "Interactive Brand Activations"]),
   "ribbon-cutting": (2, "Staff and guests holding a red ribbon at a restaurant grand opening ribbon cutting",
-                     ["Ribbon cutting, crowd", "Ribbon cutting on an LA storefront", "Business Grand Openings", "Business Anniversaries"]),
+                     ["Tenant Engagement", "Ribbon cutting, crowd", "Ribbon cutting on an LA storefront", "Business Grand Openings", "Business Anniversaries"]),
   "benefit-event": (2, "Formal gala dinner for a nonprofit benefit in a grand ballroom with uplit columns",
                     ["Benefit event, evening", "Benefit Events & Celebrations", "Corporate Giving Events"]),
   "trade-show": (2, "Brand rep pouring craft beer samples for a line of guests at a tasting expo",
@@ -77,7 +77,7 @@ SHOTS = {
   "graduation-party": (3, "Graduation party with family and friends", ["Graduation Celebrations"]),
   "cocktail-station": (3, "Tray of layered shots topped with a sparkler at a party at STK Chicago",
                        ["Cocktail & Mocktail Stations", "Mobile Bar Experiences", "Festival Beverage Programs"]),
-  "tasting": (3, "Tasting bar of mini cocktail-inspired desserts with labeled menu cards", ["Beverage Tastings", "Food & Beverage Experiences"]),
+  "tasting": (3, "Tasting bar of mini cocktail-inspired desserts with labeled menu cards", ["Seasonal & Holiday Programming", "Beverage Tastings", "Food & Beverage Experiences"]),
   "coffee-station": (3, "Coffee and specialty drink station", ["Coffee & Specialty Beverage Stations"]),
   "live-music": (3, "DJ with headphones mixing on a laptop for a crowded event in Chicago",
                  ["Live Music & DJs", "Live Entertainment", "Music & Entertainment", "Custom Event Entertainment"]),

@@ -306,3 +306,47 @@ document.addEventListener('click', function (e) {
       .then(function () { btn.disabled = false; btn.textContent = 'Submit Vendor Application'; });
   });
 })();
+
+// Retail partnership inquiry: saves to the website leads sheet, using its existing columns.
+(function () {
+  var form = document.getElementById('retail-form');
+  if (!form) return;
+  var note = form.querySelector('.form-note');
+  var btn = form.querySelector('button[type="submit"]');
+  function fail(msg, el) {
+    note.className = 'form-note show err'; note.textContent = msg;
+    if (el) { var f = el.closest('.field'); if (f) f.classList.add('invalid'); el.focus(); }
+  }
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    form.querySelectorAll('.invalid').forEach(function (x) { x.classList.remove('invalid'); });
+    var req = form.querySelectorAll('[required]');
+    for (var i = 0; i < req.length; i++) {
+      var el = req[i], name = el.labels[0].textContent.replace('*', '').trim();
+      if (!el.value.trim()) return fail('Please fill in ' + name + '.', el);
+      if (!el.checkValidity()) return fail('Please check ' + name + '.', el);
+    }
+    var f = new FormData(form);
+    var details = ['Job title: ' + f.get('job_title')];
+    if (f.get('properties')) details.push('Property name(s): ' + f.get('properties'));
+    if (f.get('info')) details.push('', f.get('info'));
+    var out = new URLSearchParams({
+      website: f.get('website') || '', form: 'Retail partnership',
+      event_type: 'Retail Partnership: ' + f.get('services'), name: f.get('name'), company: f.get('company'),
+      email: f.get('email'), phone: f.get('phone'), location: f.get('location'), services: f.get('services'),
+      budget: f.get('budget') || '', date: f.get('date') || '', details: details.join('\n'), page: location.pathname
+    });
+    btn.disabled = true; btn.textContent = 'Sending…'; note.className = 'form-note';
+    fetch(form.dataset.endpoint, { method: 'POST', mode: 'no-cors', body: out })
+      .then(function () {
+        if (typeof window.gtag === 'function') window.gtag('event', 'generate_lead', { form_name: 'Retail partnership', event_type: 'Retail Partnership' });
+        window.dataLayer = window.dataLayer || [];
+        window.dataLayer.push({ event: 'website_lead', form_name: 'Retail partnership', event_type: 'Retail Partnership', page_path: location.pathname });
+        form.reset();
+        note.className = 'form-note show';
+        note.textContent = 'Thank you! We received your retail partnership inquiry and will follow up within one business day.';
+      })
+      .catch(function () { fail('Something went wrong. Please try again or email hello@hoptoit.events.'); })
+      .then(function () { btn.disabled = false; btn.textContent = 'Explore a Retail Partnership'; });
+  });
+})();

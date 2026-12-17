@@ -199,6 +199,7 @@ def set_depth(slug):
 NAV = [("food-truck-catering/", "Food Truck Catering", "food-truck-catering"),
        ("corporate-team-building/", "Corporate Experiences", "corporate-team-building"),
        ("events/", "Our Events", "events"),
+       ("retail-partnerships/", "Retail Partnerships", "retail-partnerships"),
        ("about/", "About Us", "about"),
        ("vendors/", "Vendors", "vendors")]
 
@@ -763,6 +764,135 @@ def services_hub():
     page(slug, title, desc, "services", body, graph)
 
 
+# ------------------------------------------------------------------ retail partnerships
+RETAIL_INTERESTS = ["Single-property event", "Multi-property programming", "Regional event tour",
+                    "National event series", "Year-round programming", "Exploring opportunities"]
+
+
+def retail_form():
+    opts = "".join(f"<option>{esc(o)}</option>" for o in RETAIL_INTERESTS)
+    return f"""<form class="form-card vendor-form" id="retail-form" data-endpoint="{LEADS_URL}" novalidate>
+      <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" class="hp">
+      <div class="field-row">
+        <div class="field"><label for="r-name">First and last name <span class="req">*</span></label><input id="r-name" name="name" required maxlength="100" autocomplete="name"></div>
+        <div class="field"><label for="r-title">Job title <span class="req">*</span></label><input id="r-title" name="job_title" required maxlength="100" autocomplete="organization-title"></div>
+      </div>
+      <div class="field"><label for="r-co">Company / management group <span class="req">*</span></label><input id="r-co" name="company" required maxlength="150" autocomplete="organization"></div>
+      <div class="field-row">
+        <div class="field"><label for="r-email">Email <span class="req">*</span></label><input id="r-email" type="email" name="email" required maxlength="254" autocomplete="email"></div>
+        <div class="field"><label for="r-phone">Phone <span class="req">*</span></label><input id="r-phone" type="tel" name="phone" required maxlength="30" autocomplete="tel"></div>
+      </div>
+      <div class="field-row">
+        <div class="field"><label for="r-markets">Market(s) of interest <span class="req">*</span></label><input id="r-markets" name="location" required maxlength="300" placeholder="City, state or region"></div>
+        <div class="field"><label for="r-interest">Partnership interest <span class="req">*</span></label><select id="r-interest" name="services" required><option value="">Select</option>{opts}</select></div>
+      </div>
+      <div class="field"><label for="r-props">Property name(s)</label><input id="r-props" name="properties" maxlength="300"></div>
+      <div class="field-row">
+        <div class="field"><label for="r-budget">Anticipated marketing budget</label><select id="r-budget" name="budget"><option value="">Select</option>{_opt(["Under $25,000", "$25,000–$50,000", "$50,000–$100,000", "$100,000–$250,000", "$250,000+", "Not sure yet"])}</select></div>
+        <div class="field"><label for="r-when">Preferred event date or timeframe</label><input id="r-when" name="date" maxlength="100" placeholder="e.g. Spring 2027, holiday season"></div>
+      </div>
+      <div class="field"><label for="r-more">Additional information</label><textarea id="r-more" name="info" maxlength="2000" placeholder="Tell us about your properties, goals or ideas."></textarea></div>
+      <div class="form-foot"><p>We&rsquo;ll follow up within one business day.</p><button class="btn btn-pink" type="submit">Explore a Retail Partnership</button></div>
+      <p class="form-note" role="status" aria-live="polite"></p>
+    </form>"""
+
+
+def retail_partnerships():
+    global _city
+    _city = ""
+    slug = "retail-partnerships/"
+    set_depth(slug)
+    url = SITE + "/" + slug
+    title = "Mall & Shopping Center Event Production | Hop To It Events"
+    desc = ("Drive mall foot traffic, engage tenants and activate shopping centers nationwide with "
+            "signature events and experiential marketing from Hop To It Events.")
+    crumbs = [("Home", ""), ("Services", "services/"), ("Retail Partnerships", slug)]
+    benefits = [("Drive Foot Traffic", "Attract new and returning visitors by giving consumers more reasons to visit your property."),
+                ("Increase Dwell Time", "Create engaging experiences that encourage guests to stay longer, explore, shop and dine."),
+                ("Support Your Tenants", "Create meaningful opportunities for restaurants, retailers and merchants to connect with consumers."),
+                ("Encourage Consumer Spending", "Promote business discovery and create additional opportunities for tenant sales."),
+                ("Generate Marketing Exposure", "Elevate your property&rsquo;s visibility through event marketing, public relations and social media."),
+                ("Strengthen Community Connections", "Position your mall or shopping center as a destination for entertainment, experiences and community gatherings.")]
+    scale = [("Single-Property Activations", "Signature experiences tailored to your property and local market."),
+             ("Multi-Property Programming", "Coordinated events across multiple malls and shopping centers."),
+             ("Regional Event Tours", "Signature experiences delivered across a geographic region."),
+             ("National Event Series", "Consistent branded programming across your property portfolio."),
+             ("Year-Round Programming", "Ongoing event partnerships aligned with your annual marketing calendar.")]
+    caps = ["Event strategy, planning and production", "Vendor recruitment and coordination", "Tenant engagement and integration",
+            "Entertainment and programming", "Event marketing and promotion", "Ticketing and registration",
+            "Sponsorship coordination", "On-site event management"]
+    faqs = [("What kinds of events do you produce for malls and shopping centers?",
+             "Signature food festivals, food-inspired fun runs and other consumer experiences for indoor malls, open-air shopping centers, lifestyle destinations and mixed-use properties, designed around your tenant mix and audience."),
+            ("Do you work with a single property or a whole portfolio?",
+             "Both. We produce single-property activations, multi-property programming, regional event tours, national event series and year-round programming across a property portfolio."),
+            ("How do events support our tenants?",
+             "We plan tenant engagement into the event, giving restaurants, retailers and merchants ways to meet shoppers, promote offers and drive sales during the event."),
+            ("What does Hop To It Events handle?",
+             "Event strategy and production, vendor recruitment, tenant integration, entertainment, marketing and promotion, ticketing and registration, sponsorship coordination and on-site management."),
+            ("Where do you produce retail events?",
+             "Nationwide. Hop To It Events has produced events in 30+ U.S. markets. Tell us your markets and properties to explore a partnership.")]
+    bcards = "".join(f'<div class="take {"pwg"[i % 3]}"><h3>{h}</h3><p>{t}</p></div>' for i, (h, t) in enumerate(benefits))
+    scards = "".join(f'<div class="svc"><h3>{h}</h3><p>{t}</p></div>' for h, t in scale)
+    clist = "".join(f"<li>{esc(c)}</li>" for c in caps)
+    body = f"""<section class="dark hero retail-hero"><div class="retail-bg">{ph("Downtown & Shopping Center Events", "", "width:100%;height:100%;min-height:100%", eager=True)}</div>
+<div class="wrap retail-hero-copy">
+  {crumbs_html(crumbs)}
+  <span class="eyebrow pink">Retail Partnerships</span>
+  <h1>Turn Your Shopping Mall Into a <span class="pink">Destination.</span></h1>
+  <p class="lede"><b>More foot traffic. More engagement. More reasons to visit.</b> Hop To It Events partners with shopping malls, shopping centers, lifestyle destinations and mixed-use properties nationwide to create memorable consumer experiences that drive visitation, support tenants and strengthen community connections.</p>
+  <p class="lede">From individual property activations to nationwide event series, we bring the creativity, programming and production expertise to make your properties destinations for more than shopping.</p>
+  <div class="hero-actions"><a class="btn btn-pink" href="#partner">Explore a Retail Partnership</a><a class="link-arrow" href="#faq">Common questions &rarr;</a></div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="sec-head"><h2>Experiences That Drive Results</h2><p class="lede" style="margin:0">Our events are designed to support your mall&rsquo;s marketing and business objectives.</p></div>
+  <div class="grid-4b retail-benefits">{bcards}</div>
+</div></section>
+
+<section style="background:var(--cream)"><div class="wrap split-copy">
+  <div><h2>Experiences Designed for Your Property</h2>
+    <p>From signature food festivals and food-inspired fun runs to engaging consumer experiences, we bring innovative event programming to indoor malls, open-air shopping centers and lifestyle destinations.</p>
+    <p>Our events are designed to complement your tenant mix, engage your target audience and align with your property&rsquo;s marketing objectives.</p></div>
+  <div><p style="margin-top:8px">Whether you&rsquo;re looking to activate underutilized spaces, drive traffic during slower periods, capitalize on peak shopping seasons or establish an annual signature event, we&rsquo;ll work with your team to identify the right experience.</p></div>
+</div></section>
+
+<section style="padding-top:0;background:var(--cream)"><div class="wrap retail-gallery">
+  {ph("Donut Fest Las Vegas crowd", "", "min-height:320px")}
+  {ph("Downtown street festival", "", "min-height:320px")}
+  {ph("Food & Beverage Festivals", "", "min-height:320px")}
+</div></section>
+
+<section><div class="wrap">
+  <div class="sec-head"><h2>One Partner. Multiple Properties. Nationwide Reach.</h2><p class="lede" style="margin:0">Whether you manage a single mall or a national portfolio of shopping centers, we offer scalable event partnerships designed to meet your objectives.</p></div>
+  <div class="scale-grid">{scards}</div>
+  <p class="lede" style="margin-top:28px">Benefit from one centralized production partner, consistent execution and programming tailored to each property&rsquo;s unique audience and community.</p>
+</div></section>
+
+<section class="dark"><div class="wrap split-copy">
+  <div><h2>Your Properties. Our Production Expertise.</h2>
+    <p>We handle the details so your team can focus on maximizing the impact. We offer flexible partnership opportunities aligned with your marketing budget, available space and business objectives.</p></div>
+  <div><h3 style="margin-bottom:12px">Our full-service capabilities include:</h3><ul class="retail-caps">{clist}</ul></div>
+</div></section>
+
+{faq_section(faqs)}
+
+<section class="dark" id="partner"><div class="wrap" style="display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:48px" >
+  <div><span class="eyebrow gold">Become a retail partner</span><h2 class="h2" style="margin-bottom:16px">Let&rsquo;s Create Something Worth Visiting.</h2>
+    <p class="lede">Give consumers more reasons to visit, stay, shop and return.</p>
+    <p class="lede">We&rsquo;re seeking partnerships with shopping malls, shopping centers, lifestyle destinations, retail property owners and management companies looking to elevate their experiential marketing initiatives. From one property to an entire portfolio, let&rsquo;s create experiences that make an impact.</p></div>
+  {retail_form()}
+</div></section>
+{city_directory("retail-partnerships")}
+{related_section([target_info("festival-event-planning"), target_info("brand-activations"), target_info("grand-openings-product-launches"), ("Our Signature Events", "events/")])}
+"""
+    svc = {"@type": "Service", "@id": url + "#service", "name": "Mall & Shopping Center Event Production",
+           "serviceType": "Mall and shopping center event production", "description": desc, "url": url,
+           "provider": {"@id": ORG_ID}, "areaServed": US,
+           "audience": {"@type": "BusinessAudience", "audienceType": "Shopping malls, shopping centers, lifestyle destinations and retail property managers"}}
+    graph = [org(), website()] + webpage(url, title, desc, crumbs) + [svc, faq_ld(url, faqs)]
+    page(slug, title, desc, "retail-partnerships", body, graph)
+
+
 # ------------------------------------------------------------------ locations
 def city_area(c):
     return [{"@type": "City", "name": c["city"],
@@ -941,8 +1071,8 @@ def city_page(c, p):
     rel = [(f'Event Planning in {c["city"]}', base), (f'{BY_SLUG[p["national"]]["name"]} Nationwide', p["national"] + "/")]
     rel += [(f'{others[k]["name"]} in {c["short"]}', base + k + "/") for k in p["related"][:3] if k in others]
     near = nearby_links(c, p["slug"])
-    calc = calc_widget(PLAN_TO_CALC.get(p["form_type"], "corporate"), loc,
-                       f'Estimate Your {c["city"]} {p["name"]} Budget')
+    calc = "" if p["national"] == "retail-partnerships" else calc_widget(   # no pricing on retail pages
+        PLAN_TO_CALC.get(p["form_type"], "corporate"), loc, f'Estimate Your {c["city"]} {p["name"]} Budget')
     vend = vendor_link(c["city"]) if p["slug"] in ("festival-planning", "food-truck-catering") else ""
     body = (hero + cards_sec + feature + why_band(why) + aud + brands + calc + vend + faq_section(p["faqs"]) + inquiry +
             related_section(rel, f'More in {c["city"]}') +
@@ -1498,7 +1628,10 @@ def donut_fest_lv_vendors():
 
 
 # ------------------------------------------------------------------ about
-VENDOR_CATEGORIES = [
+VENDOR_CATEGORIES = ["Restaurant / bakery", "Food truck", "Packaged food / beverage", "Retail", "Artisan / maker",
+                     "Health / wellness", "Entertainment", "Event services", "Corporate exhibitor", "Other"]
+# Ready once the Vendor Network Apps Script is redeployed with the matching list:
+VENDOR_CATEGORIES_NEXT = [
     "Restaurant / bakery",
     "Food truck",
     "Packaged food / beverage",
@@ -2000,7 +2133,8 @@ def llms():
               f"- [Signature events]({SITE}/events/): event brands, tickets, sponsorship, vendors, bringing an event to a new city",
               f"- [About]({SITE}/about/): company overview, press coverage, brands worked with, markets",
               f"- [Plan your event]({SITE}/plan-your-event/): inquiry form",
-              f"- [Donut Fest Las Vegas sponsorship]({SITE}/donutfestvegas.html)", "",
+              f"- [Donut Fest Las Vegas sponsorship]({SITE}/donutfestvegas.html)",
+              f"- [Retail Partnerships: mall and shopping center event production]({SITE}/retail-partnerships/)", "",
               "## Upcoming events", "",
               f"- Donut Fest Las Vegas: Sunday, January 24, 2027, 12-5 PM. Tickets: {SITE}/events/donut-fest-las-vegas/",
               f"- Chef Battle California Tour: January-March 2027 across 25 California markets. Details: {GCL_CB}", ""]
@@ -2012,6 +2146,7 @@ if __name__ == "__main__":
     home(); services_hub()
     for s in SERVICES:
         service_page(s)
+    retail_partnerships()
     locations_hub()
     for c in CITIES:
         city_hub(c)

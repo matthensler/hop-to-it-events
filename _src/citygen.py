@@ -335,6 +335,40 @@ def svc_pages(d):
               ("Can you add food trucks, music or sampling to our opening?", "Yes. We coordinate food trucks, entertainment, sampling and activities, subject to your site and local approvals."),
               faq_lead(d, "a grand opening")]))
 
+
+    pages.append(dict(
+        slug="retail-partnerships", national="retail-partnerships", name="Mall & Shopping Center Events",
+        card=f"Events that bring shoppers to malls and shopping centers across {d['region']}.",
+        title=f"Mall & Shopping Center Events {city} | Hop To It",
+        meta=f"Mall and shopping center event production in {city}: food festivals, fun runs and consumer experiences that drive foot traffic for properties across {d['region']}.",
+        h1=pick(slug, "rp", [f"Make Your {city} Shopping Center a *Destination.*",
+                             f"{city} Mall Events That *Bring Shoppers Back.*",
+                             f"More Reasons to Visit Your *{city} Property.*"]),
+        intro=f"Hop To It Events partners with malls, shopping centers, lifestyle destinations and mixed-use properties in {lst(areas[:4])} and across {d['region']} to create consumer experiences that drive visitation, increase dwell time and support tenants.",
+        cta="Explore a Retail Partnership", form_type="Festivals & Community", photo="Downtown street festival",
+        cards_title=f"Retail Event Programming in {city}",
+        cards=[("Signature Food Festivals", "Tasting events that turn courtyards, concourses and parking areas into a destination."),
+               ("Food-Inspired Fun Runs", "Family-friendly runs that start and finish at your property."),
+               ("Seasonal & Holiday Programming", "Experiences timed to peak shopping seasons and slower periods alike."),
+               ("Tenant Engagement", "Sampling, promotions and discovery moments for restaurants and retailers."),
+               ("Multi-Property Programming", "Coordinated events across several properties, regionally or nationwide.", "retail-partnerships")],
+        sections=[(f"Planning Around the {city} Calendar",
+                   f"In {city}, {d['outdoor']} is the best window for courtyard, plaza and parking-lot events. {d['weather']} "
+                   f"For {d['indoor']}, indoor malls and covered concourses keep programming on schedule."),
+                  (f"Serving Properties Across {d['region']}",
+                   f"We work with properties in {lst(areas, 8)}, matching each event to the property's audience, tenant mix and available space. {d['transport']}"),
+                  (f"Let's Create Something Worth Visiting in {city}",
+                   "Tell us your property, markets, goals and preferred timeframe, and we'll recommend the right experience.")],
+        related=["festival-planning", "brand-activations", "grand-openings"],
+        faqs=[(f"Do you produce mall and shopping center events in {city}?",
+               f"Yes. We plan and produce events for malls, shopping centers, lifestyle destinations and mixed-use properties across {d['region']}, including {lst(areas, 6)}."),
+              (f"What kinds of events work for {city} shopping centers?",
+               "Signature food festivals, food-inspired fun runs, seasonal programming and consumer experiences that complement your tenant mix and engage your audience."),
+              (f"When is the best time for a shopping center event in {city}?",
+               f"Outdoor events work best in {d['outdoor']}. During {d['indoor']}, we plan indoor or covered formats. Events can also target slower traffic periods or peak shopping seasons."),
+              ("Can you run events across several of our properties?",
+               f"Yes. We produce single-property activations, multi-property programming, regional tours and national event series, in {city} and in markets across the country.")]))
+
     for p in pages:
         p["phase"] = 1
     return pages
