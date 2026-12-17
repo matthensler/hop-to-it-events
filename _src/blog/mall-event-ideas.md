@@ -3,8 +3,8 @@ title: Mall Event Ideas: 20 Ways Shopping Centers Drive Foot Traffic
 slug: mall-event-ideas
 description: 20 mall and shopping center event ideas that drive foot traffic, increase dwell time and support tenants, plus how to plan a mall event and measure the results.
 category: Ideas
-published: 2026-12-17
-updated: 2026-12-17
+published: 2026-12-16
+updated: 2026-12-16
 author: Hop To It Events
 photo: Downtown & Shopping Center Events
 photo_caption: Guests sampling donuts in a shopping center courtyard at an outdoor food festival
