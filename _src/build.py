@@ -788,7 +788,7 @@ def retail_form():
       </div>
       <div class="field"><label for="r-props">Property name(s)</label><input id="r-props" name="properties" maxlength="300"></div>
       <div class="field-row">
-        <div class="field"><label for="r-budget">Anticipated marketing budget</label><select id="r-budget" name="budget"><option value="">Select</option>{_opt(["Under $25,000", "$25,000–$50,000", "$50,000–$100,000", "$100,000–$250,000", "$250,000+", "Not sure yet"])}</select></div>
+        <div class="field"><label for="r-budget">Anticipated marketing budget</label><select id="r-budget" name="budget"><option value="">Select</option>{_opt(["Under $5,000", "$5,000–$10,000", "$10,000–$25,000", "$25,000–$50,000", "$50,000–$100,000", "$100,000+", "Not sure yet"])}</select></div>
         <div class="field"><label for="r-when">Preferred event date or timeframe</label><input id="r-when" name="date" maxlength="100" placeholder="e.g. Spring 2027, holiday season"></div>
       </div>
       <div class="field"><label for="r-more">Additional information</label><textarea id="r-more" name="info" maxlength="2000" placeholder="Tell us about your properties, goals or ideas."></textarea></div>
