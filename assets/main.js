@@ -357,3 +357,13 @@ document.addEventListener('click', function (e) {
       .then(function () { btn.disabled = false; btn.textContent = 'Explore a Retail Partnership'; });
   });
 })();
+
+// Food + Travel teaser clicks (articles live on globalchefleague.com)
+document.addEventListener('click', function (e) {
+  var a = e.target.closest && e.target.closest('a[data-ft-title]');
+  if (!a) return;
+  var t = a.getAttribute('data-ft-title');
+  if (typeof window.gtag === 'function') window.gtag('event', 'food_travel_click', { article_title: t, link_url: a.href });
+  window.dataLayer = window.dataLayer || [];
+  window.dataLayer.push({ event: 'food_travel_click', article_title: t, link_url: a.href });
+});

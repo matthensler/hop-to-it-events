@@ -1,6 +1,7 @@
-# Publishes scheduled blog posts. Posts in _src/blog/ with a future "published:" date
-# are skipped by the build until that date (Los Angeles time). This runs every morning,
-# rebuilds the site, and pushes only if a post went live.
+# Daily rebuild. It publishes scheduled blog posts (posts in _src/blog/ with a future
+# "published:" date are skipped until that date, Los Angeles time) and pulls in new
+# Food + Travel stories from globalchefleague.com/food-travel/feed.json.
+# It pushes only if something changed.
 name: Publish scheduled posts
 on:
   schedule:
@@ -28,7 +29,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898341+github-actions[bot]@users.noreply.github.com"
           git add -A
-          git commit -m "Publish scheduled blog posts"
+          git commit -m "Daily rebuild: scheduled posts and Food + Travel stories"
           git push
           echo "changed=true" >> "$GITHUB_OUTPUT"
       - name: Ask GitHub Pages to rebuild
@@ -45,7 +46,8 @@ jobs:
           SITE = "https://hoptoit.events"
           key = re.search(r'INDEXNOW_KEY = "([0-9a-f]+)"', open("_src/build.py").read()).group(1)
           changed = subprocess.run(["git", "diff", "--name-only", "HEAD~1..HEAD"], capture_output=True, text=True).stdout.split()
-          urls = sorted({SITE + "/" + f[:-len("index.html")] for f in changed if f.startswith("blog/") and f.endswith("index.html")})
+          urls = sorted({SITE + "/" + f[:-len("index.html")] for f in changed
+                         if f.startswith(("blog/", "food-travel/")) and f.endswith("index.html")})
           if not urls:
               raise SystemExit
           body = json.dumps({"host": "hoptoit.events", "key": key, "keyLocation": f"{SITE}/{key}.txt", "urlList": urls}).encode()

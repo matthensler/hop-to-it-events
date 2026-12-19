@@ -200,6 +200,7 @@ NAV = [("food-truck-catering/", "Food Truck Catering", "food-truck-catering"),
        ("corporate-team-building/", "Corporate Experiences", "corporate-team-building"),
        ("events/", "Our Events", "events"),
        ("retail-partnerships/", "Retail Partnerships", "retail-partnerships"),
+       ("food-travel/", "Food + Travel", "food-travel"),
        ("about/", "About Us", "about"),
        ("vendors/", "Vendors", "vendors")]
 
@@ -297,7 +298,8 @@ def org():
                         "Experiential marketing", "Team building", "Food festivals",
                         "Food truck catering", "Culinary competitions", "Sponsorship development",
                         "Event photography and videography"],
-         "brand": [{"@type": "Brand", "name": b} for b in EVENT_BRANDS]}
+         "brand": [{"@type": "Brand", "name": b} for b in EVENT_BRANDS] + [
+             {"@type": "Brand", "name": "Global Chef League", "url": GCL + "/", "sameAs": [GCL + "/"]}]}
     same = [u for u in SOCIAL.values() if u]
     if same:
         o["sameAs"] = same
@@ -762,6 +764,103 @@ def services_hub():
         for i, x in enumerate(SERVICES)]}
     graph = [org(), website()] + webpage(url, title, desc, crumbs, "CollectionPage") + [item_list, faq_ld(url, faqs)]
     page(slug, title, desc, "services", body, graph)
+
+
+# ------------------------------------------------------------------ Food + Travel (teasers of GCL stories)
+# Every Food + Travel article lives only on globalchefleague.com. Hop To It shows teasers that link
+# there (no duplicate content). The feed is read at build time; the daily GitHub Action rebuilds the
+# site, so new stories appear automatically. If the feed can't be reached, the last copy is used.
+FT_FEED_URL = "https://www.globalchefleague.com/food-travel/feed.json"
+FT_HOME = "https://www.globalchefleague.com/food-travel/"
+FT_CACHE = ROOT / "_src" / "food-travel-feed.json"
+FT_UTM = "utm_source=hoptoit&utm_medium=referral&utm_campaign=food_travel"
+_FT = None
+
+
+def food_travel_items():
+    global _FT
+    if _FT is not None:
+        return _FT
+    raw = None
+    try:
+        import urllib.request
+        req = urllib.request.Request(FT_FEED_URL, headers={"User-Agent": "hoptoit-build"})
+        with urllib.request.urlopen(req, timeout=15) as resp:
+            raw = resp.read().decode("utf-8")
+        json.loads(raw)
+        if FT_CACHE.read_text() != raw:
+            FT_CACHE.write_text(raw)
+    except Exception as e:
+        print("Food + Travel feed not reachable, using last saved copy:", type(e).__name__)
+        raw = FT_CACHE.read_text() if FT_CACHE.exists() else '{"items": []}'
+    items = []
+    for it in json.loads(raw).get("items", []):
+        url = str(it.get("url", ""))
+        if not url.startswith(("https://www.globalchefleague.com/", "https://globalchefleague.com/")) or not it.get("title"):
+            continue
+        img = str(it.get("image", ""))
+        items.append({"url": url, "title": str(it["title"]), "summary": str(it.get("summary", "")),
+                      "image": img if img.startswith("https://") else "",
+                      "date": str(it.get("date_published", ""))[:10],
+                      "category": (it.get("tags") or ["Food + Travel"])[0]})
+    _FT = sorted(items, key=lambda x: x["date"], reverse=True)
+    return _FT
+
+
+def ft_card(it):
+    href = it["url"] + ("&" if "?" in it["url"] else "?") + FT_UTM
+    img = (f'<img src="{esc(it["image"])}" alt="{esc(it["title"])}" loading="lazy" decoding="async">'
+           if it["image"] else "")
+    date = _fmt_date(it["date"]) if it["date"] else ""
+    return f"""<a class="card post-card ft-card" href="{esc(href)}" data-ft-title="{esc(it['title'])}">
+      <div class="ft-img">{img}</div>
+      <div class="card-body"><span class="eyebrow pink" style="margin-bottom:8px">{esc(it['category'])}</span>
+      <h3>{esc(it['title'])}</h3><p>{esc(it['summary'])}</p>
+      <p class="post-meta">{date}</p></div></a>"""
+
+
+def ft_block(n=3, dark=False):
+    items = food_travel_items()[:n]
+    if not items:
+        return ""
+    return f"""<section{' class="dark"' if dark else ''}><div class="wrap">
+  <div class="sec-head"><div><span class="eyebrow pink">From Global Chef League</span><h2>Latest from Food + Travel</h2></div>
+    <a class="link-arrow" style="color:var(--pink)" href="{link('food-travel/')}">More Food + Travel &rarr;</a></div>
+  <div class="grid-3">{"".join(ft_card(i) for i in items)}</div>
+</div></section>"""
+
+
+def food_travel_page():
+    slug = "food-travel/"
+    set_depth(slug)
+    url = SITE + "/" + slug
+    title = "Food + Travel: Restaurants, Destinations & Chef Stories | Hop To It Events"
+    desc = ("Food + Travel is the Global Chef League publication for restaurants, destinations, food events and "
+            "chef stories. Browse the latest stories from Hop To It Events' culinary brand.")
+    crumbs = [("Home", ""), ("Food + Travel", slug)]
+    items = food_travel_items()
+    grid = (f'<div class="grid-3">{"".join(ft_card(i) for i in items)}</div>' if items
+            else '<p class="lede">New stories are on the way.</p>')
+    body = f"""<section class="dark hero"><div class="wrap">
+  {crumbs_html(crumbs)}
+  <span class="eyebrow pink">A Global Chef League publication</span>
+  <h1>Food <span class="pink">+</span> Travel</h1>
+  <p class="lede">Food + Travel is the Global Chef League publication for restaurants, destinations, food events and chef stories. Global Chef League is the culinary brand of Hop To It Events and the home of Chef Battle.</p>
+  <div class="hero-actions"><a class="btn btn-pink" href="{FT_HOME}?{FT_UTM}">Read more on Global Chef League &rarr;</a></div>
+</div></section>
+<section><div class="wrap">
+  <div class="sec-head"><h2>Latest Stories</h2></div>
+  {grid}
+  <p style="margin-top:36px"><a class="btn btn-pink" href="{FT_HOME}?{FT_UTM}">Read more on Global Chef League &rarr;</a></p>
+</div></section>
+{related_section([("Our Signature Events", "events/"), ("Event Planning Guides", "blog/"), ("Chef Battle Team Building", "corporate-team-building/")], "Explore Hop To It")}
+"""
+    ld_items = [{"@type": "ListItem", "position": i + 1, "url": it["url"], "name": it["title"]}
+                for i, it in enumerate(items)]
+    graph = [org(), website()] + webpage(url, title, desc, crumbs, "CollectionPage") + (
+        [{"@type": "ItemList", "@id": url + "#stories", "name": "Food + Travel stories", "itemListElement": ld_items}]
+        if ld_items else [])
+    page(slug, title, desc, "food-travel", body, graph)
 
 
 # ------------------------------------------------------------------ retail partnerships
@@ -1360,6 +1459,7 @@ def home():
 </div></section>
 
 {audiences()}
+{ft_block()}
 {faq_section(faqs)}
 """
     title = "Hop To It Events | Event Planning & Production Company"
@@ -1461,6 +1561,7 @@ def events():
   <p class="note">Sponsoring Donut Fest Las Vegas? <a href="{link('donutfestvegas.html')}" style="color:var(--pink);font-weight:700">See sponsorship packages</a>.</p>
 </div></section>
 {vendor_link()}
+{ft_block()}
 {faq_section(faqs)}
 {related_section([target_info(k) for k in ["festival-event-planning", "brand-activations", "corporate-team-building", "event-entertainment"]], "Hire Us for Your Event")}
 """
@@ -1522,6 +1623,7 @@ def donut_fest_lv():
     <div class="take g"><h3>Donut Shops and Vendors</h3><p>Show off your best donuts, reach new customers and compete for the crown.</p><a href="{link('events/donut-fest-las-vegas/vendors/')}">Apply to vend &rarr;</a></div>
   </div>
 </div></section>
+{ft_block()}
 {faq_section(faqs, links={"sponsorship packages": "donutfestvegas.html", "vendor application page": "events/donut-fest-las-vegas/vendors/"})}
 {related_section([("All Signature Events", "events/"), ("Festival & Community Events", "festival-event-planning/"), ("Las Vegas Event Planning", "locations/las-vegas/"), ("How to Plan a Food Festival", "blog/how-to-plan-a-food-festival/") if (ROOT / "blog" / "how-to-plan-a-food-festival").exists() else ("Brand Activations", "brand-activations/")], "Explore More")}
 <script src="https://www.eventbrite.com/static/widgets/eb_widgets.js"></script>
@@ -2011,7 +2113,8 @@ def blog_index(posts):
   <h1>Event Planning <span class="pink">Guides</span></h1>
   <p class="lede">Straight answers on what events cost, how to plan them and what works, from a team that has produced events in 30+ U.S. markets since 2010.</p>
 </div></section>
-<section><div class="wrap"><div class="grid-3">{cards}</div></div></section>"""
+<section><div class="wrap"><div class="grid-3">{cards}</div></div></section>
+{ft_block()}"""
     items = [{"@type": "ListItem", "position": i + 1, "url": f'{SITE}/blog/{p["slug"]}/', "name": p["title"]} for i, p in enumerate(posts)]
     graph = [org(), website()] + webpage(url, title, desc, crumbs, "CollectionPage") + [
         {"@type": "Blog", "@id": url + "#blog", "name": "Hop To It Events Blog", "url": url, "publisher": {"@id": ORG_ID}},
@@ -2144,6 +2247,7 @@ if __name__ == "__main__":
     for s in SERVICES:
         service_page(s)
     retail_partnerships()
+    food_travel_page()
     locations_hub()
     for c in CITIES:
         city_hub(c)

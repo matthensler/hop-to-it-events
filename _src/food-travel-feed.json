@@ -1,0 +1,25 @@
+{
+ "version": "https://jsonfeed.org/version/1.1",
+ "title": "Food + Travel",
+ "home_page_url": "https://www.globalchefleague.com/food-travel/",
+ "feed_url": "https://www.globalchefleague.com/food-travel/feed.json",
+ "items": [
+  {
+   "id": "https://www.globalchefleague.com/food-travel/chef-battle-fox-cities/",
+   "url": "https://www.globalchefleague.com/food-travel/chef-battle-fox-cities/",
+   "title": "Chef Battle Is Coming to the Fox Cities. Here's What to Know.",
+   "summary": "Local chefs, a 45-minute clock and a crowd that votes. Chef Battle lands at Waverly Beach in Menasha on April 29, 2027.",
+   "image": "https://www.globalchefleague.com/assets/img/chef-battle/chef-at-station.jpg",
+   "date_published": "2026-12-18",
+   "tags": [
+    "Experience",
+    "Chef Battle",
+    "Fox Cities",
+    "Appleton",
+    "Menasha",
+    "Wisconsin",
+    "food events"
+   ]
+  }
+ ]
+}
