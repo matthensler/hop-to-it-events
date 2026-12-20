@@ -5,6 +5,71 @@
  "feed_url": "https://www.globalchefleague.com/food-travel/feed.json",
  "items": [
   {
+   "id": "https://www.globalchefleague.com/food-travel/chef-relief-chefs-helping-chefs/",
+   "url": "https://www.globalchefleague.com/food-travel/chef-relief-chefs-helping-chefs/",
+   "title": "Chef Relief: When Chefs Need Help, the Kitchen Shows Up",
+   "summary": "Chefs take care of everyone. Chef Relief, Global Chef League's charitable program, exists to take care of chefs when life hits hard.",
+   "image": "https://www.globalchefleague.com/assets/img/chef-battle/chef-cooking.jpg",
+   "date_published": "2026-12-19",
+   "tags": [
+    "Chef Stories",
+    "Chef Relief",
+    "chefs",
+    "charity",
+    "hospitality",
+    "Global Chef League"
+   ]
+  },
+  {
+   "id": "https://www.globalchefleague.com/food-travel/introducing-the-golden-spoon/",
+   "url": "https://www.globalchefleague.com/food-travel/introducing-the-golden-spoon/",
+   "title": "Introducing the Golden Spoon: A New Mark of Culinary Excellence",
+   "summary": "The TASTE Guide's Golden Spoon recognizes the restaurants, chefs and signature dishes worth seeking out, wherever they are. Here's what it means, and how to nominate a place.",
+   "image": "https://www.globalchefleague.com/assets/img/food-travel/golden-spoon.jpg",
+   "date_published": "2026-12-19",
+   "tags": [
+    "TASTE Guide",
+    "Golden Spoon",
+    "TASTE Guide",
+    "restaurant awards",
+    "best restaurants",
+    "chefs",
+    "Global Chef League"
+   ]
+  },
+  {
+   "id": "https://www.globalchefleague.com/food-travel/is-cooking-a-sport-food-sport/",
+   "url": "https://www.globalchefleague.com/food-travel/is-cooking-a-sport-food-sport/",
+   "title": "Is Cooking a Sport? Inside the Rise of Food Sport",
+   "summary": "A clock, a rulebook, judges, a scoreboard and a crowd. Competitive cooking has all the makings of a sport, and Chef Battle is where chefs play it live.",
+   "image": "https://www.globalchefleague.com/assets/img/chef-battle/crowd-night.jpg",
+   "date_published": "2026-12-19",
+   "tags": [
+    "Experience",
+    "food sport",
+    "cooking competition",
+    "Chef Battle",
+    "competitive cooking",
+    "Global Chef League"
+   ]
+  },
+  {
+   "id": "https://www.globalchefleague.com/food-travel/what-it-takes-to-compete-at-chef-battle/",
+   "url": "https://www.globalchefleague.com/food-travel/what-it-takes-to-compete-at-chef-battle/",
+   "title": "What It Takes to Compete at Chef Battle",
+   "summary": "Forty-five minutes, a crowd at your station and judges watching every move. Here's what chefs walk into, and how to get in.",
+   "image": "https://www.globalchefleague.com/assets/img/chef-battle/competing.jpg",
+   "date_published": "2026-12-19",
+   "tags": [
+    "Chef Stories",
+    "Chef Battle",
+    "cooking competition",
+    "chefs",
+    "Global Chef League",
+    "League Chef"
+   ]
+  },
+  {
    "id": "https://www.globalchefleague.com/food-travel/chef-battle-fox-cities/",
    "url": "https://www.globalchefleague.com/food-travel/chef-battle-fox-cities/",
    "title": "Chef Battle Is Coming to the Fox Cities. Here's What to Know.",
