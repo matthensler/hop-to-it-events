@@ -5,11 +5,31 @@
  "feed_url": "https://www.globalchefleague.com/food-travel/feed.json",
  "items": [
   {
+   "id": "https://www.globalchefleague.com/food-travel/5th-street-christchurch-golden-spoon/",
+   "url": "https://www.globalchefleague.com/food-travel/5th-street-christchurch-golden-spoon/",
+   "title": "5th Street, Christchurch: Our First Golden Spoon (and a Three-Spoon Fried Chicken)",
+   "summary": "5th Street in Christchurch's Sydenham earns Two Golden Spoons, the first Golden Spoon ever awarded, and its karaage fried chicken takes Three. Here's what we ate on the Trust the 5th menu and why it's worth going out of your way for.",
+   "image": "https://www.globalchefleague.com/assets/img/food-travel/5th-street/karaage-wide.jpg",
+   "date_published": "2026-12-22",
+   "tags": [
+    "TASTE Guide",
+    "5th Street",
+    "Christchurch restaurants",
+    "Sydenham",
+    "Golden Spoon",
+    "TASTE Guide",
+    "karaage fried chicken",
+    "shared plates",
+    "New Zealand dining",
+    "best restaurants Christchurch"
+   ]
+  },
+  {
    "id": "https://www.globalchefleague.com/food-travel/chef-relief-chefs-helping-chefs/",
    "url": "https://www.globalchefleague.com/food-travel/chef-relief-chefs-helping-chefs/",
    "title": "Chef Relief: When Chefs Need Help, the Kitchen Shows Up",
    "summary": "Chefs take care of everyone. Chef Relief, Global Chef League's charitable program, exists to take care of chefs when life hits hard.",
-   "image": "https://www.globalchefleague.com/assets/img/chef-battle/chef-cooking.jpg",
+   "image": "https://www.globalchefleague.com/assets/img/chef-battle/competition-floor.jpg",
    "date_published": "2026-12-19",
    "tags": [
     "Chef Stories",
